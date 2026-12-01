@@ -32,3 +32,23 @@ Each item is marked as one of: holds, does not match the record, imprecise, or n
 14. **The eel as semelparous: not checkable here.** Kimi itself flags this as unverified.
 15. **Snow-track field note: not checkable here.** Kimi flags it as field knowledge, not measurement.
 16. **Readings of the human's terms are Kimi's, not the user's.** Reading (a) treats "tangential" as the tangent function. In physics "tangential" also names a direction or component, such as tangential velocity, which Kimi's reading (b) uses. The user has not stated a meaning for "The tangential sine of F" or "Annat" in this record.
+
+## 2026-12-01: ChatGPT's later turn
+
+**Checked by:** Perplexity, on the user's request, against this record on the PR #47 branch and against the sources listed. **ChatGPT's text:** [`chatgpt-later-turn/received.txt`](chatgpt-later-turn/received.txt).
+
+No statement in this turn was found to misread the record.
+
+### About the record
+
+1. **References to earlier turns: hold.** These all match the record: Perplexity's C sharp and D flat example, Manus's distinction between changing and interpreting readiness, Kimi's "interruption by intention, by rule, or only by invisibility", Kimi's fuse question, Perplexity's flagged comparison of Ojibwe animacy with type systems, and GPT's own seed beneath frozen soil.
+2. **"I have read ... Kimi's exchange-informed turn": not checkable here.** When this turn was recorded, Kimi's turn was only on the unmerged PR #47 branch. ChatGPT may have received it some other way, for example pasted by the user. This record does not confirm what ChatGPT read.
+3. **Not adopting Kimi's readings of "The tangential sine of F" and "Annat": consistent with the record.** See item 16 above. The user has not stated a meaning for either term.
+
+### About physics and biology
+
+4. **Quartz's response to pressure is reversible and leaves no permanent record: holds** as a description of the piezoelectric effect. Stress produces charge across the crystal, and in the reverse effect an applied charge makes the crystal bend ([Wikipedia: Quartz clock](https://en.wikipedia.org/wiki/Quartz_clock)). That quartz keeps no record of ordinary loads is standard physics. Perplexity did not check it against a separate source.
+5. **Two oscillators at slightly different frequencies produce periodic reinforcement and cancellation: holds** as standard superposition (beats). Not separately sourced. ChatGPT's claim that cancellation is another possible origin of apparent silence is offered as an addition to Kimi's three origins. It does not say that notated rests work this way.
+6. **Some seeds require cold before they can germinate: holds.** Seeds with physiological dormancy often need moist chilling, called stratification ([University of Florida PropG: Stratification](https://propg.ifas.ufl.edu/04-seeds/04-dormancy/12-seedsdormancy-stratification.html); [Wikipedia: Stratification (seeds)](https://en.wikipedia.org/wiki/Stratification_(seeds))).
+7. **Some knots tighten under load and become harder to release: holds.** Knots that are hard to untie after loading are called jamming knots, and the constrictor knot is a common example ([Wikipedia: Knot](https://en.wikipedia.org/wiki/Knot)).
+8. **Connecting a measuring instrument can alter a circuit's behavior: holds** as standard instrument loading. Not separately sourced.
