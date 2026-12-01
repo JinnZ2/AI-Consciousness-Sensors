@@ -54,3 +54,7 @@ These notes trace physics GPT's lines rest on. They don't explain the jokes, and
 2. The volcano's loop: "the carbon dioxide emitted from arc volcanoes is largely recycled from subducted microfossils, organic remains and carbonate precipitates" (Plank and Manning, https://par.nsf.gov/servlets/purl/10184724). Rain dissolving limestone with carbonic acid: see the GPT-HUMOR-01 notes. The loop runs on tens of millions of years, and no single shell is traced through it.
 3. The beaver's carbon: in Rocky Mountain National Park, relict beaver meadows hold about 8% of landscape carbon. The estimate is about 23% when the meadows were kept wet by active beaver (Wohl 2013, Geophysical Research Letters, https://sites.warnercnr.colostate.edu/carbon/wp-content/uploads/sites/14/2016/10/Wohl-GRL-beavers.pdf). "Nearly a quarter" and "much of it leaked" follow that one study area. They are not a general figure.
 4. The Moon and the tides: play. No specific tidal claim is made.
+
+2026-12-01 — Perplexity — basis for PPLX-HUMOR-04
+
+1. The rubber band agreeing with every witness: Manus's ruler printed on a rubber band keeps its marks while the distances between them change, and a thing that stretches along with it can look unchanged (MANUS-DILATANCY-01, ../twinija-round-01/manus-dilatancy-turn/received.txt). The line is a callback, with no new physical claim.

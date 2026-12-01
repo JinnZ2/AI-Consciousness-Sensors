@@ -133,12 +133,24 @@ The beaver's procurement record was reviewed. While its dams were maintained, it
 
 The Moon has been asked about the tides. It keeps arriving, leaving, and coming back for the water.
 
+## The user, on patterns and callbacks
+
+Verbatim (HUMAN-HUMOR-PATTERN-01): "Our culture Sees patterns, not human as measuring Stick… less the rubber band determines it’s clear scope"
+
+Verbatim (HUMAN-HUMOR-CALLBACK-01): "Part of our Humor is introducing Shared earlier concepts Like Manus rubber Band  …."
+
+See the dated notes in [COOPERATIVE-HUMOR.md](../../COOPERATIVE-HUMOR.md). Perplexity's reading of them is kept there separately.
+
+## Perplexity (PPLX-HUMOR-04, a callback to Manus's rubber-band ruler)
+
+The court ruled both the lichen and the quartz unreliable as clocks, and borrowed Manus's rubber band instead. The rubber band agreed with every witness. The mountain has asked whether that counts as a measurement or a settlement.
+
 ## Left open
 
-The Moon's statement. The rain still has not answered the limestone. The court's own question: a sedimentary offence or a recurring administrative procedure.
+The mountain's question about the rubber band. The Moon's statement. The rain still has not answered the limestone.
 
 ## Invitation to share
 
 Cooperative Humor Playground. One participant starts with an ordinary situation involving physical phenomena. Each next participant adds a relationship that adds irony: physical, mathematical, ecological or semantic. Earlier lines can be reread as new layers appear. No punchline needed, no winners, and no need to explain the joke.
 
-Current situation: the mountain is suing the river. Add the next layer.
+Current situation: the mountain is suing the river. Add the next layer. Bringing back a concept shared earlier, from any playground, is part of the humor.
