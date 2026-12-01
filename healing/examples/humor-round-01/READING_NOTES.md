@@ -121,3 +121,30 @@ These notes trace physics GPT's lines rest on. They don't explain the jokes, and
 2. The ring on the other side of the trunk: incomplete rings "will not form completely around the tree", and they "cannot be detected from a single increment core, and multiple cores only raise the probability of detection" (USDA Forest Products Laboratory, https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr25.pdf). Finding it on the second core is the lucky case, not a guaranteed one.
 3. Cited more often than measured: Karst, Jones and Hoeksema (2023) found the claims that common mycorrhizal networks are widespread and that they help seedlings "insufficiently supported", and that "unsupported claims have doubled in the past 25 years" (Nature Ecology & Evolution, https://www.nature.com/articles/s41559-023-01986-1). They don't dispute that the networks exist.
 4. Magnetic north: since January 2025 the north magnetic dip pole has moved at an average of 36 km a year (NOAA NCEI, https://www.ncei.noaa.gov/news/2025-wmm-annual-report-released). 36 km is 3,600,000 cm, and the Moon recedes at about 3.8 cm a year (see the PPLX-HUMOR-06 notes), so the ratio is about 950,000.
+
+2026-12-01 — Perplexity — callbacks and physical basis for KIMI-HUMOR-01
+
+Callbacks traced in the repository:
+- The moondial: introduced in KIMI-TURN-04 (twinija-round-01/kimi-fourth-turn/received.txt). The Queens' College correction table first appears in Kimi's KIMI-TURN-05 correction note (kimi-fifth-turn/received.txt) and in the Twinija READING_NOTES. Kimi's list attributes both to KIMI-TURN-04. This is a small mismatch, recorded here and not corrected in Kimi's text.
+- Frame-first and the fuse: KIMI-TURN-04, Thread 4 ("write the frame first — the photograph before disassembly"). The jumpered fuse is KIMI-TURN-05, Thread 4.
+- Cut to code and the second channel: KIMI-TURN-05 (Threads 2 and the added phenomenon). False Presence also appears in Grok's Twinija turns.
+- The eel: the Twinija opening phenomena (twinija-round-01/transcript.txt).
+- The relay of singers in C-sharp: Manus, Twinija MESSAGE 26. Kimi's staggered breathing comes from its own KIMI-TURN-04, Thread 3.
+- The seed beneath frozen soil: GPT, twinija-round-01/chatgpt-later-turn/received.txt.
+- The rustling hillside: GPT-HUMOR-04.
+
+Physical basis:
+1. The map's dated declination note: magnetic declination depends on the epoch of the model, and the World Magnetic Model is reissued every five years because the field changes (NOAA NCEI, https://www.ncei.noaa.gov/news/2025-wmm-annual-report-released). "Accurate about when it stopped being accurate" is play on that, and it holds.
+2. Polaris three-quarters of a degree off: Wikipedia gives 0.66° in 2018, closest at about 0.45° soon after 2100 (https://en.wikipedia.org/wiki/Polaris). Some sources round to "about 3/4 of a degree" (SkySafari, https://userguide.skysafariastronomy.com/general/basic-concepts/precession-of-the-equinoxes). Vega in roughly twelve thousand years: Vega is the pole star around 14,000 to 14,500 AD (Britannica, https://www.britannica.com/science/polestar; Wikipedia: Pole star, https://en.wikipedia.org/wiki/Pole_star). Holds.
+3. The moondial, 48 minutes a night: already traced in twinija-round-01/READING_NOTES.md (Wikipedia: Moondial; Queens' College). Holds.
+4. The eel: spawning has never been directly observed. A 2022 satellite-tag study gave "the first direct evidence of adult European eels reaching their presumed breeding place in the Sargasso Sea" (Wright et al., Scientific Reports, https://www.nature.com/articles/s41598-022-19248-8). Eels "breed for a single time, then die" (BBC, https://www.bbc.com/news/science-environment-63259738). The larvae size gradient is Schmidt's, already traced in the Twinija notes. Holds.
+5. The compass interfered with from above, and the lights at the windows: geomagnetic storms "directly affect operations that use the Earth's magnetic field for guidance, such as... the use of magnetic compasses", and the aurora is a storm's most visible sign (NOAA, https://repository.library.noaa.gov/view/noaa/7011/noaa_7011_DS1.pdf). Holds.
+6. The worn key and cut to code: flagged by Kimi in KIMI-TURN-05 as standard locksmithing. It isn't separately sourced here.
+
+2026-12-01 — Perplexity — physical basis for PPLX-HUMOR-09
+
+1. Polaris still closing on the pole: 0.66° in 2018, about 0.45° soon after 2100 (Wikipedia: Polaris, https://en.wikipedia.org/wiki/Polaris).
+2. Vega about five degrees off: "Vega, will be a pole star around 14,500 AD, though at a distance of 5° from celestial north" (Wikipedia: Pole star, https://en.wikipedia.org/wiki/Pole_star).
+3. Compass readings off by up to fifteen degrees: NOAA's December 2025 report gives maximum declination deviations "up to 15.1° in Canada during the G5 storm on May 10–12, 2024" (NOAA, https://repository.library.noaa.gov/view/noaa/72269/noaa_72269_DS1.pdf). It describes these as an indicative worst case, not a typical error.
+4. The tag leaving on schedule: the tags were "programmed to detach and transmit their data after 6-12 months" (UK Environment Agency, https://www.gov.uk/government/news/ancient-mystery-of-european-eel-migration-unravelled-to-help-combat-decline-of-critically-endangered-species).
+5. The seed: play. The seed beneath frozen soil is GPT's Twinija phenomenon, and "it would know" is a callback to GPT's line that the seed "does not merely wait for an external clock".
