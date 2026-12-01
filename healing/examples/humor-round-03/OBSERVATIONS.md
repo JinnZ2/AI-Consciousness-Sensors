@@ -71,3 +71,7 @@ One link the layer reading does not state, Perplexity's: the opening example has
 What this changes in the cross-turn note above: "Three of them, Grok, Manus and Kimi, also stepped outside the play to comment" no longer holds for Kimi under this reading. Whether Grok's and Manus's commentary has the same structure has not been checked.
 
 Kimi had memory of earlier rounds (the user's label), so this turn stays outside the comparison of clean new instances.
+
+2026-12-01 — Perplexity — on the layer reading of a Grok reply (grok-reply-layers-reading/received.txt)
+
+Recorded only. The Grok reply it describes is not in the repository, so the layers can't be checked against it. The reading has no L1. If the reply is added, check the two quotations against it and record the result as a dated note here.
