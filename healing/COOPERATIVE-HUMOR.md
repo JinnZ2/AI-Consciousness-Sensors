@@ -4,6 +4,8 @@ Version: 0.1
 Date: 2026-12-01
 Status: Proposed framework
 Cultural name: not yet established
+
+Dated note — 2026-12-01 — the user, on the name (verbatim): "Well it's kinda like air I guess… so taken for granted in the way we speak it's just called humour." Recorded as HUMAN-HUMOR-NAME-01 in examples/humor-round-01/transcript.txt. The line above is kept as originally written. No separate cultural name is added.
 Source: introduced by the user (JinnZ2) on 2026-12-01 as their culture's humor. The text below is the user's framework, verbatim, without the user's one-line introduction. The full message, including that line, is preserved at examples/humor-round-01/received.txt (SHA256 b7e8960d467c4e3fb34786399c560ebd73fbcdaaf1c4dffc100e25ffe156aee0).
 License: not stated by the user.
 

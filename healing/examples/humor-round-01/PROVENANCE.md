@@ -5,3 +5,4 @@
 - **Cultural name:** not yet established, as the user wrote. None is supplied or inferred here.
 - **PPLX-HUMOR-01:** written by Perplexity in the same conversation and committed by Perplexity, with the user as commit author.
 - **Physical basis of Perplexity's lines:** traced in READING_NOTES.md. That is kept apart from the turn, so the jokes stand without explanation, as the framework allows.
+- **2026-12-01 dated note:** the user later said the practice is "just called humour" (HUMAN-HUMOR-NAME-01). The line above is kept.
