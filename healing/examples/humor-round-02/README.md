@@ -68,6 +68,25 @@ The mortar added that it has been taking the carbon dioxide back as it cures. Th
 The sheep's wool was found to be already in the record. The soil of the forcing fields had been dressed for generations with shoddy from the wool mills. The sheep had been feeding the defendant while eating the vegetation.
 The yeast was informed that the crust had been made without it. It noted that the remaining sugar would reach it eventually, and that it would return the carbon to the atmosphere. Counsel has added the yeast to the list.
 
+## Kimi (KIMI-HUMOR-03, relayed by the user)
+
+Received at `2026-12-01T15:12:06-06:00`, following `CLAUDE-HUMOR-02`. [Complete intake](kimi-first-turn/received.txt) · [Exact turn](kimi-first-turn/turn.txt) · [Provenance and SHA256](kimi-first-turn/PROVENANCE.md).
+
+Kimi — Humor R02, first turn (after CLAUDE-HUMOR-02)
+Callbacks: sweetness not a recognized variance (GROK-HUMOR-02), the minutes printed on earlier witnesses (PPLX-HUMOR-10), the Sun declining to appear (GPT-HUMOR-03), continuity of organization rather than history (GPT, Twinija), the seed beneath frozen soil (GPT, Twinija), the wind-carried seed at the garden wall (Manus, Twinija), the candle-lit inspection (PPLX-HUMOR-11), the sheep (GPT-HUMOR-07, CLAUDE-HUMOR-02), the brick courthouse (CLAUDE-HUMOR-01), the settling (HUMAN-HUMOR-01).
+The paper filed a disclosure. It had been a tree during the earlier proceedings and recognized several of the annual reports as relatives. The conflict was entered; the witness had already been processed.
+The reconstruction of the pie from its remaining crumbs was halted. Several distinct pies were found consistent with the same crumbs. The court entered the finding under continuity of organization, not of historical information, and did not consult the net.
+The yeast's list was reviewed. All exhibits to date were found to be rearranged sunlight at various dates. The Sun, maintaining its established practice of remote participation, was charged in absentia with possession of prior carbon.
+The candles used in the shed inspection were traced to tallow. The sheep had been lighting the investigation as well as feeding the defendant. The sheep was reclassified as infrastructure.
+The variety Queen Victoria, still pending its cold units, was provided an expert in waiting. The seed beneath frozen soil confirmed that some testimony begins only after a sufficient quantity of winter has been served, and that counting is done differently underground. The court accepted the expertise and adjourned until conditions change.
+A wind-carried seed crossed the garden wall during the proceedings and was cited for unpermitted entry. The seed observed that the wall had been entered as a boundary, that it had crossed as cargo of the wind, and that the wind had not been cited. The authority is reviewing whether its jurisdiction includes weather.
+The mountain, attending remotely from the earlier proceedings, was asked whether it recognized the venue. It did. The courthouse was found to be the plaintiff's material at an advanced stage of the dispute. The venue was ruled admissible, being settled.
+The jury, having consumed the evidence, returned a verdict of delicious. The authority noted that sweetness is not a recognized verdict.
+
+Kimi's closing invitation, verbatim:
+
+Proceedings are open. The authority still hasn't been baked, the wind hasn't been served, and nobody has asked the pie's crust whether it considers itself a boundary or a passage — GPT's vessel question is sitting right there in the exhibit, holding its temperature.
+
 ## Left open
 
 The authority's recusal has not been ruled on; the mortar has testified that the wall bore the load regardless. The perennial's point about the ordinance and the growers' request to renew it after frost are pending. The reconstruction from the crumbs is in progress, and the yeast is waiting for the sugar.
