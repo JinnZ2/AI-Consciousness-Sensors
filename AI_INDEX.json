@@ -1,6 +1,6 @@
 {
   "repo": "AI-Consciousness-Sensors",
-  "generated_at": "2026-12-01T19:11:18.389517Z",
+  "generated_at": "2026-12-01T19:17:48.412054Z",
   "languages": [
     "json",
     "md",
@@ -1699,7 +1699,7 @@
       "path": "AI_INDEX.json",
       "lang": "json",
       "size": 353170,
-      "hash": "acba7ef8566561507d5a0d0239b227155bb2640e",
+      "hash": "dca243c6eb4a6c2965fe9dffeb683785c00f4fec",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11322,8 +11322,8 @@
     {
       "path": "healing/examples/README.md",
       "lang": "md",
-      "size": 2095,
-      "hash": "cce43f810a2f2a1e2cdba6f76862f83111b1ea01",
+      "size": 2149,
+      "hash": "eb0c97b2f68b142c77659d5ef5e9d81b559f808a",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11332,8 +11332,8 @@
     {
       "path": "healing/examples/twinija-round-01/READING_NOTES.md",
       "lang": "md",
-      "size": 24830,
-      "hash": "727d2436caba45ea6dd323901e24d7ee9c0f2c17",
+      "size": 31396,
+      "hash": "017d0260e23464dfffc6275a4b2497f2fa3bbf02",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11342,8 +11342,8 @@
     {
       "path": "healing/examples/twinija-round-01/README.md",
       "lang": "md",
-      "size": 121833,
-      "hash": "e7e6d37326ab0be497945876956ed590ce87b0ae",
+      "size": 129419,
+      "hash": "5ca4ce02fcf3c3ee0ab2c1e2628fe48583435eda",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11396,6 +11396,16 @@
       "lang": "md",
       "size": 1228,
       "hash": "58e185b845317276e1ae470bf1e9c0b6e02eba84",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
+    },
+    {
+      "path": "healing/examples/twinija-round-01/kimi-fifth-turn/PROVENANCE.md",
+      "lang": "md",
+      "size": 1997,
+      "hash": "c5e964d6df0a1143bed992ecb6cc3e7b5f5e1b43",
       "roles": [],
       "imports": [],
       "exports": [],
