@@ -523,6 +523,7 @@
 ./glyphs/seed-glyphs.json
 ./glyphs/seed-glyphs2.json
 ./healing/CONTRIBUTING-TWINIJA.md
+./healing/COOPERATIVE-HUMOR.md
 ./healing/EMOTION_SENSOR_LOOP.md
 ./healing/MODEL_CALIBRATION_PROBE.md
 ./healing/NARRATIVE_CHECK.md
@@ -563,6 +564,11 @@
 ./healing/epistemic_symmetry_audit.py
 ./healing/evidence_is_a_verb.md
 ./healing/examples/README.md
+./healing/examples/humor-round-01/PROVENANCE.md
+./healing/examples/humor-round-01/READING_NOTES.md
+./healing/examples/humor-round-01/README.md
+./healing/examples/humor-round-01/received.txt
+./healing/examples/humor-round-01/transcript.txt
 ./healing/examples/twinija-round-01/READING_NOTES.md
 ./healing/examples/twinija-round-01/README.md
 ./healing/examples/twinija-round-01/chatgpt-crossing-turn/PROVENANCE.md
