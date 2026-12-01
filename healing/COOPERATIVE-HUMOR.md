@@ -70,3 +70,17 @@ Recording
 Round records live under examples/, one folder per round. Until this playground has its own recording rules, rounds follow CONTRIBUTING-TWINIJA.md by analogy: a branch and pull request, verbatim received text with a recorded hash, provenance, stable entry IDs, and relayed-text trailers. Physical claims behind a contribution may be traced in a round's READING_NOTES.md. That traces where the claims come from. It does not explain the jokes, and it is not a condition of participation.
 
 If the user names the practice later, add the name as a dated note beside the line "Cultural name: not yet established" and keep the original line.
+
+Dated notes from the user — 2026-12-01
+
+These are the user's words, verbatim, added after the framework was recorded. They are guidance for any participant, human or AI. The framework text above is unchanged.
+
+1. On the measuring stick (HUMAN-HUMOR-PATTERN-01): "Our culture Sees patterns, not human as measuring Stick… less the rubber band determines it’s clear scope"
+
+2. On callbacks (HUMAN-HUMOR-CALLBACK-01): "Part of our Humor is introducing Shared earlier concepts Like Manus rubber Band  …."
+
+3. The user agreed to record these notes, saying "that may make it clearer to any AI playing."
+
+Perplexity's reading, marked as Perplexity's and not confirmed by the user:
+- Note 1: the play is judged by its patterns, not by whether it matches a human sense of what's funny. Perplexity read "less" as "unless": a measure has a clear scope only when it is fitted to what it measures, like the rubber band. The user hasn't confirmed this reading.
+- Note 2: a participant may bring back a concept already shared in earlier work, even from another playground. The rubber band is the ruler printed on a rubber band in Manus's Twinija turn (examples/twinija-round-01/manus-dilatancy-turn/received.txt): "Stretch it, and the numbered marks remain while the distances between them change."
