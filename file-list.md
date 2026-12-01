@@ -572,6 +572,7 @@
 ./healing/examples/humor-round-01/gpt-third-turn-received.txt
 ./healing/examples/humor-round-01/gpt-turn-received.txt
 ./healing/examples/humor-round-01/grok-turn-received.txt
+./healing/examples/humor-round-01/kimi-coda-received.txt
 ./healing/examples/humor-round-01/kimi-turn-received.txt
 ./healing/examples/humor-round-01/manus-turn-received.txt
 ./healing/examples/humor-round-01/received.txt

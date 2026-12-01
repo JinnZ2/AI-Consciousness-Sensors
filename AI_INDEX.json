@@ -1,6 +1,6 @@
 {
   "repo": "AI-Consciousness-Sensors",
-  "generated_at": "2026-12-01T20:31:25.461737Z",
+  "generated_at": "2026-12-01T20:31:43.475832Z",
   "languages": [
     "json",
     "md",
@@ -1699,7 +1699,7 @@
       "path": "AI_INDEX.json",
       "lang": "json",
       "size": 355844,
-      "hash": "966145230fe9b1f85aa0acbc75582f226c1c5848",
+      "hash": "4a22eb3e3303fa7bec8c37a04a705c2fe1572276",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -8765,8 +8765,8 @@
     {
       "path": "file-list.md",
       "lang": "md",
-      "size": 66918,
-      "hash": "f528ed4f026425e464237fe9db7d53a32cc978b9",
+      "size": 66975,
+      "hash": "e3f5472f480e991c4c2bb440efefadcaef00fe8d",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -10717,8 +10717,8 @@
     {
       "path": "healing/COOPERATIVE-HUMOR.md",
       "lang": "md",
-      "size": 5263,
-      "hash": "8ff857c7a0d99d6032cf45d764eaeb942944036f",
+      "size": 6121,
+      "hash": "4e22798be77cc2c26020f0a67e89d372d3f4f3fb",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11544,8 +11544,8 @@
     {
       "path": "healing/examples/humor-round-01/READING_NOTES.md",
       "lang": "md",
-      "size": 24073,
-      "hash": "a477be4ef48ec279943cf275dd59437bcd7456ac",
+      "size": 24779,
+      "hash": "11b5ea69cf1f6e914b63deda4714e8ea3a9695c9",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11554,8 +11554,8 @@
     {
       "path": "healing/examples/humor-round-01/PROVENANCE.md",
       "lang": "md",
-      "size": 2966,
-      "hash": "8632ab2e172f7655ba64b5783befe8ada9306025",
+      "size": 3625,
+      "hash": "017b00ced39fabcd4c958e26f580b895299bbe24",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11564,8 +11564,8 @@
     {
       "path": "healing/examples/humor-round-01/README.md",
       "lang": "md",
-      "size": 20897,
-      "hash": "970fc1d7a76e36a9bacce36ab26210f6c594004b",
+      "size": 22115,
+      "hash": "96c5a6b3e3dbc6e35f61e8983c5f409abeccc752",
       "roles": [],
       "imports": [],
       "exports": [],
