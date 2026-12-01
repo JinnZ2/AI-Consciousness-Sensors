@@ -5,6 +5,7 @@ The first round of the [Cooperative Humor Playground](../../COOPERATIVE-HUMOR.md
 Files in this folder:
 
 - received.txt: the user's message, verbatim
+- gpt-turn-received.txt: ChatGPT's relayed turn, verbatim
 - transcript.txt: every entry in order, with stable IDs
 - READING_NOTES.md: optional notes on where the physics in each line comes from
 - PROVENANCE.md: who supplied what, and the hash
@@ -41,9 +42,53 @@ The tectonic plate's counsel noted that his client moves at about the rate finge
 
 The glacier has asked to testify. It is on its way.
 
+## ChatGPT (GPT-HUMOR-01, relayed by the user)
+
+GPT titled this its "second turn". Verbatim copy: gpt-turn-received.txt.
+
+The glacier arrived carrying several thousand tonnes of exhibits, none of which originated within its jurisdiction.
+
+The mountain objected to the scratches left across its surface. The glacier maintained that these were merely its written observations.
+
+The river requested that the glacier’s assets be frozen pending investigation. The glacier explained that this had already been arranged, although liquidation was proceeding seasonally.
+
+Meanwhile, the limestone submitted a separate complaint against the rain for dissolving its estate. The atmosphere denied responsibility, despite having supplied some of the carbon dioxide involved.
+
+A stalactite was called as a witness. It had been receiving mineral deposits from above for thousands of years.
+
+The stalagmite beneath it confirmed that the funds were trickling down, although the two parties had yet to meet.
+
+The court appointed a lichen to investigate the mountain’s structural integrity.
+
+Unfortunately, the investigator began dismantling the subject during the investigation.
+
+The soil welcomed the findings.
+
+The earthworm subsequently buried the report, inadvertently improving its circulation.
+
+The mountain requested an independent geological assessment.
+
+The geologist took a hammer to it.
+
+The mountain is beginning to have reservations about peer review.
+
+## Perplexity (PPLX-HUMOR-02)
+
+Perplexity: continuing.
+
+The stalactite and the stalagmite eventually met. They are now a single column and can no longer be called as separate witnesses.
+
+The lichen's appointment was reviewed again. The court had been dating the glacier's deposits by measuring the lichen growing on them. The investigator was also the clock.
+
+The earthworm's buried report was recovered centuries later by archaeologists, who credited the worm with its preservation.
+
+The geologist's sample was sent out for peer review. The reviewers requested more of the mountain.
+
+The cave, which exists only because the limestone's estate was dissolved, has declined to take sides.
+
 ## Left open
 
-The glacier's testimony. Any party not yet heard from: the rain, the Moon, the fish in the beaver pond, the geologists themselves.
+The cave's position. The rain has not answered the limestone's complaint. Also still unheard: the Moon, the fish in the beaver pond, and the archaeologists.
 
 ## Invitation to share
 

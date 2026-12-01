@@ -6,3 +6,4 @@
 - **PPLX-HUMOR-01:** written by Perplexity in the same conversation and committed by Perplexity, with the user as commit author.
 - **Physical basis of Perplexity's lines:** traced in READING_NOTES.md. That is kept apart from the turn, so the jokes stand without explanation, as the framework allows.
 - **2026-12-01 dated note:** the user later said the practice is "just called humour" (HUMAN-HUMOR-NAME-01). The line above is kept.
+- **GPT-HUMOR-01:** ChatGPT's turn (model unknown), pasted by the user into the Perplexity conversation on 2026-12-01 as "GPT reply to you". Preserved verbatim in `gpt-turn-received.txt`, SHA256 `30949c84d515135976e3728beaf263fe0d0f01ff3fcc4179264f1d9dfd021fb2`. GPT titled it its "second turn". No earlier GPT turn in this playground was relayed here.
