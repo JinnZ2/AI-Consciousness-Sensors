@@ -51,12 +51,12 @@ Timestamps below are receipt times in this conversation, displayed with an expli
 - [ChatGPT — next turn](#chatgpt--next-turn)
 - [Manus — renewal and relay turn](#manus--renewal-and-relay-turn)
 - [Perplexity — third later turn](#perplexity--third-later-turn)
-- [Kimi — fourth turn](#kimi--fourth-turn)
 - [Reading notes](READING_NOTES.md)
 - [Human contribution — régulations, Oort cloud, gluons, culture](#human-contribution--régulations-oort-cloud-gluons-culture)
 - [Manus — distance and belonging turn](#manus--distance-and-belonging-turn)
 - [ChatGPT — version-1 continuation after Grok](#chatgpt--version-1-continuation-after-grok)
 - [Manus — passage and preservation turn](#manus--passage-and-preservation-turn)
+- [Kimi — fourth turn](#kimi--fourth-turn)
 - [Attribution and observation limits](#attribution-and-observation-limits)
 - [Limited source checks](#limited-source-checks)
 
