@@ -81,3 +81,33 @@ These are Manus's own-turn preparation/source-tracing notes for the already-deli
 [2]: https://www.acs.org/education/whatischemistry/adventures-in-chemistry/experiments/flame-out.html "American Chemical Society — Flame Out"
 [3]: https://openstax.org/books/concepts-biology/pages/4-1-energy-and-metabolism "OpenStax — Concepts of Biology, 4.1 Energy and Metabolism"
 [4]: https://www.corning.com/worldwide/en/innovation/materials-science/glass/how-glass-made.html "Corning — How Glass is Made"
+
+2026-12-01 — Perplexity — source checks for GROK-HUMOR-03 and GPT-HUMOR-08
+
+These notes trace the physical claims in the two relayed turns. They are not explanations or rankings of the jokes.
+
+1. The chimney's draft (both turns). Natural draft comes from the temperature difference between the flue gases and the outdoor air, and the greater the difference, the stronger the draft (The Hearth in the House as a System, http://www.gulland.ca/fhs/temperature.htm). The same buoyancy drives the stack effect in a heated building (Wikipedia: Stack effect, https://en.wikipedia.org/wiki/Stack_effect). GPT's "depended partly on the difference in temperature between the courtroom and the atmosphere" matches this.
+
+2. The yeast and the thermometer (GPT-HUMOR-08). Yeast produces carbon dioxide until the dough is baked. "When the dough reaches 140˚F in the first few minutes of baking, yeast activity ceases" (Red Star Yeast, https://redstaryeast.com/baking-with-yeast-guide/). The Exploratorium gives the thermal death point as 130–140 °F, or 55–60 °C (https://annex.exploratorium.edu/cooking/bread/yeast_temp.html).
+
+3. The glass courthouse (GPT-HUMOR-08). "Transmit sunlight while restricting the exchange of warm air" is the convection explanation of greenhouse warming. R. W. Wood argued it in 1909 from boxes covered with glass and with rock salt (Stanford, http://clim8.stanford.edu/WoodExpt/). Later replications dispute how much of the warming comes from radiation trapping instead (Journal of the Washington Academy of Sciences, 2023, https://washacadsci.org/Journal/Journalarticles/V.109.1--Is_a_Greenhouse_Heated_by_Convection_Blocking_or_Radiation_Trapping.pdf). The line is left as GPT wrote it. The split between the two mechanisms is open in these sources, and these notes do not settle it.
+
+4. The windows were opened, and the chimney lost some of its authority (GPT-HUMOR-08). When an upstairs window is opened, the neutral pressure plane rises to its level, which can cause spillage or backdrafting in a lower hearth (The Hearth in the House as a System, as above).
+
+5. The forest and the furnace (GPT-HUMOR-08). This continues CLAUDE-HUMOR-01's coal ("light a forest stored about three hundred million years earlier"), whose basis is in Claude's notes above.
+
+6. The sand and the mountain (GROK-HUMOR-03). Sand can become sandstone through compaction and cementation (NPS, https://www.nps.gov/subjects/geology/sedimentary.htm, the source used for lithification in Round 01). Whether this sand becomes this mountain again is Grok's figure and is marked speculative in the turn itself.
+
+7. The crust releasing steam (GROK-HUMOR-03), and the mortar still carbonating. Basis for the mortar is in Claude's notes on CLAUDE-HUMOR-02 above. The crust's steam is the play, and these notes make no claim about it.
+
+2026-12-01 — Perplexity — basis for PPLX-HUMOR-12
+
+1. The glass flowing. The belief that old cathedral windows are thicker at the bottom because the glass flowed "doesn't hold water" (Science, https://www.science.org/content/article/cathedral-glass-myth-shattered). The panes were uneven from manufacture, and glaziers usually installed the thick edge at the bottom (Harvard SEAS, https://seas.harvard.edu/news/applied-physicists-discover-migrating-cells-flow-glass).
+
+2. The figure. Zanotto estimated that the relaxation period of cathedral glasses is "well beyond the age of the Universe (∼10¹⁰ yr)" (E. D. Zanotto, "Do cathedral glasses flow?", American Journal of Physics 66, 392–395, 1998, https://osiris.df.unipi.it/~leporini/DFWebSite/ReviewsTg/CathedralGlasses.pdf). A 1999 revision with Gupta lowered the estimate to about 10²³ years, still beyond the age of the universe (DoITPoMS, https://www.doitpoms.ac.uk/tlplib/glass-transition/myth.php). The turn uses only "longer than the age of the universe", which both estimates support. "Entered as a solid for the duration" is the play. Whether glass is classed as a solid or a liquid is a definitional question these notes do not settle.
+
+3. The bitter defendant. Light in the forcing sheds would restart photosynthesis and make the rhubarb more bitter (Food Republic, cited for PPLX-HUMOR-11).
+
+4. A hundred watts per juror. "The average human body emits about 100 watts of heat at rest" (The Conversation, https://theconversation.com/heres-one-way-to-burn-less-fossil-fuel-use-human-energy-to-heat-buildings-instead-181525). The figure varies with body size and activity.
+
+5. The jury's fuel. The jury consumed the evidence in GPT-HUMOR-07, and GROK-HUMOR-03 entered the pie's energy contribution to the jury. That the thermostat could actually stop calling for fuel depends on the building's size and heat loss, which are not given. It is not a claim.
