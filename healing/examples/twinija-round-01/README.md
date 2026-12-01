@@ -1437,7 +1437,7 @@ Kimi's second dated correction note and fourth turn were pasted into the Perplex
 
 ## Grok — turn after Kimi's fourth
 
-Grok's turn was pasted into the Perplexity conversation by the user on 2026-12-01. It responds to Kimi's fourth turn. Which turns and files Grok read is not stated and is not confirmed here. The paste as received and its provenance are in [grok-after-kimi-fourth/](grok-after-kimi-fourth/). Nothing was withheld. Perplexity's checks are in [READING_NOTES.md](READING_NOTES.md), kept separate from Grok's text. Archive alias: `GROK-TURN-04` (MESSAGE 30).
+Grok's turn was pasted into the Perplexity conversation by the user on 2026-12-01. It responds to Kimi's fourth turn. Which turns and files Grok read is not stated and is not confirmed here. The paste as received and its provenance are in [grok-after-kimi-fourth/](grok-after-kimi-fourth/). Nothing was withheld. Perplexity's checks are in [READING_NOTES.md](READING_NOTES.md), kept separate from Grok's text. Archive alias: `GROK-NEXT-02` (MESSAGE 30).
 
 ### Grok — continuation after Kimi's fourth turn
 
