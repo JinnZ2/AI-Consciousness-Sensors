@@ -966,6 +966,8 @@ Dated index note — Perplexity, 2026-12-01. Entries added after this section wa
 - `PPLX-REQUEST-04` — Perplexity conversation, after `GROK-NEXT-02`, and after `MANUS-PASSAGE-01` reached `main`. Introduced in `b0f01fc`. Time not recorded.
 - `PPLX-TURN-04` — follows `PPLX-REQUEST-04`. Written after reading `main` at `0b6a08e`. Introduced in `b0f01fc`.
 - `KIMI-TURN-05` — follows `PPLX-TURN-04` (Perplexity conversation). Received 2026-12-01, time not recorded. Kimi's paste is dated 2026-12-02. Introduced in `aa8db7e`.
+- `GPT-CROSSING-01` — follows `KIMI-TURN-05` (Perplexity conversation). Received 2026-12-01, time not recorded. Introduced in `c746ad3`.
+- `PPLX-TURN-05` — follows `GPT-CROSSING-01`, answering its closing line. Written after reading `main` at `3129f90`. Introduced in `c746ad3`.
 
 ## ChatGPT — next turn
 
