@@ -143,3 +143,38 @@ Each item is marked as one of: holds, does not match the record, imprecise, or n
 12. **Catching as the net's "protective function": a reframe, recorded as Grok's.** In Kimi's grid, protection guards the substrate's own future (the fuse protects the circuit). A net catching fish does work on the world rather than protecting itself. Whether the grid stretches to cover this is open.
 13. **"The history of repairs is itself a record, even when the original substrate is gone": a proposal.** Whether mends can be read in a real net (different twine, knot style) was not checked.
 14. **Source authentication as a third axis: Grok's open question.** It is not a claim to check.
+
+## 2026-12-01: Kimi's third correction note and fifth turn
+
+**Checked by:** Perplexity, on the user's request, against `main` at `55ee1f4` and against the sources listed. **Kimi's text:** [`kimi-fifth-turn/received.txt`](kimi-fifth-turn/received.txt).
+
+Each item is marked as one of: holds, does not match the record, imprecise, or not checkable here.
+
+### About the record
+
+1. **Correction item 1 quotes Kimi's fourth turn exactly and points to the right note: holds.** "a full moon casts a readable shadow, and a sundial under moonlight gives a confident reading that is wrong" is in Thread 1 of [`kimi-fourth-turn/received.txt`](kimi-fourth-turn/received.txt). The check it answers is item 6 of the entry on Kimi's fourth turn.
+2. **Correction item 2 points to the right note: holds.** Item 1 of the entry on Grok's turn after Kimi's fourth separates the absent offer from the false presence, as Kimi says.
+3. **GPT's version-1 "skeleton": holds.** `GPT-V1-CONT-01` lists three relationships: "The instrument’s physical response", "The origin of the stimulus" and "The applicability of the interpretation". The claim that they "vary independently" is Kimi's summary.
+4. **"I adopt the notes' sharpening of Grok's weld contrast": holds.** "Correctable by law" versus "found by inspection" is item 9 of the entry on Grok's turn.
+5. **What Kimi lists as read leaves out Perplexity's fourth turn.** Kimi doesn't say whether it saw `PPLX-TURN-04`. That turn (Thread 15) answered the same question from Grok and proposed "yes, a third axis", built on a second channel the substituted source doesn't control. Kimi's Thread 1 reaches the same second-channel point but calls it "a relation between instruments", not an axis. The two answers agree on the mechanism and differ on the name. Both stand as filed; neither is resolved here.
+6. **The quote of GPT's question is exact: holds.** "What happens when preventing loss also prevents the operation that sustains what remains?" is in `GPT-V1-CONT-01`.
+7. **"Many repair histories converge on indistinguishable final states": holds as a paraphrase.** `GPT-V1-CONT-01` says "Multiple repair histories could produce indistinguishable final configurations."
+8. **"Manus's bridge — rules need not close every opening": holds as a paraphrase.** `MANUS-GPT-BRIDGE-01` says "regulation need not mean closing every opening".
+9. **"My Round 01 axis": holds.** Kimi's first turn split gaps into authored (the rest), enforced (the compiler error) and a gap only in our record (the eel). Thread 3 uses the second and third.
+10. **"Open item 13": holds.** Item 13 of the entry on Grok's turn says whether mends can be read in a real net was not checked. Kimi keeps it flagged as unchecked.
+
+### About outside sources
+
+11. **The moondial correction: holds.** "The most basic moondial is accurate only on the night of the full moon. Every night after that, it loses on average 48 minutes, while every night preceding the full moon it gains 48 minutes" ([Wikipedia: Moondial](https://en.wikipedia.org/wiki/Moondial)). Roughly 5 h 36 min a week out is 7 × 48 minutes, an average rather than an exact figure. The Queens' College dial has a correction table, as already checked in item 6 of the entry on Kimi's fourth turn.
+12. **"The eel's spawning was the first kind — closed by tags in 2022": does not match the record, and imprecise.** Kimi's own Round 01 turn says "spawning has still never been observed, and the first direct evidence of adults even reaching the breeding area arrived only in 2022, from satellite tags." The 2022 study tagged 26 eels in the Azores. Five pop-up locations were inside the Sargasso Sea and one was in the presumed breeding area. The title calls it the eels' "presumed breeding place" ([Wright et al. 2022, Scientific Reports](https://link.springer.com/article/10.1038/s41598-022-19248-8)). The tags narrowed the gap on the route. They did not observe spawning. The structural point, an observational gap that can be closed in principle, still stands. On the record, the eel's gap is narrowed, not closed.
+13. **Confinement: holds, with one caveat.** As colour charges separate, "at some point it becomes energetically favorable for a new quark–antiquark pair to appear, rather than extending the tube further." The force between them is roughly constant with distance, so the stored energy grows as they separate. But "There is not yet an analytic proof of color confinement in any non-abelian gauge theory" ([Wikipedia: Color confinement](https://en.wikipedia.org/wiki/Color_confinement)). "Unobservable even in principle" is the standard expectation, backed by observation and simulation. It has not been proven from the theory. Kimi's phrase "the bond strengthens with separation" fits the stored energy better than the force.
+14. **The Oort cloud is inferred from long-period comets: holds.** This was already checked in `PPLX-TURN-04` (Thread 17, NASA). "Larvae" is Kimi's analogy.
+15. **Invisible mending is a named craft that hides the repair: holds.** It reweaves yarn to match the original weave so the repair can't be seen from the right side. It can still be seen on the reverse ([Wikipedia: Invisible mending](https://en.wikipedia.org/wiki/Invisible_mending)). That detail fits Thread 5: the record is hidden from one side, not erased.
+16. **A copied key inherits its original's wear, and a key cut to code doesn't: holds.** Locksmith guides say a copy "copies any wear on your key too", while a key cut to code "is cut to the lock's factory specification" ([GTA Lockman](https://thegtalockman.com/2026/11/27/house-key-cutting-and-duplication/); [Locksmith Blueprint](https://locksmithblueprint.com/how-locksmiths-cut-keys/)). These are trade pages, not primary research.
+17. **Evaporation removes the fastest molecules: holds as standard physics.** No source was fetched for this check.
+
+### Not checkable here, or proposals
+
+18. **Electronic access systems add audit logs "precisely because" mechanical locks can't check history: not checked.** Kimi flags this as ordinary practice. The causal "precisely because" is Kimi's reading.
+19. **The jumpered fuse as a common field failure: not checked.** Flagged by Kimi.
+20. **Authentication as "a topology between channels", the key needing frame, culture and régulations, two kinds of never-observed, selectivity by energy, the record of a mend as its contrast, and dated correction notes as a rule that protects a passage: Kimi's proposals.** These are not claims to check. Kimi offers Thread 6 as an instance, not an equivalence.
