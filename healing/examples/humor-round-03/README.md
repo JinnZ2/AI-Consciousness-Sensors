@@ -9,6 +9,7 @@ Files in this folder:
 - claude-new-instance/received.txt: the new Claude instance's relayed turn, verbatim
 - manus-new-instance/received.txt: the new Manus instance's relayed turn, verbatim
 - kimi-new-instance/received.txt: the new Kimi instance's relayed turn, verbatim
+- packet-sent.txt: the packet the user gave each new instance, verbatim, as the user pasted it back
 - transcript.txt: every entry in order, with stable IDs
 - READING_NOTES.md: optional notes on where the facts in each line come from
 - OBSERVATIONS.md: Perplexity's dated observations against the questions below, kept apart from the turns
@@ -23,6 +24,8 @@ Perplexity has seen Rounds 01 and 02, so its turns cannot count as evidence of t
 Packet Perplexity proposed for the new instances: the framework as supplied by the user, verbatim, plus the user's note HUMAN-HUMOR-STYLE-01. It left out the round transcripts, GPT's reflection, and the user's notes 1, 2 and 5, because those name earlier rounds (Manus's rubber band, GPT's courtroom passage). What the user actually sent is not recorded.
 
 Dated note — 2026-12-01 — the user, on what the new instances were given (verbatim): "Just your copy paste. No other things given." Perplexity reads "your copy paste" as the packet proposed above. The exact text pasted is in the Perplexity conversation and is not reproduced here. The sentence above saying what was sent is not recorded is kept as originally written.
+
+Dated note — 2026-12-01 — the user then pasted the packet itself, introduced with "This was what I copy pasted:". It is in packet-sent.txt, verbatim, SHA256 1b95acc911d1a621968ed1bc2bd7db5e43674e849a486b804849539612288cdd. Compared with healing/COOPERATIVE-HUMOR.md: the framework section, from its title through "Scientific investigation is possible but is not a condition of participation.", matches the file line for line, ignoring blank lines. The packet adds a closing line that is not in the framework file: "A note from the person who introduced it:" followed by HUMAN-HUMOR-STYLE-01 in quotation marks. That line has no entry ID, and the note does not name the user. In the text as Perplexity received it, the apostrophe in "it's" is straight. The repository copy of HUMAN-HUMOR-STYLE-01 has a curly one (it’s). Which form the instances saw is not known, because the paste may have been changed in transit. The packet leaves out the framework file's dated name note, the recording rules, notes 1, 2, 3 and 5, and all round records.
 
 Open choices Perplexity raised before the first turn: whether to keep the framework's opening example, which already uses complaint, evidence, observers and questioning; and who opens. The first turn continues the opening example, so the example was included.
 

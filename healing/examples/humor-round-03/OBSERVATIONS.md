@@ -55,3 +55,9 @@ All five reached the point where parties are caught up in what they complain abo
 2026-12-01 — update after the user's statement "Just your copy paste. No other things given."
 
 The earlier lines saying what each instance was given is not recorded are kept as written. On the user's statement, all five new instances had the same packet and nothing else, apart from the Kimi instance's own memory. So the shared moves (closure, the beaver's pond silting, dams starving the delta) came from the framework and its example, not from seeing each other's turns. Grok's, Manus's and Kimi's commentary outside the play was not prompted by any earlier turn. The packet included the example, so this still tests transfer with the example, not without it.
+
+2026-12-01 — update after the user pasted the packet (packet-sent.txt)
+
+The new instances had the framework, its opening example and the delivery note, and nothing about earlier rounds. That confirms the reading in the update above. The opening example already has the beaver impounding the evidence, the sediment settling and the ocean's supply chain, so the shared moves trace to it. Neither the measuring-stick note nor the callback note was in the packet.
+
+The Kimi turn names GPT-HUMOR-07 and CLAUDE-HUMOR-02. Those IDs are not in the packet, so they came from somewhere else, consistent with the user's label "apparently saved memory".

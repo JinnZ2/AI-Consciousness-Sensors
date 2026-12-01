@@ -108,3 +108,10 @@ On what the new instances were given, verbatim:
 Just your copy paste. No other things given.
 
 Earlier entries saying what each instance saw is not recorded are kept as written. See the dated note in README.md.
+
+==================================================
+NOTE HUMAN-HUMOR-PACKET-02
+Participant: the user (JinnZ2)
+Date: 2026-12-01
+The user pasted the packet given to the new instances, introduced with "This was what I copy pasted:". Verbatim copy: packet-sent.txt (SHA256 in PROVENANCE.md).
+==================================================
