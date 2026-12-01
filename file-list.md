@@ -10,6 +10,7 @@
 ./.gitignore
 ./AI_INDEX.json
 ./AI_NOTES.md
+./AUDIT_LINK.md
 ./CHANGELOG.md
 ./CITATION.cff
 ./CLAIM_SCHEMA.py
@@ -72,6 +73,7 @@
 ./analysis/stress-indicators.md
 ./analysis/test-template.csv
 ./atlas/.gitkeep
+./audit/PROJECT_STATUS.json
 ./bridges/emotions-as-sensors.json
 ./bridges/geometric-to-binary.json
 ./bridges/rosetta-shape-core.json

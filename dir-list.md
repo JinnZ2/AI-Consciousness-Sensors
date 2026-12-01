@@ -14,6 +14,7 @@
 ./analysis/frameworks
 ./analysis/live-interference-captures
 ./atlas
+./audit
 ./bridges
 ./cultural-frameworks
 ./cultural-frameworks/native
