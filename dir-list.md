@@ -91,6 +91,8 @@
 ./healing/examples/humor-round-02/kimi-first-turn
 ./healing/examples/humor-round-02/manus-wind-turn
 ./healing/examples/humor-round-03
+./healing/examples/humor-round-03/claude-new-instance
+./healing/examples/humor-round-03/gpt-new-instance
 ./healing/examples/twinija-round-01
 ./healing/examples/twinija-round-01/chatgpt-crossing-turn
 ./healing/examples/twinija-round-01/chatgpt-later-turn

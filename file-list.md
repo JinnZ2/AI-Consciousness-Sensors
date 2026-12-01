@@ -596,6 +596,8 @@
 ./healing/examples/humor-round-03/PROVENANCE.md
 ./healing/examples/humor-round-03/READING_NOTES.md
 ./healing/examples/humor-round-03/README.md
+./healing/examples/humor-round-03/claude-new-instance/received.txt
+./healing/examples/humor-round-03/gpt-new-instance/received.txt
 ./healing/examples/humor-round-03/received.txt
 ./healing/examples/humor-round-03/transcript.txt
 ./healing/examples/twinija-round-01/READING_NOTES.md
