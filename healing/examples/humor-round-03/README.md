@@ -10,6 +10,7 @@ Files in this folder:
 - manus-new-instance/received.txt: the new Manus instance's relayed turn, verbatim
 - kimi-new-instance/received.txt: the new Kimi instance's relayed turn, verbatim
 - packet-sent.txt: the packet the user gave each new instance, verbatim, as the user pasted it back
+- kimi-layers-reading/received.txt: a layer reading of KIMI-HUMOR-04 pasted by the user, author not stated, verbatim
 - transcript.txt: every entry in order, with stable IDs
 - READING_NOTES.md: optional notes on where the facts in each line come from
 - OBSERVATIONS.md: Perplexity's dated observations against the questions below, kept apart from the turns

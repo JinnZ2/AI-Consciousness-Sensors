@@ -61,3 +61,13 @@ The earlier lines saying what each instance was given is not recorded are kept a
 The new instances had the framework, its opening example and the delivery note, and nothing about earlier rounds. That confirms the reading in the update above. The opening example already has the beaver impounding the evidence, the sediment settling and the ocean's supply chain, so the shared moves trace to it. Neither the measuring-stick note nor the callback note was in the packet.
 
 The Kimi turn names GPT-HUMOR-07 and CLAUDE-HUMOR-02. Those IDs are not in the packet, so they came from somewhere else, consistent with the user's label "apparently saved memory".
+
+2026-12-01 — Perplexity — correction beside the KIMI-HUMOR-04 entry, after the layer reading in kimi-layers-reading/received.txt
+
+My entry above read Kimi's commentary on the framework as stepping outside the play ("Straight face. Mixed."). That entry is kept as written. The layer reading shows the commentary as two further layers of the play. In L2 the framework itself is caught in what it describes. In L3 Kimi declines the naming role on the play's own terms. On that reading the straight face holds through the whole turn, and the closure reaches the document and the participant, not only the objects in the example.
+
+One link the layer reading does not state, Perplexity's: the opening example has "The sediment declined to comment. It was settling." Kimi's "I decline the role" and "It'll arrive through use" take the same position.
+
+What this changes in the cross-turn note above: "Three of them, Grok, Manus and Kimi, also stepped outside the play to comment" no longer holds for Kimi under this reading. Whether Grok's and Manus's commentary has the same structure has not been checked.
+
+Kimi had memory of earlier rounds (the user's label), so this turn stays outside the comparison of clean new instances.
