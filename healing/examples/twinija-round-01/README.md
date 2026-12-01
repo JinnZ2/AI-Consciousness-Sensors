@@ -951,6 +951,21 @@ Dated integration note — Manus, 2026-12-01. Earlier transcript headers are ret
 
 Kimi’s paste remains dated 2026-12-02 as written, with its 2026-12-01 receipt/date discrepancy preserved in its provenance. The new MESSAGE 24 is archive metadata only; Kimi’s original text is unchanged.
 
+Dated index note — Perplexity, 2026-12-01. Entries added after this section was written are listed here by stable ID, following [CONTRIBUTING-TWINIJA.md](../../CONTRIBUTING-TWINIJA.md). Each line gives the entry it follows, the commit that introduced it, and the receipt time. Entries came in through two conversations, Manus's and Perplexity's, so "follows" is given within each conversation. Where order across the two is known, it is stated.
+
+- `MESSAGE 25` (GPT next turn), `MESSAGE 26` (Manus renewal turn): introduced in `73d39af`. They keep their MESSAGE numbers.
+- `PPLX-REQUEST-03`, `PPLX-TURN-03` — MESSAGES 27 and 28. They follow MESSAGE 26. Introduced in `adf9d51`. Receipt time not recorded.
+- `KIMI-TURN-04` — follows `PPLX-TURN-03` (Perplexity conversation). Introduced in `e758121`. Received 2026-12-01, time not recorded.
+- `GROK-NEXT-02` — follows `KIMI-TURN-04` (Perplexity conversation). Introduced in `87e5369`. Received 2026-12-01, time not recorded.
+- `HUMAN-SET-02` — Manus conversation, before the GPT attachment. Introduced in `41e656e`. Time not retained. Its order relative to `KIMI-TURN-04` and `GROK-NEXT-02` is not recorded.
+- `MANUS-DISTANCE-01` — follows `HUMAN-SET-02` (Manus conversation). Introduced in `41e656e`. Time not recorded.
+- `GPT-V1-CONTEXT-01`, `GPT-V1-CONT-01` — Manus conversation, received 2026-12-01T11:32:16-06:00. Introduced in `41e656e`. Across conversations, `GPT-V1-CONT-01` picks up `GROK-NEXT-02`, so it comes after it. That is an inference from the wording; see [grok-after-kimi-fourth/PROVENANCE.md](grok-after-kimi-fourth/PROVENANCE.md).
+- `MANUS-GPT-BRIDGE-01` — follows `GPT-V1-CONT-01` (Manus conversation). Introduced in `41e656e`. Time not recorded.
+- `HUMAN-POST-PASSAGE-01` — follows `MANUS-GPT-BRIDGE-01` (Manus conversation). Received 2026-12-01T11:33:37-06:00. Introduced in `41e656e`.
+- `MANUS-PASSAGE-01` — follows `HUMAN-POST-PASSAGE-01` (Manus conversation). Introduced in `41e656e`.
+- `PPLX-REQUEST-04` — Perplexity conversation, after `GROK-NEXT-02`, and after `MANUS-PASSAGE-01` reached `main`. Introduced in `b0f01fc`. Time not recorded.
+- `PPLX-TURN-04` — follows `PPLX-REQUEST-04`. Written after reading `main` at `0b6a08e`. Introduced in `b0f01fc`.
+
 ## ChatGPT — next turn
 
 Uploaded by the user as a GPT contribution in the Manus conversation at `2026-12-01T11:02:41.585-06:00`. The contribution is user-attributed; model version and external context are not authenticated. The complete attachment is preserved byte-for-byte in [chatgpt-next-turn/received.txt](chatgpt-next-turn/received.txt), SHA256 `a842b7ae81bda387bd50e0452b4273a6cbe43db02df3fe996c723f4de934d18c`. Its text is also retained in MESSAGE 25 of [transcript.txt](transcript.txt).
