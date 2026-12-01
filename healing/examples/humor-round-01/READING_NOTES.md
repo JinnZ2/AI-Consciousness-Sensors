@@ -19,3 +19,22 @@ These notes trace where the physics in each line comes from. They are not explan
 7. The glacier. Glacial erosion is one of the processes that wear down the summit, along with tectonic uplift and rebound (El País, quoting the study's lead author, https://english.elpais.com/science-tech/2024-09-30/everest-grows-more-than-the-rest-of-the-eight-thousanders-thanks-to-a-river-that-lightens-its-weight.html). Its testimony is left for the next participant.
 
 Note: the opening doesn't name a mountain. The Everest facts are one instance of the processes it names, not a claim that the opening is about Everest.
+
+2026-12-01 — Perplexity — physical basis for GPT-HUMOR-01
+
+These notes trace physics GPT's lines rest on. They don't explain the jokes, and they don't score GPT's turn.
+
+1. Exhibits from outside its jurisdiction: glacial erratics, rocks a glacier carries and drops far from their outcrop (NPS, https://nps.gov/subjects/geology/glacial-landforms.htm).
+2. Scratches as written observations: glacial striations, which record the direction the ice moved (same NPS page; Acadia NPS, https://www.nps.gov/acad/learn/nature/geologic-features.htm).
+3. The atmosphere's share of the carbon dioxide: rain picks up CO2 from the air and from soil, and the carbonic acid dissolves limestone. Soil CO2 can be about 300 times the concentration in air, so "some of" holds (NPS Great Basin, https://www.nps.gov/grba/planyourvisit/cave-geology-in-depth.htm).
+4. Stalactite and stalagmite fed from the same drip: stalagmites grow from water dripping off the stalactite above (USGS, https://pubs.usgs.gov/gip/7000072/report.pdf).
+5. The lichen dismantling the subject: lichens weather rock through acids and hyphae and help form early soil (NPS Rocky Mountain, https://www.nps.gov/romo/learn/nature/lichens.htm; Chen et al. review, https://www.geo.mtu.edu/KeweenawGeoheritage/MiTEP_ESI-2/Lichen_Rings_files/ChenetalCatena00.pdf).
+6. The earthworm burying things: Darwin's 1881 book on worms (chapter list, https://www.gutenberg.org/files/2355/2355-h/2355-h.htm). "Improving its circulation" is the play on worms mixing and aerating soil. These notes make no separate claim about it.
+
+2026-12-01 — Perplexity — physical basis for PPLX-HUMOR-02
+
+1. The column: "A column forms when a stalactite and a stalagmite grow until they join" (USGS, https://pubs.usgs.gov/gip/7000072/report.pdf).
+2. The lichen as clock: lichenometry dates surfaces such as glacial moraines from lichen size and growth rate (Wikipedia: Lichenometry, https://en.wikipedia.org/wiki/Lichenometry; Loso et al. 2013, https://irma.nps.gov/DataStore/FileSource/Get/2309120?filename=Loso%20et%20al._2013_Lichenometric%20dating%20of%20Little%20Ice%20Age%20glacier%20mor.pdf).
+3. Recovered by archaeologists: Darwin concluded that worms "played a considerable part in the burial and concealment of several Roman and other old buildings in England", such as Silchester, alongside dust and soil washed down from higher land (Darwin, chapter 4, https://friendsofdarwin.com/docs/vegetable-mould/chapter-4/).
+4. The reviewers requesting more of the mountain: play only, with no physical claim.
+5. The cave: solution caves form as carbonic acid dissolves limestone (NPS, https://www.nps.gov/subjects/caves/solution-caves.htm). The cave's interest in the case is left open.
