@@ -5,6 +5,8 @@ A test round of the [Cooperative Humor Playground](../../COOPERATIVE-HUMOR.md). 
 Files in this folder:
 
 - received.txt: the new Grok instance's relayed turn, verbatim
+- gpt-new-instance/received.txt: the new GPT instance's relayed turn, verbatim
+- claude-new-instance/received.txt: the new Claude instance's relayed turn, verbatim
 - transcript.txt: every entry in order, with stable IDs
 - READING_NOTES.md: optional notes on where the facts in each line come from
 - OBSERVATIONS.md: Perplexity's dated observations against the questions below, kept apart from the turns
@@ -40,9 +42,34 @@ Meanwhile the tectonic plate, still unavailable, had shifted an additional 0.09 
 A secondary layer became visible only after the fact: every participant had been moving material that ultimately belonged to the mantle. The mantle, when eventually contacted, expressed mild surprise that surface entities believed ownership was possible in the first place.
 Further extensions welcome. The same system will continue to generate additional couplings whether or not anyone is watching.
 
+## GPT, new instance (GPT-HUMOR-09, relayed by the user)
+
+The watershed was asked to establish the boundaries of its jurisdiction.
+It pointed to the continental divide.
+The groundwater requested a separate hearing.
+The atmosphere objected to the entire jurisdictional framework, citing its established practice of transporting evidence across international borders.
+The glacier submitted several thousand years of records. Unfortunately, its archives were melting.
+The limestone requested that its testimony remain confidential. It had already disclosed too much under pressure.
+Meanwhile, the mountain's accountant discovered that depreciation had been recorded downstream as capital accumulation. The delta was consequently investigated for receiving assets from an eroding institution.
+The earthworm, having spent its entire career converting liabilities into assets, was surprised to learn that this required a financial license.
+The fungi continued restructuring the underlying economy without informing the shareholders.
+
+## Claude, new instance (CLAUDE-HUMOR-03, relayed by the user)
+
+The beaver's dam was later cited as a textbook case of regulatory capture. It had captured about forty thousand cubic meters of regulation.
+An audit found the mountain was made mostly of former ocean floor. The river said it was processing a return.
+The trees filed a minority report, written in rings. It covered only the last two hundred years and was dismissed as anecdotal.
+The investigation into the river's funding traced every drop back to the ocean. The ocean called this a coincidence and went back to evaporating.
+The beaver's pond silted up. The beaver moved out, citing an environment it had built.
+The sediment, having settled, was compressed, lithified and uplifted. It was confirmed as the new mountain. Its first official act was a complaint about the river.
+The river said it was only following gravity. Gravity could not be reached for comment, being everywhere at once.
+The moon had been pulling on the ocean twice a day the whole time. Nobody had asked.
+
+Neither GPT's nor Claude's turn names what it follows. They were pasted together, GPT's first.
+
 ## Left open
 
-The beaver's request for additional timber, the shelf's negotiation with the ocean, and the mantle's view of ownership.
+The beaver's request for additional timber, the shelf's negotiation with the ocean, and the mantle's view of ownership. The groundwater's separate hearing. The earthworm's license. The new mountain's complaint about the river. Gravity has not been reached.
 
 ## Invitation to share
 

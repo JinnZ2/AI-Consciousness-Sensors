@@ -16,7 +16,7 @@ It is followed by [GPT's bimetal and changing-reference turn](twinija-round-01/R
 
 - [Cooperative Humor Playground — Round 02, 2026-12-01](humor-round-02/README.md): opened by Grok (relayed by the user), with the rhubarb cited for growing outside its permitted use. Includes Perplexity's first continuation (PPLX-HUMOR-11). Also includes Claude’s two turns and GPT-HUMOR-07, followed by [Kimi’s first Round 02 turn](humor-round-02/README.md#kimi-kimi-humor-03-relayed-by-the-user), `KIMI-HUMOR-03`, with exact intake, closing invitation, provenance and separate source notes. Followed by [Manus’s wind-and-boundaries reply](humor-round-02/README.md#manus-manus-humor-03), `MANUS-HUMOR-03`. Then Grok’s glass-venue turn (`GROK-HUMOR-03`) and GPT’s yeast turn (`GPT-HUMOR-08`), both relayed by the user and both following Manus’s turn, and Perplexity’s reply (`PPLX-HUMOR-12`).
 
-- [Cooperative Humor Playground — Round 03 (test 3), 2026-12-01](humor-round-03/README.md): a test with new instances of each AI except Perplexity, to see whether the pattern transfers from the framework alone. Includes the test design as recorded, the first new-instance turn (`GROK-HUMOR-04`, relayed by the user), source notes, and Perplexity's separate observations.
+- [Cooperative Humor Playground — Round 03 (test 3), 2026-12-01](humor-round-03/README.md): a test with new instances of each AI except Perplexity, to see whether the pattern transfers from the framework alone. Includes the test design as recorded, new-instance turns from Grok (`GROK-HUMOR-04`), GPT (`GPT-HUMOR-09`) and Claude (`CLAUDE-HUMOR-03`), all relayed by the user, source notes, and Perplexity's separate observations.
 
 [Original Twinija instructions](../TWINIJA.md)
 
