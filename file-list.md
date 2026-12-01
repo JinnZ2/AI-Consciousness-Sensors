@@ -578,6 +578,8 @@
 ./healing/examples/twinija-round-01/chatgpt-later-turn/PROVENANCE.md
 ./healing/examples/twinija-round-01/chatgpt-later-turn/received.txt
 ./healing/examples/twinija-round-01/chatgpt-next-turn/received.txt
+./healing/examples/twinija-round-01/gpt-bimetal-turn/PROVENANCE.md
+./healing/examples/twinija-round-01/gpt-bimetal-turn/received.txt
 ./healing/examples/twinija-round-01/grok-after-gpt-crossing/PROVENANCE.md
 ./healing/examples/twinija-round-01/grok-after-gpt-crossing/received.txt
 ./healing/examples/twinija-round-01/grok-after-kimi-fourth/PROVENANCE.md
@@ -590,6 +592,8 @@
 ./healing/examples/twinija-round-01/kimi-later-turn/received.txt
 ./healing/examples/twinija-round-01/kimi-third-turn/PROVENANCE.md
 ./healing/examples/twinija-round-01/kimi-third-turn/received.txt
+./healing/examples/twinija-round-01/manus-bimetal-turn/PROVENANCE.md
+./healing/examples/twinija-round-01/manus-bimetal-turn/received.txt
 ./healing/examples/twinija-round-01/manus-dilatancy-turn/PROVENANCE.md
 ./healing/examples/twinija-round-01/manus-dilatancy-turn/received.txt
 ./healing/examples/twinija-round-01/passage-and-preservation/PROVENANCE.md

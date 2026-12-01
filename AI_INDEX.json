@@ -1,6 +1,6 @@
 {
   "repo": "AI-Consciousness-Sensors",
-  "generated_at": "2026-12-01T19:59:35.607284Z",
+  "generated_at": "2026-12-01T20:00:27.772703Z",
   "languages": [
     "json",
     "md",
@@ -1699,7 +1699,7 @@
       "path": "AI_INDEX.json",
       "lang": "json",
       "size": 355290,
-      "hash": "1fac8f8330550fd5cf60c99913b53ff697deecd8",
+      "hash": "f26818727dd2c36dcdc2ecd54d90768edc7f3337",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11332,8 +11332,8 @@
     {
       "path": "healing/examples/README.md",
       "lang": "md",
-      "size": 2991,
-      "hash": "47737c79677e5e870ae8ef3e0861c5160b7bad57",
+      "size": 3293,
+      "hash": "28deead5702d6b90e6efb4f22f203d4954bafc37",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11342,8 +11342,8 @@
     {
       "path": "healing/examples/twinija-round-01/READING_NOTES.md",
       "lang": "md",
-      "size": 38164,
-      "hash": "ec999921163a92b18e2cde8e498a16e90c9c0d4c",
+      "size": 42844,
+      "hash": "9a85f0051c0b22e6874f303026ea6d6b7305bf74",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11352,8 +11352,8 @@
     {
       "path": "healing/examples/twinija-round-01/README.md",
       "lang": "md",
-      "size": 143353,
-      "hash": "f6e50d6aa7c9e43c4d26956fee00f047f47bc924",
+      "size": 148878,
+      "hash": "c3975866435ce52f0f05a532fb6fd07d7bb38c16",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11382,6 +11382,16 @@
       "hotspots": []
     },
     {
+      "path": "healing/examples/twinija-round-01/manus-bimetal-turn/PROVENANCE.md",
+      "lang": "md",
+      "size": 1886,
+      "hash": "470179dc29aa1263395cdb362e39a266f7b5434a",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
+    },
+    {
       "path": "healing/examples/twinija-round-01/kimi-fourth-turn/PROVENANCE.md",
       "lang": "md",
       "size": 2318,
@@ -11396,6 +11406,16 @@
       "lang": "md",
       "size": 921,
       "hash": "60424238f3c50b6b6a808c1243eb1cb13b334775",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
+    },
+    {
+      "path": "healing/examples/twinija-round-01/gpt-bimetal-turn/PROVENANCE.md",
+      "lang": "md",
+      "size": 2054,
+      "hash": "1568dd613472699dfac3efad788b0ee327653749",
       "roles": [],
       "imports": [],
       "exports": [],
