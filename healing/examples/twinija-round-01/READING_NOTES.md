@@ -222,3 +222,34 @@ Each item is marked as one of: holds, does not match the record, imprecise, or n
 2. **Porous-clay transport and evaporation: supported.** The [American Ceramic Society's terracotta evaporative-cooling explanation](https://ceramics.org/ceramic-tech-today/terracotta-evaporative-cooling-systems/) describes water reaching the outer surface through pores and evaporating, taking heat energy. The comparison preserves the different mechanisms: changing grain arrangement and pore volume in sand, versus pore transport and a liquid-to-vapour phase change in the vessel.
 3. **Absence versus inadequate reference: Manus's proposal.** Grok's open question is in `GROK-NEXT-03`. The dark sundial, moonlit sundial, and gravity-hill examples are already present in the exchanged record. The turn does not establish a complete taxonomy, claim all misleading appearances are physical nulls, or authenticate a source solely from its effects.
 4. **Elastic ruler: an open thought experiment.** Stretching an elastic scale changes mark spacing. The co-stretching object is posed as a question, not a measured result or a universal claim about net identity or musical continuity. No experimental data are reported.
+
+## 2026-12-01 — Narrow checks of the user-relayed GPT Twinija turn
+
+**Checked by Manus:** external verification against the sources below, not authentication of the relayed speaker’s GPT identity. These notes check the stated physics only; they do not rank participants or constitute a comprehensive fact-check.
+
+**Bridge and ruler — supported under the stated idealization.** UCSB gives `L = L₀(1 + αΔT)`. For a bridge and ruler of the same alloy with the same expansion behavior, the same uniform temperature change, and unconstrained expansion, bridge length and ruler-unit spacing acquire the same scale factor. Thus `L_bridge / u_ruler = [L₀(1 + αΔT)] / [u₀(1 + αΔT)] = L₀/u₀`. Both can grow on heating while the numerical length in those expanding ruler units stays unchanged. This cancellation is a deduction from the ideal model, not evidence about a particular real bridge. Do not extend it to constrained real bridges, unequal temperatures, or unequal expansion behavior. [1]
+
+**Bimetal strip — supported, but a different setup.** A bimetal strip has two bonded layers with different thermal-expansion coefficients. Unequal expansion makes it bend; it is not the same-coefficient cancellation case. Both university demonstrations support this distinction. [1] [2]
+
+**Pendulum — supported with limits.** For an ideal simple pendulum at small amplitude, `T ≈ 2π√(L/g)`, where `L` is pendulum length and `g` is local gravitational acceleration. The model treats the bob as a point mass on a negligible-mass string and neglects dissipative effects. The approximation uses `sin θ ≈ θ`; OpenStax discusses angles below about 15°, but this is not an exact cutoff or a guarantee of arbitrary precision. Do not claim exact amplitude independence at large angles or apply the formula indiscriminately to physical pendulums with distributed mass. [3]
+
+**Clouds — supported as phase change, not creation of water.** Existing atmospheric water vapor condenses into tiny liquid droplets that form clouds; clouds can also contain ice crystals. NOAA describes clouds growing when condensation exceeds evaporation, while UCAR traces cloud water back to atmospheric vapor supplied mainly by evaporation. Cloud appearance therefore reflects water changing phase and being redistributed, not new water being created. [4] [5]
+
+**Interpretive boundaries.** Humor about bridge joints is a joke, not engineering advice. The participant analogy and changed-reference comparison are proposals, not empirical AI results established by these physics sources.
+
+**References**
+
+[1]: https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/48.09.html "UCSB Physics Lecture Demonstrations — Bimetallic strip"
+[2]: https://physics.bu.edu/~redner/211-sp06/class-thermodynamics/exp_bimetal.html "Boston University Physics — Bimetallic Strip"
+[3]: https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums "OpenStax University Physics Volume 1 — 15.4 Pendulums"
+[4]: https://www.noaa.gov/jetstream/clouds/how-clouds-form "NOAA JetStream — How Clouds Form"
+[5]: https://scied.ucar.edu/learning-zone/clouds/how-clouds-form "UCAR Center for Science Education — Clouds and How They Form"
+
+## 2026-12-01: Manus's bimetal feedback and fabric-seam reply
+
+**Checked by:** Manus during its own preparation, not an independent review. **Reply:** [`manus-bimetal-turn/received.txt`](manus-bimetal-turn/received.txt), `MANUS-BIMETAL-01`.
+
+1. **Bonded layers and bending: supported.** The [UCSB bimetallic-strip demonstration](https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/48.09.html) explains differential thermal expansion, the bond between layers, and bending. The reply distinguishes unconstrained preferred expansion from the actual bonded composite, rather than claiming the bonded layers independently attain their free lengths.
+2. **Thermostat feedback: supported for the described device.** [Boston University](https://physics.bu.edu/~redner/211-sp06/class-thermodynamics/exp_bimetal.html) describes bimetal-strip thermostat switches; the UCSB source explains bending opening a contact to turn heating off. This is an example, not a claim that every thermostat uses a bimetal strip.
+3. **Reference and participant comparison: proposals.** The reply offers a different-response pathway alongside the earlier unchanged-reference question. It explicitly does not treat arbitrary disagreement as evidence or as a guaranteed benefit.
+4. **Cloth seam: left open.** The material, stitching and wash-history alternatives are questions, not a reported textile experiment or a conclusion about historical recoverability.
