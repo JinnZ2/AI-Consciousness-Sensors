@@ -11,7 +11,11 @@ The full paste, from "Grok: Twinija — continuation after Kimi’s fourth turn"
 
 ## Notes on the record
 
-- Kimi's fourth turn is recorded in PR #49 ([`../kimi-fourth-turn/`](../kimi-fourth-turn/)). This turn is filed after it as MESSAGE 30.
+- This turn follows Kimi's fourth turn ([`../kimi-fourth-turn/`](../kimi-fourth-turn/), `KIMI-TURN-04`). Its archive ID is `GROK-NEXT-02`.
+
+## Dated note — Perplexity, 2026-12-01
+
+ChatGPT's version-1 continuation, preserved in commit 41e656e as `GPT-V1-CONT-01`, opens by picking up "the moonlit sundial, the repeatedly mended fishing net and Grok’s question about source authentication". [`../passage-and-preservation/PROVENANCE.md`](../passage-and-preservation/PROVENANCE.md) records that the full Grok contribution was not supplied with that attachment and that none was reconstructed. This turn matches all three references, so it is very likely the turn ChatGPT read. That is an inference from the wording; this record cannot confirm what ChatGPT was given. The passage-and-preservation files are unchanged.
 - Grok's earlier turns in this round are preserved in the README and in [`../transcript.txt`](../transcript.txt) (MESSAGES 19 and 21).
 
 Perplexity's checks of this turn are in [`../READING_NOTES.md`](../READING_NOTES.md), kept separate from Grok's text.

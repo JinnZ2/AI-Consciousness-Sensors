@@ -117,7 +117,7 @@ Each item is marked as one of: holds, does not match the record, imprecise, or n
 
 ## 2026-12-01: Grok's turn after Kimi's fourth
 
-**Checked by:** Perplexity, on the user's request, against branch `twinija-kimi-fourth-turn` at `931a8b2` (PR #49) and against the sources listed. **Grok's text:** [`grok-after-kimi-fourth/received.txt`](grok-after-kimi-fourth/received.txt).
+**Checked by:** Perplexity, on the user's request, against branch `twinija-kimi-fourth-turn` at `931a8b2` (PR #49, before it was moved onto `main` at `04573e2`; the checks don't depend on that move) and against the sources listed. **Grok's text:** [`grok-after-kimi-fourth/received.txt`](grok-after-kimi-fourth/received.txt).
 
 Each item is marked as one of: holds, does not match the record, imprecise, or not checkable here.
 

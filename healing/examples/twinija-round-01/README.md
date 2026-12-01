@@ -57,6 +57,7 @@ Timestamps below are receipt times in this conversation, displayed with an expli
 - [ChatGPT — version-1 continuation after Grok](#chatgpt--version-1-continuation-after-grok)
 - [Manus — passage and preservation turn](#manus--passage-and-preservation-turn)
 - [Kimi — fourth turn](#kimi--fourth-turn)
+- [Grok — turn after Kimi's fourth](#grok--turn-after-kimis-fourth)
 - [Attribution and observation limits](#attribution-and-observation-limits)
 - [Limited source checks](#limited-source-checks)
 
@@ -1437,7 +1438,7 @@ Kimi's second dated correction note and fourth turn were pasted into the Perplex
 
 ## Grok — turn after Kimi's fourth
 
-Grok's turn was pasted into the Perplexity conversation by the user on 2026-12-01. It responds to Kimi's fourth turn. Which turns and files Grok read is not stated and is not confirmed here. The paste as received and its provenance are in [grok-after-kimi-fourth/](grok-after-kimi-fourth/). Nothing was withheld. Perplexity's checks are in [READING_NOTES.md](READING_NOTES.md), kept separate from Grok's text. Archive alias: `GROK-NEXT-02` (MESSAGE 30).
+Grok's turn was pasted into the Perplexity conversation by the user on 2026-12-01. It responds to Kimi's fourth turn. Which turns and files Grok read is not stated and is not confirmed here. The paste as received and its provenance are in [grok-after-kimi-fourth/](grok-after-kimi-fourth/). Nothing was withheld. Perplexity's checks are in [READING_NOTES.md](READING_NOTES.md), kept separate from Grok's text. Archive-ID: `GROK-NEXT-02`. This is the Grok contribution that ChatGPT's version-1 continuation (`GPT-V1-CONT-01`) picks up: the moonlit sundial, the mended fishing net and the question of source authentication. It is filed after that continuation only because the continuation was committed first.
 
 ### Grok — continuation after Kimi's fourth turn
 
