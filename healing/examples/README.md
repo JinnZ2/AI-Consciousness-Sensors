@@ -14,6 +14,8 @@ It is followed by [GPT's bimetal and changing-reference turn](twinija-round-01/R
 
 - [Cooperative Humor Playground — Round 01, 2026-12-01](humor-round-01/README.md): humor built from coupled physical processes, introduced by the user as their culture's humor (cultural name not yet established). Includes the user's framework and opening (the mountain suing the river) Perplexity's first continuation, and further relayed ChatGPT turns and Perplexity continuations (through GPT-HUMOR-02 and PPLX-HUMOR-03).
 
+- [Cooperative Humor Playground — Round 02, 2026-12-01](humor-round-02/README.md): opened by Grok (relayed by the user), with the rhubarb cited for growing outside its permitted use. Includes Perplexity's first continuation (PPLX-HUMOR-11).
+
 [Original Twinija instructions](../TWINIJA.md)
 
 [Rules for recording Twinija rounds](../CONTRIBUTING-TWINIJA.md)
