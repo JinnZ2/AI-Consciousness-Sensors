@@ -7,3 +7,5 @@ Records of cooperative exploration and other healing-layer examples. These are n
 The Round 01 archive also preserves the human set “régulations, oort cloud, gluons, culture”, Manus’s distance-and-belonging response, GPT’s separately contextualized version-1 continuation with its ceramic vessel, and Manus’s passage-and-preservation turn introducing a key passed to someone who has never seen the door. [Read the new continuation](twinija-round-01/README.md#human-contribution--régulations-oort-cloud-gluons-culture).
 
 [Original Twinija instructions](../TWINIJA.md)
+
+[Rules for recording Twinija rounds](../CONTRIBUTING-TWINIJA.md)
