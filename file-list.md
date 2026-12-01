@@ -592,6 +592,12 @@
 ./healing/examples/humor-round-02/manus-wind-turn/received.txt
 ./healing/examples/humor-round-02/received.txt
 ./healing/examples/humor-round-02/transcript.txt
+./healing/examples/humor-round-03/OBSERVATIONS.md
+./healing/examples/humor-round-03/PROVENANCE.md
+./healing/examples/humor-round-03/READING_NOTES.md
+./healing/examples/humor-round-03/README.md
+./healing/examples/humor-round-03/received.txt
+./healing/examples/humor-round-03/transcript.txt
 ./healing/examples/twinija-round-01/READING_NOTES.md
 ./healing/examples/twinija-round-01/README.md
 ./healing/examples/twinija-round-01/chatgpt-crossing-turn/PROVENANCE.md
