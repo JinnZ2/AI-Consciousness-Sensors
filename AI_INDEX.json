@@ -1,6 +1,6 @@
 {
   "repo": "AI-Consciousness-Sensors",
-  "generated_at": "2026-12-01T19:10:30.849190Z",
+  "generated_at": "2026-12-01T19:11:18.389517Z",
   "languages": [
     "json",
     "md",
@@ -1698,8 +1698,8 @@
     {
       "path": "AI_INDEX.json",
       "lang": "json",
-      "size": 352172,
-      "hash": "4eabdac6fca450516280019fae48cf2d89546251",
+      "size": 353170,
+      "hash": "acba7ef8566561507d5a0d0239b227155bb2640e",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -8754,7 +8754,7 @@
       "path": "AI_NOTES.md",
       "lang": "md",
       "size": 38776,
-      "hash": "4b524a5108f8673d08acaad7ac8b5792efcbf224",
+      "hash": "c1acac66d1cf7f8da6786199b43a63929a5df6d6",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -8765,8 +8765,8 @@
     {
       "path": "file-list.md",
       "lang": "md",
-      "size": 65192,
-      "hash": "4aaf81c7220c6310b4a6a615198107799ac8d394",
+      "size": 65458,
+      "hash": "703dabd122f1b50c2f18f79b4ffff2fbdf39dfd3",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -8954,8 +8954,8 @@
     {
       "path": "dir-list.md",
       "lang": "md",
-      "size": 3829,
-      "hash": "bb975da7ece936665041bc5486a0cf78e38f6a5b",
+      "size": 3864,
+      "hash": "ce2895280e2b00b304627d937418bd057a9534f6",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11322,8 +11322,8 @@
     {
       "path": "healing/examples/README.md",
       "lang": "md",
-      "size": 2063,
-      "hash": "795e7a3be93a006ddaf040129d0072ec6cc61af6",
+      "size": 2095,
+      "hash": "cce43f810a2f2a1e2cdba6f76862f83111b1ea01",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11342,8 +11342,8 @@
     {
       "path": "healing/examples/twinija-round-01/README.md",
       "lang": "md",
-      "size": 113149,
-      "hash": "f47330b3e0f0db3c45ec9492b55e7db4e9a9f6e3",
+      "size": 121833,
+      "hash": "e7e6d37326ab0be497945876956ed590ce87b0ae",
       "roles": [],
       "imports": [],
       "exports": [],
