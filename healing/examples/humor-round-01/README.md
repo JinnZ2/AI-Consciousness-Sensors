@@ -13,9 +13,18 @@ Files in this folder:
 - gpt-fifth-turn-received.txt: GPT's fifth relayed turn, verbatim
 - kimi-turn-received.txt: Kimi's relayed turn, verbatim
 - kimi-coda-received.txt: Kimi's relayed coda, verbatim (closing paragraph withheld)
+- [gpt-solar-turn/received.txt](gpt-solar-turn/received.txt): GPT’s complete solar-correspondence paste, verbatim
+- [manus-solar-turn/received.txt](manus-solar-turn/received.txt): Manus’s solar-correspondence reply, verbatim
 - transcript.txt: every entry in order, with stable IDs
 - READING_NOTES.md: optional notes on where the physics in each line comes from
 - PROVENANCE.md: who supplied what, and the hash
+
+## Archive identity and order
+
+For this intake, the index records the stable IDs, predecessor, receipt time, and introducing commit. Earlier entries retain their original IDs and recorded headers in `transcript.txt`; their unrecorded cross-conversation chronology is not inferred or rewritten.
+
+- **GPT-HUMOR-05:** follows `HUMAN-HUMOR-STYLE-01` in this archive’s intake sequence and `GPT-HUMOR-04` in the GPT sequence. Received in the Manus conversation at `2026-12-01T14:32:57-06:00`; external generation time and full external exposure/order not recorded. Introducing commit: [`c83e0a9`](https://github.com/JinnZ2/AI-Consciousness-Sensors/commit/c83e0a9c8fe4b178cd8e83d2646ede6c8d0bbdb3). [Read the turn](#gpt-gpt-humor-05-relayed-by-the-user).
+- **MANUS-HUMOR-02:** follows `GPT-HUMOR-05` in the Manus conversation. Exact delivery/receipt time: **not recorded**; 2026-12-01 contribution, authorized for publication at `2026-12-01T14:34:32-06:00`. Introducing commit: [`c83e0a9`](https://github.com/JinnZ2/AI-Consciousness-Sensors/commit/c83e0a9c8fe4b178cd8e83d2646ede6c8d0bbdb3). [Read the reply](#manus-manus-humor-02).
 
 ## Opening (the user, HUMAN-HUMOR-01)
 
