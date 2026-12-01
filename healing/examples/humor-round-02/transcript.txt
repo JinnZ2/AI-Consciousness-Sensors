@@ -186,6 +186,7 @@ ENTRY GPT-HUMOR-08
 Participant: GPT (model unknown), relayed by the user (JinnZ2)
 Date: 2026-12-01
 Follows: GROK-HUMOR-03 (pasted after it in the same message; GPT's heading names no predecessor)
+Dated correction — 2026-12-01 — the user, verbatim: "GPT followed Manus." GPT-HUMOR-08 follows MANUS-HUMOR-03, not GROK-HUMOR-03. Grok's and GPT's turns both follow MANUS-HUMOR-03. The placement above was Perplexity's inference from paste order, and its reason (that GPT calls the yeast and sugar Grok left waiting) was wrong: Manus's turn had already left the yeast waiting for the sugar. The original line is kept.
 Verbatim copy: gpt-yeast-turn/received.txt (see PROVENANCE.md for its SHA256)
 Note: blank lines between sentences in the relay are dropped here; the received file keeps them.
 ==================================================

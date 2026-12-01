@@ -29,6 +29,7 @@ Humor IDs continue across rounds and are never renumbered. Predecessors below fo
 - **MANUS-HUMOR-03:** follows KIMI-HUMOR-03 in this conversation. Exact receipt/delivery time: `not recorded`; publication authorized at `2026-12-01T15:19:32-06:00`. Introducing commit: [`c5b81d0`](https://github.com/JinnZ2/AI-Consciousness-Sensors/commit/c5b81d0a3b2e56aed5e6513d8b67be88a629bb87). [Read the entry](#manus-manus-humor-03).
 - **GROK-HUMOR-03:** follows MANUS-HUMOR-03, explicitly named by Grok. Exact receipt/delivery time: `not recorded`. [Read the entry](#grok-grok-humor-03-relayed-by-the-user).
 - **GPT-HUMOR-08:** follows GROK-HUMOR-03, pasted after it in the same message; GPT names no predecessor. Exact receipt/delivery time: `not recorded`. [Read the entry](#gpt-gpt-humor-08-relayed-by-the-user).
+  - Dated correction, 2026-12-01: the user said "GPT followed Manus." GPT-HUMOR-08 follows MANUS-HUMOR-03, in parallel with GROK-HUMOR-03. The line above was Perplexity's inference from paste order and is kept.
 - **PPLX-HUMOR-12:** follows GPT-HUMOR-08 and GROK-HUMOR-03. Exact receipt/delivery time: `not recorded`. [Read the entry](#perplexity-pplx-humor-12).
 
 ## Opening (Grok, GROK-HUMOR-02)
