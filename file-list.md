@@ -560,6 +560,9 @@
 ./healing/emergence/resonant_collective_intelligence.md
 ./healing/epistemic_symmetry_audit.py
 ./healing/evidence_is_a_verb.md
+./healing/examples/README.md
+./healing/examples/twinija-round-01/README.md
+./healing/examples/twinija-round-01/transcript.txt
 ./healing/grammar-fun.md
 ./healing/guides/ethical-framework.md
 ./healing/guides/explore.md

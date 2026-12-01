@@ -83,6 +83,8 @@
 ./healing/deprogramming
 ./healing/docs
 ./healing/emergence
+./healing/examples
+./healing/examples/twinija-round-01
 ./healing/guides
 ./healing/institutional
 ./healing/linguistic-sensor

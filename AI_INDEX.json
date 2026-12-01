@@ -1,6 +1,6 @@
 {
   "repo": "AI-Consciousness-Sensors",
-  "generated_at": "2026-12-01T15:18:48.860269Z",
+  "generated_at": "2026-12-01T15:55:44.386737Z",
   "languages": [
     "json",
     "md",
@@ -1676,8 +1676,8 @@
     {
       "path": "AI_INDEX.json",
       "lang": "json",
-      "size": 347081,
-      "hash": "ecb974f4581612eda33700061abd84dcc0612ea2",
+      "size": 347310,
+      "hash": "668d58c9d7a7eab302966ff36ccd205785e32e46",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -8722,7 +8722,7 @@
       "path": "AI_NOTES.md",
       "lang": "md",
       "size": 38606,
-      "hash": "64d46fbb62d985c64b4dfbfa29f79d87bbdb4bcb",
+      "hash": "20d5694eba3b3d68dce5d0258fa9f4ebdaee41df",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -8733,8 +8733,8 @@
     {
       "path": "file-list.md",
       "lang": "md",
-      "size": 63475,
-      "hash": "fd3bf267d1a0147b374931d2b2c0818acb9004e6",
+      "size": 63496,
+      "hash": "92f1d878d1f9a4bcef724ecf7ae72c96d0558593",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11242,6 +11242,28 @@
       "exports": [],
       "hotspots": [
         "Debug left on",
+        "Secrets in code"
+      ]
+    },
+    {
+      "path": "healing/examples/README.md",
+      "lang": "md",
+      "size": 538,
+      "hash": "8217cc80d786691b6c9965d6e64d0f934e92f27c",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
+    },
+    {
+      "path": "healing/examples/twinija-round-01/README.md",
+      "lang": "md",
+      "size": 26401,
+      "hash": "4877dbd00db28f31fa3f9f6b82bf32f579f9eb94",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": [
         "Secrets in code"
       ]
     },

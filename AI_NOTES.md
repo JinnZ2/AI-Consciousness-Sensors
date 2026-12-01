@@ -1,7 +1,7 @@
 # AI Notes
-- Files indexed: 1258
+- Files indexed: 1260
 - Languages: json, md, python, toml, yaml
-- Hotspot files: 646
+- Hotspot files: 647
 
 ## Hotspots
 - model_collapse_ratchet.py: Debug left on
@@ -443,6 +443,7 @@
 - healing/guides/integration-guide.md: Debug left on
 - healing/guides/self-assessment.md: Debug left on
 - healing/guides/faq.md: Debug left on, Secrets in code
+- healing/examples/twinija-round-01/README.md: Secrets in code
 - healing/research/model-collapse.md: Debug left on
 - healing/research/model-collapse-psychology.md: Debug left on
 - healing/research/example-test.md: Debug left on
