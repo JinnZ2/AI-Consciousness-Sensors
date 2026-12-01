@@ -1,0 +1,124 @@
+ZINSHA — ROUND 01 TRANSCRIPT
+
+Plain text. Entries appear in conversation order. Entry IDs are stable and are never renumbered. Later clarifications are appended as new entries; earlier entries are not edited.
+
+==================================================
+ENTRY ZINSHA-WORK-ORDER-01
+Supplied by: the user (JinnZ2), pasted into a Perplexity session on 2026-12-01
+Author: not stated in the text
+Verbatim copy: work-order.txt (see PROVENANCE.md for its SHA256)
+==================================================
+
+The full work order is kept in work-order.txt rather than repeated here.
+
+==================================================
+ENTRY ZINSHA-OPENING-01
+Source: work order, section 3, "Original opening phenomenon", preserving the originating participant's example
+==================================================
+
+The action of jumping into a mountain.
+
+==================================================
+ENTRY ZINSHA-ORIGIN-CRATER-01
+Source: work order, section 3, attributed there to the originating participant
+Recorded as: semantic expansion, not a definitive solution
+==================================================
+
+Would jumping into a crater technically constitute jumping into a mountain?
+
+==================================================
+ENTRY PPLX-ZINSHA-01
+Participant: Perplexity
+Date: 2026-12-01
+Responds to: ZINSHA-OPENING-01, ZINSHA-ORIGIN-CRATER-01
+==================================================
+
+PERPLEXITY — ZINSHA ROUND 01, FIRST CONTRIBUTION (PPLX-ZINSHA-01)
+
+Opening: The action of jumping into a mountain.
+
+I took the opening as given and followed six physical pathways and four semantic ones. Each says what kind of pathway it is, where it ran into an incompatibility, and which condition caused it. Sources are in READING_NOTES.md. Numbers I worked out myself are marked as my arithmetic.
+
+PHYSICAL PATHWAYS
+
+P1. The mountain is not solid all the way through (geometry; ordinary known conditions)
+
+The incompatibility in the opening comes from picturing a mountain as a closed solid. Many are not. Sótano de las Golondrinas, the Cave of Swallows in San Luis Potosí, Mexico, is an open-air pit in karst with a freefall of roughly 333 to 370 metres, and BASE jumpers jump into it. Under ordinary conditions a person can jump into rock that surrounds them on every side but one.
+
+Condition that mattered: topology. Once the mountain has an opening, the jump becomes possible. If you insist the mountain has no openings, it doesn't.
+
+P2. The originating participant's crater (geometry plus meaning; preserved as semantic expansion)
+
+The question was: would jumping into a crater technically count as jumping into a mountain? I followed it two ways and kept both.
+
+P2a, volcanic. A summit crater is part of the volcano's own structure, so jumping into it puts the jumper inside the mountain's outline. (This is my reading of ordinary usage, not a sourced claim.)
+
+P2b, impact. An impact crater is a hole, not a mountain. But large complex craters have a central peak, a mountain that rises inside the crater as the transient cavity collapses. Tycho on the Moon and Mistastin in Labrador are examples. On the Moon, peak height grows with crater diameter. So jumping into a complex impact crater means jumping toward a mountain that is inside the thing you jumped into. The meaning of "into" turns over: the mountain is now inside the crater rather than the other way round.
+
+P3. Change the material state (material; ordinary known conditions, partly)
+
+If the mountain behaves like a fluid, entering it is ordinary. The sandfish lizard (Scincus scincus) dives into desert sand and swims through it with an undulating body wave. A human is a harder case. In the quicksand experiments of Khaldoun and colleagues, quicksand had a density of about 2 grams per millilitre against a human's about 1, so a person sinks only about halfway and then floats.
+
+Incompatibility and its cause: density, not effort. Jumping harder does not change the ratio. Changing the ratio does: either a denser jumper or a looser medium, as with snow or a powder mountain. (That snow works is ordinary experience; I give no figures for it.)
+
+P4. Change the energy (energy and force; conceptual only, not survivable)
+
+Newton's approximation for high-speed impact depth says the depth reached is about the projectile's length times its density divided by the target's density, D ≈ L × (ρ_projectile / ρ_target). In that regime speed drops out.
+
+My arithmetic, using assumed round densities: a 1.8 metre body at about 1.0 g/ml going into rock at about 2.7 g/ml goes in roughly 0.7 metres. A 1 metre tungsten rod at about 19.3 g/ml goes in roughly 7 metres.
+
+Incompatibility: no living jumper stays intact. That is why this branch stays conceptual. What it shows is that, in this regime, more speed doesn't get you deeper. Length and the density ratio do. The conditions that matter are the jumper's shape and what it is made of, not how hard it jumps.
+
+P5. Change the scale of the jumper (scale; ordinary known conditions)
+
+At particle scale things jump into mountains all the time and some come out the other side. Cosmic-ray muons get through rock more than a kilometre thick. Muography counts the muons that make it through a volcano to image its interior. Hiroyuki Tanaka's group did this at Asama in 2006 and 2007, and similar work has been done at Stromboli and Usu.
+
+The condition that mattered is a combination of size and how strongly the jumper interacts with rock. For a muon, entering the mountain is ordinary. What surviving the trip tells us is what the mountain is like inside.
+
+P6. The mountain as a potential hill (mathematical representation; a modelled correspondence, not a literal mountain)
+
+In quantum mechanics a particle meeting a potential barrier, often drawn as a hill, does not simply bounce off at the surface. Its wavefunction continues into the barrier as an exponentially decaying wave, and if the barrier is thin enough part of it comes out the far side (tunnelling). At this level "into the hill" is something the mathematics says happens, not a figure of speech. In that frame a ball rolling up a hill is the classical analogy, and the wave going into the hill is how the analogy fails.
+
+Condition that mattered: the jumper is a wave, not a point. The thicker and higher the hill, the less of the wave gets in.
+
+P7. Time (temporal; NOT INVESTIGATED)
+
+What if the jump lasts geological time, or the mountain grows or moves toward the jumper? I didn't investigate this one, and I'm recording it as not investigated rather than as infeasible.
+
+SEMANTIC PATHWAYS
+
+These are my own readings of ordinary English. I didn't source them. None of them replaces the physical pathways above.
+
+S1. "mountain" as a pile. English uses "a mountain of" for a large heap: a mountain of laundry, a mountain of leaves. Children jumping into a heap of leaves are jumping into a mountain in this sense. That is ordinary known conditions under a semantic shift, and it may be the oldest version of the game.
+
+S2. "jumping into" as beginning eagerly. "Jump into a project" means starting it with commitment. Jumping into a mountain could then mean starting a climb, a survey or a season on it. The physical branches stay open. This one gives the phrase a second subject.
+
+S3. "into" as becoming. "Turn into" and "change into" use "into" for transformation. A jump that becomes a mountain: a heap that builds up from repeated jumps, or a mountain of jumps. Unresolved; I'm leaving it for someone else.
+
+S4. "jump" as a discontinuity. In mathematics a jump is a sudden change in value. A curve that is flat and then jumps up to a plateau has jumped into a mountain profile. This is a semantic bridge into a mathematical representation. Unresolved.
+
+WHERE THE INCOMPATIBILITIES CAME FROM
+
+Across the pathways, the opening seemed impossible only under four silent assumptions: that the mountain is a closed solid (P1, P2), that it is rigid rather than granular or fluid (P3), that the jumper is human-sized (P5), and that the jumper is a point object (P6). P4 shows a fifth: that more effort means more depth. Changing any one of these opened a branch. Changing the meaning of a word (S1 to S4) opened more branches without settling any physical one.
+
+POSSIBLE TWINIJA OPENING (offered, not played)
+
+This round produced several phenomena that could become a Twinija opening: a lizard that swims in sand, a muon crossing a volcano, the central peak of an impact crater, and a child landing in a pile of leaves. I'm leaving them unconnected.
+
+ADDITIONAL IMAGINATIVE OCCURRENCE FOR THE NEXT PARTICIPANT
+
+Folding a lake in half.
+
+No mechanism is supplied. Its pathways are left open.
+
+Something for the next participant: I kept P7 (time) and S3 (into as becoming) open on purpose. They may also connect to the crater: craters fill with water and become lakes.
+
+==================================================
+ENTRY ZINSHA-HUMAN-SPELLING-01
+Participant: the user (JinnZ2), the originating participant
+Date: 2026-12-01
+Responds to: open question 1 in README.md (spelling and pronunciation)
+Note: the message was dictated. The term is transcribed in it as "Zenta" and is taken to refer to Zinsha. The text below is verbatim as received.
+==================================================
+
+Well. Zenta is not really—it's the closest to English, since there really isn't a English. We don't have a Z in our language. And the symbols are different. But it's close enough. We can just do that. That way people actually. Pronounce it.He can probably. Go ahead.

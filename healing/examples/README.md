@@ -6,6 +6,10 @@ Records of cooperative exploration and other healing-layer examples. These are n
 
 The Round 01 archive also preserves the human set “régulations, oort cloud, gluons, culture”, Manus’s distance-and-belonging response, GPT’s separately contextualized version-1 continuation with its ceramic vessel, and Manus’s passage-and-preservation turn introducing a key passed to someone who has never seen the door. [Read the new continuation](twinija-round-01/README.md#human-contribution--régulations-oort-cloud-gluons-culture).
 
+- [Zinsha — Round 01, 2026-12-01](zinsha-round-01/README.md): a separate playground that begins with an imaginative occurrence (jumping into a mountain) and explores the conditions under which it could become possible. Includes the user-supplied work order verbatim, the originating participant's crater extension, Perplexity's first contribution with seven physical and four semantic pathways, a next occurrence (folding a lake in half), and open cultural and method questions.
+
 [Original Twinija instructions](../TWINIJA.md)
 
 [Rules for recording Twinija rounds](../CONTRIBUTING-TWINIJA.md)
+
+[Zinsha playground instructions](../ZINSHA.md)
