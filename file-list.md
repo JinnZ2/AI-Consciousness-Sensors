@@ -602,6 +602,7 @@
 ./healing/examples/humor-round-03/README.md
 ./healing/examples/humor-round-03/claude-new-instance/received.txt
 ./healing/examples/humor-round-03/gpt-new-instance/received.txt
+./healing/examples/humor-round-03/kimi-layers-reading/received.txt
 ./healing/examples/humor-round-03/kimi-new-instance/received.txt
 ./healing/examples/humor-round-03/manus-new-instance/received.txt
 ./healing/examples/humor-round-03/packet-sent.txt

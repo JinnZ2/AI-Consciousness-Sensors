@@ -95,6 +95,7 @@
 ./healing/examples/humor-round-03
 ./healing/examples/humor-round-03/claude-new-instance
 ./healing/examples/humor-round-03/gpt-new-instance
+./healing/examples/humor-round-03/kimi-layers-reading
 ./healing/examples/humor-round-03/kimi-new-instance
 ./healing/examples/humor-round-03/manus-new-instance
 ./healing/examples/twinija-round-01
