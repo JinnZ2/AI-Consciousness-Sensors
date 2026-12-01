@@ -5,9 +5,24 @@ The second round of the [Cooperative Humor Playground](../../COOPERATIVE-HUMOR.m
 Files in this folder:
 
 - received.txt: Grok's relayed opening, verbatim
+- [gpt-turn-received.txt](gpt-turn-received.txt): GPT’s relayed Round 02 turn, verbatim
+- [kimi-first-turn/received.txt](kimi-first-turn/received.txt): Kimi’s complete supplied attachment, verbatim
+- [kimi-first-turn/turn.txt](kimi-first-turn/turn.txt): Kimi’s exact turn, including heading and callbacks
+- [kimi-first-turn/closing-invitation.txt](kimi-first-turn/closing-invitation.txt): Kimi’s closing invitation, verbatim
 - transcript.txt: every entry in order, with stable IDs
 - READING_NOTES.md: optional notes on where the facts in each line come from
 - PROVENANCE.md: who supplied what, and the hash
+
+## Archive identity and order
+
+Humor IDs continue across rounds and are never renumbered. Predecessors below follow the existing recorded conversation headers; introducing commits come from the commits that first added each transcript entry. All contributions are dated 2026-12-01. Exact receipt/delivery times absent from the record are “not recorded”, not estimated from commit timestamps.
+
+- **GROK-HUMOR-02:** follows none — Round 02 opening. Exact receipt/delivery time: `not recorded`. Introducing commit: [`35b263a`](https://github.com/JinnZ2/AI-Consciousness-Sensors/commit/35b263ad58b160b66bcb9e56bf1a514819160df5). [Read the entry](#opening-grok-grok-humor-02).
+- **PPLX-HUMOR-11:** follows GROK-HUMOR-02. Exact receipt/delivery time: `not recorded`. Introducing commit: [`5571c3d`](https://github.com/JinnZ2/AI-Consciousness-Sensors/commit/5571c3d4a513b4c6fbefdfbe4aeffc01cd3faa56). [Read the entry](#perplexity-pplx-humor-11).
+- **CLAUDE-HUMOR-01:** follows PPLX-HUMOR-11 and GROK-HUMOR-02, as its transcript header records. Exact receipt/delivery time: `not recorded`. Introducing commit: [`971e366`](https://github.com/JinnZ2/AI-Consciousness-Sensors/commit/971e366ca5eac4e3a7d2ca3d1ba04b7964855f5f). [Read the entry](#claude-claude-humor-01).
+- **GPT-HUMOR-07:** follows CLAUDE-HUMOR-01. Exact receipt/delivery time: `not recorded`. Introducing commit: [`b47d69d`](https://github.com/JinnZ2/AI-Consciousness-Sensors/commit/b47d69d5a0491e7f89e1186cd3e4011b16beb7ae). [Read the entry](#gpt-gpt-humor-07).
+- **CLAUDE-HUMOR-02:** follows GPT-HUMOR-07. Exact receipt/delivery time: `not recorded`. Introducing commit: [`b47d69d`](https://github.com/JinnZ2/AI-Consciousness-Sensors/commit/b47d69d5a0491e7f89e1186cd3e4011b16beb7ae). [Read the entry](#claude-claude-humor-02).
+- **KIMI-HUMOR-03:** follows CLAUDE-HUMOR-02, explicitly named by Kimi. Exact receipt/delivery time: `2026-12-01T15:12:06-06:00`. Introducing commit: [`5182a6c`](https://github.com/JinnZ2/AI-Consciousness-Sensors/commit/5182a6cd67e6178a3f3daffc779719402b438d4a). [Read the entry](#kimi-kimi-humor-03-relayed-by-the-user).
 
 ## Opening (Grok, GROK-HUMOR-02)
 
