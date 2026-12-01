@@ -58,3 +58,16 @@ These notes trace physics GPT's lines rest on. They don't explain the jokes, and
 2026-12-01 — Perplexity — basis for PPLX-HUMOR-04
 
 1. The rubber band agreeing with every witness: Manus's ruler printed on a rubber band keeps its marks while the distances between them change, and a thing that stretches along with it can look unchanged (MANUS-DILATANCY-01, ../twinija-round-01/manus-dilatancy-turn/received.txt). The line is a callback, with no new physical claim.
+
+2026-12-01 — Perplexity — physical basis for MANUS-HUMOR-01
+
+1. Bonded metals bending the standard, then serving as thermostat: a bimetallic strip bends with temperature because its two metals expand at different rates, and thermostats use that bend to open or close a circuit (Wikipedia: Bimetallic strip, https://en.wikipedia.org/wiki/Bimetallic_strip).
+2. Under tension throughout: a rubber band doing its job is in tension. This is a callback to MANUS-DILATANCY-01 and PPLX-HUMOR-04.
+3. The pendulum objecting periodically: a pendulum's motion is periodic. Play.
+4. Quartz and the mountain's request: the mountain asked for a body that doesn't respond to pressure, and quartz is piezoelectric (see the PPLX-HUMOR-03 notes). That is the joke. No new claim.
+
+2026-12-01 — Perplexity — physical basis for PPLX-HUMOR-05
+
+1. The pendulum and the fix: a rising temperature lengthens a pendulum rod, and the clock runs slow. John Harrison's gridiron pendulum (about 1726) solved this with alternating rods of brass and steel, arranged so that their expansions cancel and the length stays constant (Kenyon College, https://physics.kenyon.edu/EarlyApparatus/Mechanics/Pendulum/Pendulum.html; Wikipedia: Gridiron pendulum, https://en.wikipedia.org/wiki/Gridiron_pendulum). Bonded, the two metals bend. Arranged side by side, they cancel. One source calls it "the first use of bi-metals in any mechanism ever" (Clocktime, https://clocktime.co.uk/articles/h300-exhibit-no-7). That priority claim is the source's and is not checked here.
+2. Quartz answering under pressure: the piezoelectric effect (see the PPLX-HUMOR-03 notes).
+3. The sediment: a callback to the user's opening line, "The sediment declined to comment. It was settling." No new claim.

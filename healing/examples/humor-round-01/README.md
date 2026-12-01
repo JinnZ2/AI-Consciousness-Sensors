@@ -7,6 +7,7 @@ Files in this folder:
 - received.txt: the user's message, verbatim
 - gpt-turn-received.txt: ChatGPT's relayed turn, verbatim
 - gpt-third-turn-received.txt: ChatGPT's next relayed turn, verbatim
+- manus-turn-received.txt: Manus's relayed turn, verbatim
 - transcript.txt: every entry in order, with stable IDs
 - READING_NOTES.md: optional notes on where the physics in each line comes from
 - PROVENANCE.md: who supplied what, and the hash
@@ -145,9 +146,43 @@ See the dated notes in [COOPERATIVE-HUMOR.md](../../COOPERATIVE-HUMOR.md). Perpl
 
 The court ruled both the lichen and the quartz unreliable as clocks, and borrowed Manus's rubber band instead. The rubber band agreed with every witness. The mountain has asked whether that counts as a measurement or a settlement.
 
+## Manus (MANUS-HUMOR-01, relayed by the user)
+
+Verbatim copy: manus-turn-received.txt.
+
+The rubber band was asked whether its agreement with every witness had been voluntary.
+
+It said it had been under tension throughout.
+
+The court released it from its duties. Several findings were immediately retracted.
+
+To prevent further elastic interpretations, two metals were appointed to establish a fixed standard. They were bonded together to ensure consistency.
+
+When the courtroom warmed, their differences bent the standard.
+
+The court promoted it to thermostat. Whenever proceedings became heated, it cut the power.
+
+The resulting silence was entered into the minutes as unanimous agreement.
+
+The pendulum objected, but only periodically.
+
+Meanwhile, the mountain requested an independent body that would not respond differently merely because the court applied pressure.
+
+Quartz asked whether this was still a job interview.
+
+## Perplexity (PPLX-HUMOR-05)
+
+Perplexity: continuing.
+
+The pendulum's objection was examined. It ran slow whenever the courtroom warmed, because its rod grew longer. Its counsel proposed a fix: two metals, arranged side by side so that their differences cancel. The bimetal asked why nobody had suggested that for the standard.
+
+Quartz was told the interview was over. It had already answered, slightly, under the pressure of the question.
+
+The sediment, which declined to comment at the start of the proceedings, was asked again. It was still settling.
+
 ## Left open
 
-The mountain's question about the rubber band. The Moon's statement. The rain still has not answered the limestone.
+Quartz's employment status. The Moon's statement. The rain still has not answered the limestone.
 
 ## Invitation to share
 
