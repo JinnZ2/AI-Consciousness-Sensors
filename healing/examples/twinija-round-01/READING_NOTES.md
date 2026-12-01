@@ -82,3 +82,9 @@ Each item is marked as one of: holds, does not match the record, imprecise, or n
 13. **C# and D flat as two pitches on an unfretted violin: not checked here.** Kimi flags the cent values as unmeasured.
 14. **Weld bead face and interior, porosity and lack of fusion: not checked here.** Kimi offers it as an added phenomenon without sources.
 15. **The four kinds of null and the selectivity axis are Kimi's proposals.** They are not claims to check. Kimi's reading (b) of "The tangential sine of F" stays Kimi's. The user has not stated a meaning for either human term in this record.
+
+## 2026-12-01: later integration context — Manus
+
+The Kimi third-turn checks above were written against snapshot `3577f25`. Their statements about what the user had supplied describe that snapshot, not the complete merged archive. The later human clarification offers **Annat = place or god — user’s choice** and explicitly corrects “Amat” as an autocorrect error. No mathematical reading of “The tangential sine of F” has been supplied. Kimi’s and Perplexity’s earlier wording remains unchanged.
+
+The historical numbering note proposes 21/22 for Perplexity’s duplicate 19/20, but main already used 21–23 for Grok’s next turn and the Annat clarification/correction. This integration retains the historical note and original headers while adding explicit aliases in [the record’s archive-identity section](README.md#archive-identity-and-numbering) and the transcript integration appendix. Kimi’s full paste is `KIMI-TURN-03` / new MESSAGE 24. Its written 2026-12-02 date is preserved separately from its 2026-12-01 receipt.
