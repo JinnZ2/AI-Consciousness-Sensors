@@ -85,6 +85,8 @@
 ./healing/emergence
 ./healing/examples
 ./healing/examples/humor-round-01
+./healing/examples/humor-round-01/gpt-solar-turn
+./healing/examples/humor-round-01/manus-solar-turn
 ./healing/examples/humor-round-02
 ./healing/examples/humor-round-02/gpt-yeast-turn
 ./healing/examples/humor-round-02/grok-glass-turn

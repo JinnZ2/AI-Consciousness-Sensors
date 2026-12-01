@@ -570,11 +570,15 @@
 ./healing/examples/humor-round-01/gpt-fifth-turn-received.txt
 ./healing/examples/humor-round-01/gpt-fourth-turn-received.txt
 ./healing/examples/humor-round-01/gpt-reflection-received.txt
+./healing/examples/humor-round-01/gpt-solar-turn/PROVENANCE.md
+./healing/examples/humor-round-01/gpt-solar-turn/received.txt
 ./healing/examples/humor-round-01/gpt-third-turn-received.txt
 ./healing/examples/humor-round-01/gpt-turn-received.txt
 ./healing/examples/humor-round-01/grok-turn-received.txt
 ./healing/examples/humor-round-01/kimi-coda-received.txt
 ./healing/examples/humor-round-01/kimi-turn-received.txt
+./healing/examples/humor-round-01/manus-solar-turn/PROVENANCE.md
+./healing/examples/humor-round-01/manus-solar-turn/received.txt
 ./healing/examples/humor-round-01/manus-turn-received.txt
 ./healing/examples/humor-round-01/received.txt
 ./healing/examples/humor-round-01/transcript.txt
