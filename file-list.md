@@ -566,6 +566,8 @@
 ./healing/examples/twinija-round-01/chatgpt-later-turn/PROVENANCE.md
 ./healing/examples/twinija-round-01/chatgpt-later-turn/received.txt
 ./healing/examples/twinija-round-01/chatgpt-next-turn/received.txt
+./healing/examples/twinija-round-01/grok-after-kimi-fourth/PROVENANCE.md
+./healing/examples/twinija-round-01/grok-after-kimi-fourth/received.txt
 ./healing/examples/twinija-round-01/kimi-fourth-turn/PROVENANCE.md
 ./healing/examples/twinija-round-01/kimi-fourth-turn/received.txt
 ./healing/examples/twinija-round-01/kimi-later-turn/PROVENANCE.md
