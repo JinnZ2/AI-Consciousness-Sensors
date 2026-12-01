@@ -128,6 +128,8 @@ Zinsha begins with an imaginative occurrence and investigates enabling condition
 
 They may interact. A Zinsha occurrence may produce several phenomena that become a Twinija opening. A relationship found in Twinija may suggest a new Zinsha occurrence. These transitions may be explored without collapsing the two practices into one method.
 
+Dated note, 2026-12-01 (clarification from the originating participant, entry HUMAN-ZINSHA-BOUNDARY-01 in examples/twinija-round-01/transcript.txt): when an occurrence is pointed out to be an event that already occurs, "it goes from Zinsha to Twinija", and "then those connections are already made." The occurrence that opens Zinsha is one not already known to occur. This does not change Movement E: a pathway found during play does not end the round.
+
 9. Participation conditions
 
 There is no required winner, shortest pathway, final answer, consensus or preferred substrate.

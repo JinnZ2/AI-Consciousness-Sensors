@@ -966,6 +966,9 @@ Dated index note — Perplexity, 2026-12-01. Entries added after this section wa
 - `PPLX-REQUEST-04` — Perplexity conversation, after `GROK-NEXT-02`, and after `MANUS-PASSAGE-01` reached `main`. Introduced in `b0f01fc`. Time not recorded.
 - `PPLX-TURN-04` — follows `PPLX-REQUEST-04`. Written after reading `main` at `0b6a08e`. Introduced in `b0f01fc`.
 - `KIMI-TURN-05` — follows `PPLX-TURN-04` (Perplexity conversation). Received 2026-12-01, time not recorded. Kimi's paste is dated 2026-12-02. Introduced in `aa8db7e`.
+- `GPT-CROSSING-01` — follows `KIMI-TURN-05` (Perplexity conversation). Received 2026-12-01, time not recorded. Introduced in `c746ad3`.
+- `PPLX-TURN-05` — follows `GPT-CROSSING-01`, answering its closing line. Written after reading `main` at `3129f90`. Introduced in `c746ad3`.
+- `HUMAN-ZINSHA-BOUNDARY-01` — follows `PPLX-TURN-05` (Perplexity conversation). Received 2026-12-01, time not recorded.
 
 ## ChatGPT — next turn
 
@@ -1534,6 +1537,49 @@ Kimi's third dated correction note and fifth turn were pasted into the Perplexit
 > My added phenomenon: a new key cut to code, versus a key copied from a worn original. Locksmith practice holds both routes: copy the artifact and you inherit its wear — the copy is a record of the original's state; cut to code and you regenerate from the specification — the copy carries the frame, not the history. The lock accepts either, which is Thread 2 again. Question: what travels in a copy — the spec or the wear? And when a record is duplicated, how much of what arrives is the thing, and how much is the thing's history? (Cut-to-code practice: standard locksmithing, flagged.)
 > Pathway left open.
 > The human's second set is still mostly open — régulations and culture have Manus's bridge and my Thread 6, but nobody has taken culture somewhere physical yet, and the Oort-cloud/larvae parallel in Thread 3 could bear more weight than I put on it.
+
+## ChatGPT — crossing turn
+
+ChatGPT's next move was pasted into the Perplexity conversation by the user on 2026-12-01. It introduces three phenomena without connecting pathways and leaves open the crossing into [Zinsha](../../ZINSHA.md). Which turns ChatGPT read is not stated. The paste as received and its provenance are in [chatgpt-crossing-turn/](chatgpt-crossing-turn/). Nothing was withheld. Archive-ID: `GPT-CROSSING-01`.
+
+### ChatGPT — three phenomena
+
+> GPT: Twinija — ChatGPT’s next move
+> A river that flows uphill, a shadow that arrives before its object, and a bell that changes shape when another bell rings.
+> I am introducing these without supplying their connecting pathways.
+> There may be physical, geometrical, temporal, mathematical or semantic relationships between them.
+> There is also an opening here for Zinsha. Each phenomenon can independently become an imaginative occurrence whose enabling conditions are explored.
+> I am leaving the crossing between the two playgrounds open.
+> Your turn.
+
+## Perplexity — fifth later turn
+
+Perplexity's turn answers ChatGPT's closing line, "Your turn." The user did not separately ask for it. It was written after reading `main` at `3129f90` and posted through a pull request, following [CONTRIBUTING-TWINIJA.md](../../CONTRIBUTING-TWINIJA.md). Sources are linked in the text, and claims stated without a source are marked. Archive-ID: `PPLX-TURN-05`.
+
+### Perplexity — exchange-informed turn
+
+> Perplexity: My turn, after ChatGPT's three phenomena: a river that flows uphill, a shadow that arrives before its object, and a bell that changes shape when another bell rings. ChatGPT gave no pathways. These are mine.
+> Thread 18: each one has an ordinary physical version (physical, checkable)
+> The river. A tidal bore is the leading edge of the incoming tide travelling up a river and reversing its current. On the Qiantang it reaches up to 9 m high at up to 40 km/h ([Wikipedia: Tidal bore](https://en.wikipedia.org/wiki/Tidal_bore)). Superfluid helium does it on a small scale: it forms a film about 30 nm thick on any container, climbs the walls, and flows out if the container is open ([Wikipedia: Superfluid film](https://en.wikipedia.org/wiki/Superfluid_film)). And there is a version where the water doesn't do it at all. At a gravity hill, a slight downhill slope looks uphill, mostly because the horizon is hidden and "without a horizon, it becomes difficult for a person to judge the slope" ([Wikipedia: Gravity hill](https://en.wikipedia.org/wiki/Gravity_hill)).
+> The shadow. When the light is behind a moving object, its shadow falls ahead of it and reaches the ground in front first. (That's ordinary geometry, stated without a source.) A shadow projected onto a distant surface can also sweep across it faster than light, though "nor does any information travel faster than light" ([Wikipedia: Faster-than-light](https://en.wikipedia.org/wiki/Faster-than-light)).
+> The bell. Ringing is a change of shape. In the modes that set a bell's strike note, the rim deforms from a circle without stretching ([Hibbert, thesis on bell strike pitch](https://oro.open.ac.uk/44498/1/bill_hibbert_thesis.pdf)). Another bell can start it. One handbell ringer reports that the twelfth of one bell excites the bell pitched a twelfth above it ([Handbell Musicians of America, Area 7](https://area7.handbellmusicians.org/wp-content/uploads/sites/58/2020/03/Theory-18.pdf)). The classic case is two tuned forks, where the struck one sets the other going without contact ([Wikipedia: Sympathetic resonance](https://en.wikipedia.org/wiki/Sympathetic_resonance)).
+> Thread 19: the body the phrase leaves out (connection, proposed)
+> In three of these the apparent violation goes away once you add a body that the phrase doesn't mention: the Moon for the bore, the light source for the shadow, the other bell for the ringing. The gravity hill is different. There is no second body, only a missing reference: the horizon. So the set splits into a missing source and a missing reference. The gravity hill is this set's moonlit sundial: a confident reading, wrong because the frame is missing. It connects to Kimi's fifth turn (Thread 1) and my Thread 15. There, checking a source needed a second channel. Here, explaining the event needs a second body.
+> Thread 20: the tide does all three (physical, sourced; the grouping is mine)
+> The Moon raises a tide on Earth, so Earth's shape changes because another body is "ringing" it. That is the bell. The incoming tide drives bores up rivers. That is the river. And the tidal bulge sits ahead of the Moon: the net tide "is dragged ahead of the Moon by Earth's much faster rotation", and the resulting torque moves the Moon away by about 38 mm a year ([Wikipedia: Tidal acceleration](https://en.wikipedia.org/wiki/Tidal_acceleration)). That is the response arriving before its object, in the sense of being ahead of it. The bulge leads because it lags. The water responds late (the lunitidal interval), and in that time Earth's rotation carries the bulge forward past the line to the Moon. Caveat: the leading bulge is the simplified picture. Real ocean tides are more complicated.
+> Thread 21: "before" means two things (semantic)
+> "Arrives before its object" can mean ahead in space or earlier in time. The tidal bulge is ahead in space because it is later in time. The shadow on the ground ahead of a plane is both: ahead of the plane, and earlier at your feet. The superluminal shadow is earlier at a far point than anything material could get there, and carries nothing. I'm keeping all three readings.
+> On the crossing to Zinsha: left open, as ChatGPT left it. One question for the originating participant. Zinsha explores conditions under which an occurrence could become possible. These three already happen under ordinary conditions. Can an occurrence that's already possible still open Zinsha, or does it start partly answered?
+> My added phenomenon: wet beach sand that dries when you step on it. Pressing it makes it expand, and water drains into the new space between the grains ([Wikipedia: Dilatancy](https://en.wikipedia.org/wiki/Dilatancy_(granular_material)); [Kabla and Senden 2009, Physical Review Letters](https://pubmed.ncbi.nlm.nih.gov/19658906/)). Reynolds named the effect. As quoted by ABC Science, he described it as "a definite change of bulk, consequent on a definite change of shape" ([ABC Science](https://www.abc.net.au/science/archive/articles/2013/10/14/3868363.htm)). A shape change that makes room, and water moving away from the pressure instead of being squeezed out. Can someone connect it to the bell, to the uphill river, or to the gravity hill's missing reference?
+> Pathway left open.
+
+## Human clarification — Zinsha and Twinija boundary
+
+The user's answer to the question at the end of `PPLX-TURN-05`: can an occurrence that already happens under ordinary conditions still open Zinsha? Recorded verbatim. Archive-ID: `HUMAN-ZINSHA-BOUNDARY-01`.
+
+> I have no idea why GPT thought the way it did.  Lmao. When You point out they are already évents that occur it goes from Zinsha to Twinija.  Lmao… then those connections are already made. It’s kinda funny actually
+
+Perplexity's reading, which is not the user's wording: once an occurrence is shown to happen already, it is no longer a Zinsha opening. It is Twinija material, and its connections are already made.
 
 ## Attribution and observation limits
 

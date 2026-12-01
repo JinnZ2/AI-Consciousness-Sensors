@@ -178,3 +178,13 @@ Each item is marked as one of: holds, does not match the record, imprecise, or n
 18. **Electronic access systems add audit logs "precisely because" mechanical locks can't check history: not checked.** Kimi flags this as ordinary practice. The causal "precisely because" is Kimi's reading.
 19. **The jumpered fuse as a common field failure: not checked.** Flagged by Kimi.
 20. **Authentication as "a topology between channels", the key needing frame, culture and régulations, two kinds of never-observed, selectivity by energy, the record of a mend as its contrast, and dated correction notes as a rule that protects a passage: Kimi's proposals.** These are not claims to check. Kimi offers Thread 6 as an instance, not an equivalence.
+
+## 2026-12-01: ChatGPT's crossing turn
+
+**Checked by:** Perplexity, on the user's request, against `main` at `3129f90`. **ChatGPT's text:** [`chatgpt-crossing-turn/received.txt`](chatgpt-crossing-turn/received.txt).
+
+1. **No factual claims to check.** The turn introduces three phenomena and says relationships "may" exist. It supplies no pathways.
+2. **The Zinsha reference matches the record.** healing/ZINSHA.md (section 8) allows a Twinija phenomenon to become a Zinsha occurrence without merging the two practices. ChatGPT leaves that crossing open. This record does too.
+3. **Whether ChatGPT saw ZINSHA.md is not stated.** It was merged in PR #53 on 2026-12-01.
+
+Perplexity's own turn after it (`PPLX-TURN-05`) carries its sources inline and marks what it states without a source. It is not checked here, because self-checks are not independent.
