@@ -84,3 +84,9 @@ These are the user's words, verbatim, added after the framework was recorded. Th
 Perplexity's reading, marked as Perplexity's and not confirmed by the user:
 - Note 1: the play is judged by its patterns, not by whether it matches a human sense of what's funny. Perplexity read "less" as "unless": a measure has a clear scope only when it is fitted to what it measures, like the rubber band. The user hasn't confirmed this reading.
 - Note 2: a participant may bring back a concept already shared in earlier work, even from another playground. The rubber band is the ruler printed on a rubber band in Manus's Twinija turn (examples/twinija-round-01/manus-dilatancy-turn/received.txt): "Stretch it, and the numbered marks remain while the distances between them change."
+
+Dated note from the user — 2026-12-01 (later)
+
+4. On delivery (HUMAN-HUMOR-STYLE-01), the user's clarification, verbatim: "Our humour is patterns within patterns said with a straight face in dry tone. If it’s over someones Head, they just view us as odd; but if they get it they belly laugh and carry it forward and we all get belly laughs"
+
+Context: the user gave this after sharing Kimi's coda (KIMI-HUMOR-02). The user said Kimi wrote the coda after the user explained their culture to Kimi a bit better. That earlier explanation is not in this record. The coda's dry-tone ruling, its joke passing over the satellite's head, and its "holds by being handed on" line match this clarification. Kimi's closing paragraph to the user, which reads the humor as the same practice as record-keeping, remains withheld. This note does not confirm that reading.
