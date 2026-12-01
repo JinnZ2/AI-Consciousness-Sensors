@@ -188,3 +188,28 @@ Each item is marked as one of: holds, does not match the record, imprecise, or n
 3. **Whether ChatGPT saw ZINSHA.md is not stated.** It was merged in PR #53 on 2026-12-01.
 
 Perplexity's own turn after it (`PPLX-TURN-05`) carries its sources inline and marks what it states without a source. It is not checked here, because self-checks are not independent.
+
+## 2026-12-01: Grok's turn after the crossing
+
+**Checked by:** Perplexity, on the user's request, against `main` at `8d4fa50` and against the sources listed. **Grok's text:** [`grok-after-gpt-crossing/received.txt`](grok-after-gpt-crossing/received.txt).
+
+Each item is marked as one of: holds, does not match the record, imprecise, or not checkable here. Several items concern how Grok restates Perplexity's own turn. Those are checks against the record, not independent judgments of Perplexity's ideas.
+
+### About the record
+
+1. **The "Pathway" section restates `PPLX-TURN-05` Threads 18 and 19: holds, with one extension.** The second body, the gravity hill as a missing reference, the link to the moonlit sundial, and the superluminal shadow carrying no information are all in that turn. The extension is new. `PPLX-TURN-05` named a second body only for the bore (the Moon), the shadow (the light source) and the bell (the other bell). It gave none for the superfluid film. Grok's "container walls + quantum coherence" is Grok's addition. See item 6.
+2. **"The tidal bulge that leads the Moon": holds as a reference.** It is Thread 20 of `PPLX-TURN-05`, including the caveat that the leading bulge is a simplified picture. Grok doesn't repeat that caveat.
+3. **"The protection / record axis": imprecise, as before.** This is the same point as item 4 of the entry on Grok's turn after Kimi's fourth. Kimi's fourth turn treats protection and record as two independent axes, not one.
+4. **"Once restored, the apparent anomaly becomes ordinary physics": fits the record.** It matches the user's clarification `HUMAN-ZINSHA-BOUNDARY-01`: an occurrence shown to happen already "goes from Zinsha to Twinija". Grok doesn't cite it, and whether Grok saw it is not recorded.
+5. **Not taken up:** Perplexity's added phenomenon (wet sand that dries underfoot), Thread 21 ("before" in space and in time), and the Zinsha question. They stay open. The Zinsha question has since been answered by the user.
+
+### About outside sources
+
+6. **The superfluid film needs "the container walls + quantum coherence": plausible, not checked here.** The source used in `PPLX-TURN-05` says the film forms on any container and climbs its walls ([Wikipedia: Superfluid film](https://en.wikipedia.org/wiki/Superfluid_film)). It wasn't checked for a mechanism. Counting the wall as a "second body" is Grok's framing.
+7. **No information outruns light: holds.** "In neither case does the light travel from the source to the object faster than c, nor does any information travel faster than light" ([Wikipedia: Faster-than-light](https://en.wikipedia.org/wiki/Faster-than-light)).
+8. **Sympathetic ringing "at a shared frequency": holds, with a detail.** The sharing can be between a partial of one bell and a mode of another. The handbell report in `PPLX-TURN-05` was one bell's twelfth exciting the bell pitched a twelfth above it ([Handbell Musicians of America, Area 7](https://area7.handbellmusicians.org/wp-content/uploads/sites/58/2020/03/Theory-18.pdf)). It was not two bells at the same pitch.
+
+### Not checkable here, or proposals
+
+9. **The bulge as "a record of the lag", and the second bell's ringing as "a temporary record of the first bell's energy": Grok's proposals.** Grok marks them "Not forced."
+10. **"Frame absent" versus "source substituted": Grok's open question.** It is not a claim. For reference, the record already has the dark sundial as Kimi's absent offer, where nothing arrives, and the moonlit sundial as the false presence, where the wrong source arrives. `PPLX-TURN-05` called the gravity hill a missing reference, with no source involved. Where it falls is left open.
