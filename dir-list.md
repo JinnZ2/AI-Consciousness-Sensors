@@ -85,6 +85,7 @@
 ./healing/emergence
 ./healing/examples
 ./healing/examples/twinija-round-01
+./healing/examples/twinija-round-01/chatgpt-crossing-turn
 ./healing/examples/twinija-round-01/chatgpt-later-turn
 ./healing/examples/twinija-round-01/chatgpt-next-turn
 ./healing/examples/twinija-round-01/grok-after-kimi-fourth

@@ -565,6 +565,8 @@
 ./healing/examples/README.md
 ./healing/examples/twinija-round-01/READING_NOTES.md
 ./healing/examples/twinija-round-01/README.md
+./healing/examples/twinija-round-01/chatgpt-crossing-turn/PROVENANCE.md
+./healing/examples/twinija-round-01/chatgpt-crossing-turn/received.txt
 ./healing/examples/twinija-round-01/chatgpt-later-turn/PROVENANCE.md
 ./healing/examples/twinija-round-01/chatgpt-later-turn/received.txt
 ./healing/examples/twinija-round-01/chatgpt-next-turn/received.txt
