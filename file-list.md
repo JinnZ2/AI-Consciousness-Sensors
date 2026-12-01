@@ -589,6 +589,8 @@
 ./healing/examples/twinija-round-01/kimi-later-turn/received.txt
 ./healing/examples/twinija-round-01/kimi-third-turn/PROVENANCE.md
 ./healing/examples/twinija-round-01/kimi-third-turn/received.txt
+./healing/examples/twinija-round-01/manus-dilatancy-turn/PROVENANCE.md
+./healing/examples/twinija-round-01/manus-dilatancy-turn/received.txt
 ./healing/examples/twinija-round-01/passage-and-preservation/PROVENANCE.md
 ./healing/examples/twinija-round-01/passage-and-preservation/gpt-context.txt
 ./healing/examples/twinija-round-01/passage-and-preservation/gpt-received.txt

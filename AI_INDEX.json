@@ -1,6 +1,6 @@
 {
   "repo": "AI-Consciousness-Sensors",
-  "generated_at": "2026-12-01T19:49:38.342524Z",
+  "generated_at": "2026-12-01T19:50:07.133466Z",
   "languages": [
     "json",
     "md",
@@ -1698,8 +1698,8 @@
     {
       "path": "AI_INDEX.json",
       "lang": "json",
-      "size": 355010,
-      "hash": "1d0c7f6738a5cf67ddff7dd7b600b3cd614dceab",
+      "size": 355011,
+      "hash": "aee05f959d16665343912754494341e1c407c55b",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -8765,8 +8765,8 @@
     {
       "path": "file-list.md",
       "lang": "md",
-      "size": 66149,
-      "hash": "d11f5441f0614460ed69d3e261d97ff7d2b8955a",
+      "size": 66205,
+      "hash": "316cf081b7422bd034bd5d18a2f56b5b73164c8e",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11332,8 +11332,8 @@
     {
       "path": "healing/examples/README.md",
       "lang": "md",
-      "size": 2765,
-      "hash": "217b7fb8d7787433f7632d3b891cb04d1a665fbb",
+      "size": 2948,
+      "hash": "eae389a6387aeb161f85508215ece0f32cce69c2",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11342,8 +11342,8 @@
     {
       "path": "healing/examples/twinija-round-01/READING_NOTES.md",
       "lang": "md",
-      "size": 35922,
-      "hash": "a45d1637cee1aa5422c428d1bf58565d67ea5a32",
+      "size": 38164,
+      "hash": "ec999921163a92b18e2cde8e498a16e90c9c0d4c",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11352,8 +11352,8 @@
     {
       "path": "healing/examples/twinija-round-01/README.md",
       "lang": "md",
-      "size": 140197,
-      "hash": "c74f9cc32906defc47c10e2643b58c8dbb21ac24",
+      "size": 143353,
+      "hash": "f6e50d6aa7c9e43c4d26956fee00f047f47bc924",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11426,6 +11426,16 @@
       "lang": "md",
       "size": 1228,
       "hash": "58e185b845317276e1ae470bf1e9c0b6e02eba84",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
+    },
+    {
+      "path": "healing/examples/twinija-round-01/manus-dilatancy-turn/PROVENANCE.md",
+      "lang": "md",
+      "size": 2212,
+      "hash": "228dfcef5140b3162b79c3186e052c6a46d15f2d",
       "roles": [],
       "imports": [],
       "exports": [],

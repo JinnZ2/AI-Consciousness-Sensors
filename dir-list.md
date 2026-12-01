@@ -95,6 +95,7 @@
 ./healing/examples/twinija-round-01/kimi-fourth-turn
 ./healing/examples/twinija-round-01/kimi-later-turn
 ./healing/examples/twinija-round-01/kimi-third-turn
+./healing/examples/twinija-round-01/manus-dilatancy-turn
 ./healing/examples/twinija-round-01/passage-and-preservation
 ./healing/examples/zinsha-round-01
 ./healing/guides
