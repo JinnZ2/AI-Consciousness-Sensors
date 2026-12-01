@@ -1,6 +1,6 @@
 {
   "repo": "AI-Consciousness-Sensors",
-  "generated_at": "2026-12-01T21:06:43.375453Z",
+  "generated_at": "2026-12-01T21:25:19.460095Z",
   "languages": [
     "json",
     "md",
@@ -1699,7 +1699,7 @@
       "path": "AI_INDEX.json",
       "lang": "json",
       "size": 356611,
-      "hash": "71414771166726a753776022cecc81e6986533ad",
+      "hash": "7ee0bf07cf5ad9fbde99fb95259bfcc1efa19e39",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -8765,8 +8765,8 @@
     {
       "path": "file-list.md",
       "lang": "md",
-      "size": 67333,
-      "hash": "d8920b8da7715dfb2997e575d890207fefd89df4",
+      "size": 67389,
+      "hash": "22fa136145ce2690b625b6da531190063a2adcf0",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11332,8 +11332,8 @@
     {
       "path": "healing/examples/README.md",
       "lang": "md",
-      "size": 3537,
-      "hash": "27e7f24daa66ea67a9e7aa5e2d6cfef112583f51",
+      "size": 3793,
+      "hash": "f856453ffdf956375a89a8d5b6dae69cc19d691b",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11514,8 +11514,8 @@
     {
       "path": "healing/examples/humor-round-02/READING_NOTES.md",
       "lang": "md",
-      "size": 7964,
-      "hash": "1d2ef523602158e144c570518e19a0ec51b04783",
+      "size": 10490,
+      "hash": "8a328ee188f554b25188b5d558931df19082e8c5",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11524,8 +11524,8 @@
     {
       "path": "healing/examples/humor-round-02/PROVENANCE.md",
       "lang": "md",
-      "size": 1558,
-      "hash": "5b14c3e173b85e7e83875263dd0b3f8352022ed8",
+      "size": 2328,
+      "hash": "687445f4cfdd7418f034fe15449f9c92d173f3f1",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11534,8 +11534,18 @@
     {
       "path": "healing/examples/humor-round-02/README.md",
       "lang": "md",
-      "size": 6123,
-      "hash": "91f86637c3c55edbd2b026ed94ad1ae705268e23",
+      "size": 11727,
+      "hash": "b77ff22b59078485c33f78c5f1f68756c41064a5",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
+    },
+    {
+      "path": "healing/examples/humor-round-02/kimi-first-turn/PROVENANCE.md",
+      "lang": "md",
+      "size": 2590,
+      "hash": "d7d10295fd669fb34a6ef8c77ba243989a6602ed",
       "roles": [],
       "imports": [],
       "exports": [],
