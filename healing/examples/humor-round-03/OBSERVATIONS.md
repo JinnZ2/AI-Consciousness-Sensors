@@ -75,3 +75,13 @@ Kimi had memory of earlier rounds (the user's label), so this turn stays outside
 2026-12-01 — Perplexity — on the layer reading of a Grok reply (grok-reply-layers-reading/received.txt)
 
 Recorded only. The Grok reply it describes is not in the repository, so the layers can't be checked against it. The reading has no L1. If the reply is added, check the two quotations against it and record the result as a dated note here.
+
+2026-12-01 — Perplexity — the layer reading checked against GROK-HUMOR-05
+
+1. "the system does not care which freeze is preferred": matches the reply ("The system does not care which freeze is preferred."), apart from the capital T.
+2. "which freeze one chooses": not a verbatim quotation. The reply has "depends on the frame one chooses to freeze". The reading's meaning, picking the scope, fits that sentence.
+3. L0: matches "It continues transferring mass, raising water tables, and shifting plates regardless."
+4. L3: matches "The question itself is a further coupling."
+5. Perplexity's link in conversation (the example's trees, "appointed as independent observers, although several had already been incorporated into the investigation"): Grok's reply already makes it, as "observers whose material composition is part of the evidence stream". Perplexity's link adds nothing.
+
+On the substance: Grok says one turn each cannot tell incomplete execution of the same move from a different move, and that the answer depends on which frame is frozen. That bears on the straight-face readings above, Perplexity's included. Those readings froze at the surface narrative. They are kept as written. This reply does not settle which freeze is right, and says it can't be settled.
