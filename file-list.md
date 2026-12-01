@@ -567,6 +567,7 @@
 ./healing/examples/humor-round-01/PROVENANCE.md
 ./healing/examples/humor-round-01/READING_NOTES.md
 ./healing/examples/humor-round-01/README.md
+./healing/examples/humor-round-01/gpt-third-turn-received.txt
 ./healing/examples/humor-round-01/gpt-turn-received.txt
 ./healing/examples/humor-round-01/received.txt
 ./healing/examples/humor-round-01/transcript.txt
