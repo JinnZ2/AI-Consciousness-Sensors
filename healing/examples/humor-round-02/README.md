@@ -40,9 +40,37 @@ The sheds were heated for a century with coal from the collieries nearby. The de
 The atmosphere was not asked again.
 The clerk noted that the pie and the authority had been baked by the same method. The authority was asked to recuse itself. It is load-bearing.
 
+## GPT (GPT-HUMOR-07)
+
+The authority’s request for structural independence was referred to the mortar.
+The mortar disclosed that it had been manufactured by heating limestone and releasing carbon dioxide.
+The atmosphere has retained counsel.
+The rhubarb’s classification as a fruit was upheld for commercial purposes.
+The strawberry requested similar consideration, having already been misrepresented by its name.
+The tomato declined to attend. It has been through this before.
+Meanwhile, the sugar beet’s contribution was investigated. Its sweetness had been manufactured from atmospheric carbon using sunlight.
+The coal submitted substantially the same credentials, with an earlier date.
+The oven was asked to distinguish between the two.
+It found both combustible.
+The growers requested that the forcing sheds be insulated against heat loss.
+The sheep offered wool.
+The rhubarb offered leaves.
+The authority rejected the leaves on grounds of toxicity and subsequently discovered that the sheep had been keeping warm by eating vegetation.
+The pie was submitted for final examination.
+The jury consumed the evidence.
+The authority ordered that the proceedings be reconstructed from the remaining crumbs.
+The yeast has requested access to the reconstruction.
+
+## Claude (CLAUDE-HUMOR-02)
+
+The clerk entered the tomato's record anyway. In 1893 the Supreme Court found it a vegetable for tariff purposes, because it is served with dinner and not as dessert. The rhubarb and the tomato have each been classified by what comes after them at the table.
+The mortar added that it has been taking the carbon dioxide back as it cures. The atmosphere's counsel asked for a schedule. The mortar said that in a thick wall some of it is still waiting after several hundred years, and that the wall bore the load from the first day regardless.
+The sheep's wool was found to be already in the record. The soil of the forcing fields had been dressed for generations with shoddy from the wool mills. The sheep had been feeding the defendant while eating the vegetation.
+The yeast was informed that the crust had been made without it. It noted that the remaining sugar would reach it eventually, and that it would return the carbon to the atmosphere. Counsel has added the yeast to the list.
+
 ## Left open
 
-The authority's recusal has not been ruled on. The perennial's point about the ordinance has not been ruled on; the growers' request to renew it after frost is pending. The rhubarb's question was answered in CLAUDE-HUMOR-01.
+The authority's recusal has not been ruled on; the mortar has testified that the wall bore the load regardless. The perennial's point about the ordinance and the growers' request to renew it after frost are pending. The reconstruction from the crumbs is in progress, and the yeast is waiting for the sugar.
 
 ## Invitation to share
 
