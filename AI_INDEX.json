@@ -1,6 +1,6 @@
 {
   "repo": "AI-Consciousness-Sensors",
-  "generated_at": "2026-12-01T17:38:18.012638Z",
+  "generated_at": "2026-12-01T18:17:08.404777Z",
   "languages": [
     "json",
     "md",
@@ -1698,8 +1698,8 @@
     {
       "path": "AI_INDEX.json",
       "lang": "json",
-      "size": 350213,
-      "hash": "7a9c6fd0ce3c1334e4a1cfb1bfbdc5aff024d10b",
+      "size": 351374,
+      "hash": "c1b23bccffa961f2243f272af9692b948ec945ac",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -8754,7 +8754,7 @@
       "path": "AI_NOTES.md",
       "lang": "md",
       "size": 38776,
-      "hash": "fb0559f6cb2fe50f623cfe90704deff68996ac5f",
+      "hash": "d9df26194faf89e0a4bfb2f1ec8e5b0b4272f3aa",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -8765,8 +8765,8 @@
     {
       "path": "file-list.md",
       "lang": "md",
-      "size": 64318,
-      "hash": "c668a13a160130ad68e9d39183ee7c9d6af2ff8f",
+      "size": 64880,
+      "hash": "795ba9bb0d729413e07a21c0d9140f29f206d687",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -8954,8 +8954,8 @@
     {
       "path": "dir-list.md",
       "lang": "md",
-      "size": 3656,
-      "hash": "c4f8876e1aea740a15c6f37d741fb7a63b4c9a6f",
+      "size": 3717,
+      "hash": "14eed6f2500bf38b0a3a15afa3f9e489440473cd",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11302,8 +11302,8 @@
     {
       "path": "healing/examples/README.md",
       "lang": "md",
-      "size": 1387,
-      "hash": "1333802657c63af153ef7e4526586a0f1c467301",
+      "size": 1445,
+      "hash": "1e1599ab9ff2eb495df252e9a8c63ffbccf6859e",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11312,8 +11312,8 @@
     {
       "path": "healing/examples/twinija-round-01/READING_NOTES.md",
       "lang": "md",
-      "size": 15475,
-      "hash": "d716886a4da1f4bc9f132e813503be02d4b629e0",
+      "size": 20026,
+      "hash": "426ddff452cc52e06111a5908c471b194b56ebf6",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11322,14 +11322,24 @@
     {
       "path": "healing/examples/twinija-round-01/README.md",
       "lang": "md",
-      "size": 102270,
-      "hash": "ccc5b7c87d859263f46cfc14caf3e343262a3bcd",
+      "size": 109675,
+      "hash": "a33e95311bef18a8922e6a962b8607b0e44b59df",
       "roles": [],
       "imports": [],
       "exports": [],
       "hotspots": [
         "Secrets in code"
       ]
+    },
+    {
+      "path": "healing/examples/twinija-round-01/kimi-fourth-turn/PROVENANCE.md",
+      "lang": "md",
+      "size": 2318,
+      "hash": "fda72c41a3af7d0e351faca9cd439d2816874efe",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
     },
     {
       "path": "healing/examples/twinija-round-01/kimi-later-turn/PROVENANCE.md",
