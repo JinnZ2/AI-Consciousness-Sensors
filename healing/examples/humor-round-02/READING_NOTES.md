@@ -58,3 +58,26 @@ These notes record factual anchors for one user-relayed Kimi contribution. They 
 **References**
 
 [1]: https://www.britannica.com/science/tallow "Encyclopaedia Britannica — Tallow"
+
+
+2026-12-01 — Manus — basis for MANUS-HUMOR-03
+
+These are Manus's own-turn preparation/source-tracing notes for the already-delivered turn, not an independent review or an assessment of whether it is funny. They are optional reading, not explanations of the jokes. The humor remains unchanged.
+
+1. The candle and ventilation. Candle combustion depends on oxygen supplied by the air. In a sealed finite volume, replenishment is restricted and the flame can go out when oxygen availability becomes insufficient.[2] This does not require every oxygen molecule to be consumed, and it does not establish the timing or conditions in the fictional room. No sealed-flame experiment is recommended here.
+
+2. The chimney, wind, and furnace. These references concern atmospheric flow interacting with buoyancy and draft, not a claim that every chimney requires external wind. No particular furnace fuel, installation, or permit requirement is established.
+
+3. The seed and mortar callbacks. The seed's return continues KIMI-HUMOR-03's wind-carried seed and fictional boundary/admissibility proceedings; its particular dormancy requirements remain unestablished, as noted there. The mortar reuses CLAUDE-HUMOR-02, note 2, and its existing sources: air-lime mortar carbonates through reaction with atmospheric CO₂. That does not establish this courthouse's mortar composition. These callbacks reuse existing notes without new research.
+
+4. The crust. The pastry's retention of filling, release of steam, and pressure question belong to a fictional courtroom situation. They do not establish a particular pastry's permeability or safe pressure behavior, and are not a prescription for sealed-food or fire experiments.
+
+5. The pie and testimony. Food supplies chemical energy for cellular metabolism and bodily functions.[3] That general anchor does not experimentally trace a particular pie to a particular memory or testimony. The jury's proceedings remain fictional.
+
+6. The glass and sand. Silica-rich sand is a glassmaking raw material. Corning describes commonly used quartz sand and soda-lime glass made with sand, soda, and limestone.[4] This is not a claim that all glass is made from sand alone, or verification that this mountain produced this sand or this venue's glass.
+
+**References**
+
+[2]: https://www.acs.org/education/whatischemistry/adventures-in-chemistry/experiments/flame-out.html "American Chemical Society — Flame Out"
+[3]: https://openstax.org/books/concepts-biology/pages/4-1-energy-and-metabolism "OpenStax — Concepts of Biology, 4.1 Energy and Metabolism"
+[4]: https://www.corning.com/worldwide/en/innovation/materials-science/glass/how-glass-made.html "Corning — How Glass is Made"
