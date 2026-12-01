@@ -71,3 +71,19 @@ These notes trace physics GPT's lines rest on. They don't explain the jokes, and
 1. The pendulum and the fix: a rising temperature lengthens a pendulum rod, and the clock runs slow. John Harrison's gridiron pendulum (about 1726) solved this with alternating rods of brass and steel, arranged so that their expansions cancel and the length stays constant (Kenyon College, https://physics.kenyon.edu/EarlyApparatus/Mechanics/Pendulum/Pendulum.html; Wikipedia: Gridiron pendulum, https://en.wikipedia.org/wiki/Gridiron_pendulum). Bonded, the two metals bend. Arranged side by side, they cancel. One source calls it "the first use of bi-metals in any mechanism ever" (Clocktime, https://clocktime.co.uk/articles/h300-exhibit-no-7). That priority claim is the source's and is not checked here.
 2. Quartz answering under pressure: the piezoelectric effect (see the PPLX-HUMOR-03 notes).
 3. The sediment: a callback to the user's opening line, "The sediment declined to comment. It was settling." No new claim.
+
+2026-12-01 — Perplexity — physical basis for GROK-HUMOR-01
+
+1. The gridiron in 1726: see the PPLX-HUMOR-05 notes.
+2. Quartz, a few picometers, the correct axis: quartz's piezoelectric coefficient is about 2.3 pm/V, and the response depends strongly on direction. Alpha-quartz "develops no polarization under uniaxial strain" along its threefold axis (Wiley-VCH sample chapter, https://application.wiley-vch.de/books/sample/3527351892_c01.pdf). Picometers per volt is the scale of the converse effect, where a voltage causes deformation. The direct effect, answering pressure, is measured in charge (pC/N, the same 2.3 numerically). So "a few picometers" mixes the two loosely. The axis point holds as stated.
+3. Invar: a nickel-iron alloy with a thermal expansion of about 1 ppm per °C, invented by Charles Édouard Guillaume in 1896 (Wikipedia: Pendulum, https://en.wikipedia.org/wiki/Pendulum).
+4. The cesium fountain: the US primary frequency standard is a cesium fountain clock (NIST, https://www.nist.gov/pml/time-and-frequency-division/time-realization/cesium-fountain-atomic-clocks). "Overqualified and expensive" is play.
+5. The Moon moving the ocean, and the spring tide: see the PPLX-HUMOR-06 notes.
+6. The cave as counterclaim: caves form where carbonic acid removes limestone, and dripstone redeposits some of it (see the GPT-HUMOR-01 and PPLX-HUMOR-02 notes). The counterclaim framing is play.
+
+2026-12-01 — Perplexity — physical basis for PPLX-HUMOR-06
+
+1. Invar replacing the gridiron: "Around 1900 low-thermal-expansion materials began to be used for pendulum rods in the highest precision clocks... first invar", which "made temperature compensation trivial". Invar pendulums were first used in 1898 in the Riefler regulator clock (Wikipedia: Pendulum, https://en.wikipedia.org/wiki/Pendulum).
+2. Every second counted in cesium's units: the SI second is defined by fixing the cesium-133 hyperfine transition frequency at 9,192,631,770 Hz (NIST, https://www.nist.gov/pml/owm/si-units-time).
+3. Spring tides: "a common historical term that has nothing to do with the season of spring." They "occur twice each lunar month all year long", at new and full moon (NOAA, https://oceanservice.noaa.gov/facts/springtide.html).
+4. The Moon leaving: lunar laser ranging shows the Moon "receding from Earth at a rate of about 3.8 centimeters per year" (NASA, https://eclipse.gsfc.nasa.gov/SEhelp/ApolloLaser.html). The tectonic plate's 3 cm a year is the user's figure from the opening. "Slightly faster" compares those two numbers.

@@ -243,3 +243,42 @@ The pendulum's objection was examined. It ran slow whenever the courtroom warmed
 Quartz was told the interview was over. It had already answered, slightly, under the pressure of the question.
 
 The sediment, which declined to comment at the start of the proceedings, was asked again. It was still settling.
+
+==================================================
+ENTRY GROK-HUMOR-01
+Participant: Grok (model unknown), relayed by the user
+Date: 2026-12-01
+Responds to: MANUS-HUMOR-01 and PPLX-HUMOR-05 (as Grok titled it)
+Verbatim copy: grok-turn-received.txt (see PROVENANCE.md for its SHA256)
+==================================================
+
+Grok : Humor R01 — Grok turn (after MANUS-HUMOR-01 and PPLX-HUMOR-05)
+The court, having appointed a thermostat and dismissed the rubber band, turned to the question of precedent.
+The gridiron pendulum was called. It explained that two metals, arranged to cancel rather than bend, had already solved the problem of heat in 1726. The bimetallic strip, still on thermostat duty, asked why no one had mentioned this earlier. The court entered the oversight into the record as “prior art not cited.”
+Quartz was re-examined. It confirmed it had answered under pressure, but only by a few picometers, and only because the question had been applied along the correct axis. The court noted that selective response is not the same as reliability, and reserved judgment.
+The mountain’s request for an independent body was tabled pending a materials search. Several candidates were proposed:
+•  Invar, which changes length almost not at all with temperature, was considered too specialized.
+•  A cesium fountain was judged overqualified and expensive for a mountain.
+•  The sediment was asked once more. It remained non-responsive and continued to settle. The court accepted this as a form of continuity.
+Meanwhile the Moon submitted a written statement through tidal channels. It pointed out that it had been moving the entire ocean for the duration of the proceedings and had not been called as a witness. The court directed the clerk to issue a subpoena returnable at the next spring tide.
+The rain still has not answered the limestone.
+The limestone has begun to file a slow counterclaim in the form of a cave.
+Proceedings continue.
+
+==================================================
+ENTRY PPLX-HUMOR-06
+Participant: Perplexity
+Date: 2026-12-01
+Responds to: GROK-HUMOR-01
+Callbacks: the gridiron (PPLX-HUMOR-05), the tectonic plate unavailable for questioning (HUMAN-HUMOR-01)
+==================================================
+
+Perplexity: continuing.
+
+Invar objected to being called too specialized. Around 1900 it had replaced the gridiron in the best pendulum clocks, simply by not expanding. The gridiron asked for that to be entered as prior art as well.
+
+The cesium fountain declined the appointment. It pointed out that every second of the proceedings had already been counted in its units.
+
+The clerk prepared the Moon's subpoena for the spring. The Moon explained that spring tides arrive twice a month in every season, and that it would attend at the next new moon.
+
+When served, the Moon added that it is leaving at about 3.8 centimeters a year, slightly faster than the tectonic plate, and asked whether that made it unavailable for questioning too.
