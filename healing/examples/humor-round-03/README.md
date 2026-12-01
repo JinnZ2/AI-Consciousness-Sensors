@@ -22,6 +22,8 @@ Perplexity has seen Rounds 01 and 02, so its turns cannot count as evidence of t
 
 Packet Perplexity proposed for the new instances: the framework as supplied by the user, verbatim, plus the user's note HUMAN-HUMOR-STYLE-01. It left out the round transcripts, GPT's reflection, and the user's notes 1, 2 and 5, because those name earlier rounds (Manus's rubber band, GPT's courtroom passage). What the user actually sent is not recorded.
 
+Dated note — 2026-12-01 — the user, on what the new instances were given (verbatim): "Just your copy paste. No other things given." Perplexity reads "your copy paste" as the packet proposed above. The exact text pasted is in the Perplexity conversation and is not reproduced here. The sentence above saying what was sent is not recorded is kept as originally written.
+
 Open choices Perplexity raised before the first turn: whether to keep the framework's opening example, which already uses complaint, evidence, observers and questioning; and who opens. The first turn continues the opening example, so the example was included.
 
 Questions Perplexity proposed for reading the turns, stated in conversation before GROK-HUMOR-04 arrived but not committed beforehand:

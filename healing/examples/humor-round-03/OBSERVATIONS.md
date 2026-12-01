@@ -51,3 +51,7 @@ All three reached the point where each party is caught up in what it complains a
 2026-12-01 — across the five new-instance turns so far
 
 All five reached the point where parties are caught up in what they complain about. Three of them, Grok, Manus and Kimi, also stepped outside the play to comment. GPT and Claude did not. Manus and Kimi both came back to the dam trapping sediment and the delta starving, the chain already in the example. What each instance was given is not recorded, so these are readings, not findings.
+
+2026-12-01 — update after the user's statement "Just your copy paste. No other things given."
+
+The earlier lines saying what each instance was given is not recorded are kept as written. On the user's statement, all five new instances had the same packet and nothing else, apart from the Kimi instance's own memory. So the shared moves (closure, the beaver's pond silting, dams starving the delta) came from the framework and its example, not from seeing each other's turns. Grok's, Manus's and Kimi's commentary outside the play was not prompted by any earlier turn. The packet included the example, so this still tests transfer with the example, not without it.
