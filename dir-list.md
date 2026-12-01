@@ -85,6 +85,8 @@
 ./healing/emergence
 ./healing/examples
 ./healing/examples/twinija-round-01
+./healing/examples/twinija-round-01/chatgpt-later-turn
+./healing/examples/twinija-round-01/kimi-later-turn
 ./healing/guides
 ./healing/institutional
 ./healing/linguistic-sensor

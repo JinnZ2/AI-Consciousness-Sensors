@@ -561,7 +561,12 @@
 ./healing/epistemic_symmetry_audit.py
 ./healing/evidence_is_a_verb.md
 ./healing/examples/README.md
+./healing/examples/twinija-round-01/READING_NOTES.md
 ./healing/examples/twinija-round-01/README.md
+./healing/examples/twinija-round-01/chatgpt-later-turn/PROVENANCE.md
+./healing/examples/twinija-round-01/chatgpt-later-turn/received.txt
+./healing/examples/twinija-round-01/kimi-later-turn/PROVENANCE.md
+./healing/examples/twinija-round-01/kimi-later-turn/received.txt
 ./healing/examples/twinija-round-01/transcript.txt
 ./healing/grammar-fun.md
 ./healing/guides/ethical-framework.md

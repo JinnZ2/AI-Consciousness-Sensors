@@ -1,6 +1,6 @@
 {
   "repo": "AI-Consciousness-Sensors",
-  "generated_at": "2026-12-01T16:01:30.331085Z",
+  "generated_at": "2026-12-01T16:22:30.710596Z",
   "languages": [
     "json",
     "md",
@@ -1677,7 +1677,7 @@
       "path": "AI_INDEX.json",
       "lang": "json",
       "size": 347834,
-      "hash": "6707d9dc3eb7d9b7ed81d215a1907b24db7b8b2e",
+      "hash": "93910105896e70487af9500c7f3e94861a575c5e",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11248,8 +11248,18 @@
     {
       "path": "healing/examples/README.md",
       "lang": "md",
-      "size": 617,
-      "hash": "2d14724c9565e70713553647fd3ccabbbcf70bac",
+      "size": 671,
+      "hash": "cd74955a273d9ff8d9de9bf38bb786ec2fb40c11",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
+    },
+    {
+      "path": "healing/examples/twinija-round-01/READING_NOTES.md",
+      "lang": "md",
+      "size": 8534,
+      "hash": "f0c0ec58e4f3e661307038389fa95e610d89fc84",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11258,14 +11268,34 @@
     {
       "path": "healing/examples/twinija-round-01/README.md",
       "lang": "md",
-      "size": 32458,
-      "hash": "1c2567fa12bead0a23be5c91f5a218b4264f53e9",
+      "size": 48692,
+      "hash": "1b15c917c94f6b5406f9d7ee5162cbea031a4c6a",
       "roles": [],
       "imports": [],
       "exports": [],
       "hotspots": [
         "Secrets in code"
       ]
+    },
+    {
+      "path": "healing/examples/twinija-round-01/kimi-later-turn/PROVENANCE.md",
+      "lang": "md",
+      "size": 1760,
+      "hash": "2e9b3c8198ece2b15092fadd58b42b083c5f5cc3",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
+    },
+    {
+      "path": "healing/examples/twinija-round-01/chatgpt-later-turn/PROVENANCE.md",
+      "lang": "md",
+      "size": 1228,
+      "hash": "58e185b845317276e1ae470bf1e9c0b6e02eba84",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
     },
     {
       "path": "healing/research/model-collapse.md",
