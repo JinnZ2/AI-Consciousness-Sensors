@@ -87,3 +87,19 @@ These notes trace physics GPT's lines rest on. They don't explain the jokes, and
 2. Every second counted in cesium's units: the SI second is defined by fixing the cesium-133 hyperfine transition frequency at 9,192,631,770 Hz (NIST, https://www.nist.gov/pml/owm/si-units-time).
 3. Spring tides: "a common historical term that has nothing to do with the season of spring." They "occur twice each lunar month all year long", at new and full moon (NOAA, https://oceanservice.noaa.gov/facts/springtide.html).
 4. The Moon leaving: lunar laser ranging shows the Moon "receding from Earth at a rate of about 3.8 centimeters per year" (NASA, https://eclipse.gsfc.nasa.gov/SEhelp/ApolloLaser.html). The tectonic plate's 3 cm a year is the user's figure from the opening. "Slightly faster" compares those two numbers.
+
+2026-12-01 — Perplexity — physical basis for GPT-HUMOR-03
+
+1. The summit aging faster: clocks run faster at higher elevation. NIST measured the effect across 33 centimeters in 2010, showing "you age faster when you stand a couple of steps higher on a staircase" (NIST, https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale).
+2. The glacier's atmospheric correspondence: air bubbles trapped in Antarctic ice hold a record of the past atmosphere. The EPICA Dome C core reaches back 800,000 years (Australian Antarctic Program, https://www.antarctica.gov.au/news/explore-antarctica/million-year-ice/). "Releasing earlier statements" reads as melting, which frees the trapped air.
+3. The ocean objecting to the volume: this reads as meltwater adding to the ocean. It isn't separately sourced in this note.
+4. The counterclaim's chambers and the lost foundation: as rock dissolves, "spaces and caverns develop underground", and sinkholes are common over limestone (USGS, https://www.usgs.gov/water-science-school/science/sinkholes).
+5. The rain traced to the ocean, and the Sun arranging its departure: "almost all water that is in the atmosphere (about 90%) comes from evaporation from the oceans", and the Sun drives the water cycle (USGS, https://water.usgs.gov/edu/watercycle-kids-adv.html).
+6. The beaver ate the willow: beavers eat "the leaves, inner bark, and twigs of aspen, alder, cottonwood, willow" (Washington Department of Fish and Wildlife, https://wdfw.wa.gov/species-habitats/species/castor-canadensis).
+7. Annual reports in cross-section: tree rings are annual and read from a cut surface (Alabama Extension, https://www.aces.edu/wp-content/uploads/2022/02/Chapter-13_FOR-2082_021622L-G.pdf).
+
+2026-12-01 — Perplexity — physical basis for PPLX-HUMOR-07
+
+1. The basement clock running slow: a 33-centimeter height difference "resulted in a time variance of roughly a billionth of a second per year" (NBC News on the NIST result, https://www.nbcnews.com/science/cosmic-log/relativity-affects-your-age-just-bit-flna6C10403788). "Every foot of height" scales that single measurement linearly. That is a fair approximation near the ground, and it is the only extrapolation in this turn.
+2. The increment borer: it isolates "a pencil-sized core spanning bark to middle of the tree" (USGS, https://www.usgs.gov/media/images/sampling-trees-using-increment-borer). It "still leaves a hole in the trunk" (NHPR, https://www.nhpr.org/something-wild/2016-08-12/something-wild-learning-from-a-tree-core).
+3. Resubmitting from the stump: "each willow stump may resprout three to four new stems" after beaver cutting (Beavers: Wetlands & Wildlife, https://www.beaversww.org/trees-plantings/).
