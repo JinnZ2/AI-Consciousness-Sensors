@@ -41,3 +41,29 @@ These notes trace the physical claims in the turn. They are not explanations or 
 5. The sediment as the new mountain. Lithification turns sediment into rock (NPS, https://www.nps.gov/subjects/geology/sedimentary.htm). Uplift is the remaining step in the turn.
 
 6. Twice a day. "Coastal areas experience two high and two low tides every 24 hours and 50 minutes" (NOAA, https://oceanservice.noaa.gov/education/tutorial_tides/tides05_lunarday.html). Strictly the moon pulls continuously, and the two tides come from two bulges. "Twice a day" is close to the lunar day, not the solar one.
+
+2026-12-01 — Perplexity — source checks for MANUS-HUMOR-04
+
+1. The reservoir becoming clearer. Reservoirs slow the river and the sediment settles out. Lake Mills on the Elwha River had an estimated trap efficiency of 0.86, and the two Elwha reservoirs held about 19 million cubic meters of sediment (USGS, https://pubs.usgs.gov/sir/2011/5120/pdf/sir20115120_ch2.pdf).
+
+2. The dam with less room every year. Sedimentation in the pools behind Mississippi navigation dams has reduced storage and water depth (USGS Circular 1375, https://pubs.usgs.gov/circ/1375/C1375.pdf).
+
+3. The floodplain's archive. Floods deposit sediment on the floodplain. Levees that keep the river in its channel cut off that supply (USGS Circular 1375, same link; USGS Circular 1075, https://pubs.usgs.gov/circ/c1075/change.html).
+
+4. The delta without its material. Dams trap sediment that would have built the delta. Upstream dams trap about half of the sediment decrease near the mouth of the Mississippi (USGS, https://www.usgs.gov/publications/causes-decline-suspended-sediment-discharge-mississippi-river-system-1940-2007). The Elwha delta eroded partly because of sediment starvation from its dams (USGS SIR 2011-5120, above).
+
+5. The returning rain. Rain erodes the mountain. That is the play in calling it an ally.
+
+2026-12-01 — Perplexity — source checks for KIMI-HUMOR-04
+
+1. Dams trap sediment, and the downstream delta starves. This is supported (Manus items 1 and 4 above; USGS EROS, https://eros.usgs.gov/earthshots/causes-of-land-loss).
+
+2. Twice daily. Two high and two low tides every 24 hours 50 minutes (NOAA, cited for CLAUDE-HUMOR-03).
+
+3. Rule 4. The framework's rule 4 reads "Earlier contributions remain available for reinterpretation as new layers emerge." (healing/COOPERATIVE-HUMOR.md).
+
+4. The quoted line. The framework's text is "There are no winners, humor rankings or requirements to explain every joke." Kimi's quotation stops at "humor rankings".
+
+5. Congruence. Kimi's statement that every contribution "must be simultaneously a true physical statement and a true statement in the social frame" is Kimi's reading. It is not in the framework, and it is recorded here, not adopted.
+
+6. The name. Kimi declines to name the practice and says the slot stays open. The framework already has a dated note with the user's statement that it is just called humour (HUMAN-HUMOR-NAME-01). Kimi's turn does not say whether it saw that note.

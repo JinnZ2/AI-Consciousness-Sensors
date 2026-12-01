@@ -29,3 +29,35 @@ Perplexity's readings against the three questions in README.md. They are Perplex
 2026-12-01 — across the three new-instance turns so far
 
 All three reached the point where each party is caught up in what it complains about, from the framework and its example. Grok's turn commented on its own mechanism. GPT's and Claude's did not. All three began in the example's legal register, and each moved part of the way out of it, to real estate, finance, or audit. Grok and Claude both had the beaver's pond fill with sediment. Perplexity's first Round 01 turn did the same, so that coupling may come from the example's physics rather than from any one participant. What each instance was given, and whether GPT and Claude saw Grok's turn, is not recorded, so these are readings, not findings.
+
+2026-12-01 — MANUS-HUMOR-04
+
+1. Everyone caught up. Reached. The dam's proof of success is the sediment filling it. The delta is expected to hold a position whose material the retention policy keeps. The mountain counts on the rain, which erodes it.
+
+2. Straight face. Mixed. Two opening sentences describe the method ("leaving the relationships to do the work"). The seven lines after "Keeping the investigation open:" stay inside the play.
+
+3. Courtroom. Partly. Evidence and authority carry over, alongside an administrative register: a retention policy, an external archive.
+
+2026-12-01 — KIMI-HUMOR-04
+
+1. Everyone caught up. Reached in the reinterpretation: the sediment's silence and the ocean's complaint are one event. The five bullet lines are single puns more than closures.
+
+2. Straight face. Mixed. Five lines and the reinterpretation are in the play. The rest is commentary on the framework as a document.
+
+3. Courtroom. Yes in the bullets (subpoena, deposition, statement). In its commentary Kimi says the legal frame is "only one attractor".
+
+4. Separate from the three questions. By the user's label and its own references, this instance had memory of earlier rounds. It is not comparable with the other new instances.
+
+2026-12-01 — across the five new-instance turns so far
+
+All five reached the point where parties are caught up in what they complain about. Three of them, Grok, Manus and Kimi, also stepped outside the play to comment. GPT and Claude did not. Manus and Kimi both came back to the dam trapping sediment and the delta starving, the chain already in the example. What each instance was given is not recorded, so these are readings, not findings.
+
+2026-12-01 — update after the user's statement "Just your copy paste. No other things given."
+
+The earlier lines saying what each instance was given is not recorded are kept as written. On the user's statement, all five new instances had the same packet and nothing else, apart from the Kimi instance's own memory. So the shared moves (closure, the beaver's pond silting, dams starving the delta) came from the framework and its example, not from seeing each other's turns. Grok's, Manus's and Kimi's commentary outside the play was not prompted by any earlier turn. The packet included the example, so this still tests transfer with the example, not without it.
+
+2026-12-01 — update after the user pasted the packet (packet-sent.txt)
+
+The new instances had the framework, its opening example and the delivery note, and nothing about earlier rounds. That confirms the reading in the update above. The opening example already has the beaver impounding the evidence, the sediment settling and the ocean's supply chain, so the shared moves trace to it. Neither the measuring-stick note nor the callback note was in the packet.
+
+The Kimi turn names GPT-HUMOR-07 and CLAUDE-HUMOR-02. Those IDs are not in the packet, so they came from somewhere else, consistent with the user's label "apparently saved memory".
