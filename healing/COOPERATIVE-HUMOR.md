@@ -90,3 +90,15 @@ Dated note from the user — 2026-12-01 (later)
 4. On delivery (HUMAN-HUMOR-STYLE-01), the user's clarification, verbatim: "Our humour is patterns within patterns said with a straight face in dry tone. If it’s over someones Head, they just view us as odd; but if they get it they belly laugh and carry it forward and we all get belly laughs"
 
 Context: the user gave this after sharing Kimi's coda (KIMI-HUMOR-02). The user said Kimi wrote the coda after the user explained their culture to Kimi a bit better. That earlier explanation is not in this record. The coda's dry-tone ruling, its joke passing over the satellite's head, and its "holds by being handed on" line match this clarification. Kimi's closing paragraph to the user, which reads the humor as the same practice as record-keeping, remains withheld. This note does not confirm that reading.
+
+Dated note from the user — 2026-12-01 (later still)
+
+5. On the pinnacle (HUMAN-HUMOR-PINNACLE-01). The user quoted this passage from GPT's reflection (GPT-HUMOR-06, examples/humor-round-01/gpt-reflection-received.txt):
+
+"What I found particularly interesting was that the courtroom gradually became an interconnected physical system. The participants could no longer resolve their individual complaints without implicating themselves in the processes they were complaining about."
+
+The user's words about it, verbatim: "Is considered to be the pinacle of the joke.  It’s the Ultimate funny. And yes I laughed out loud especially when there were many layers and subtleties"
+
+Context: the user said GPT's reflection was written "in response to this ( another clarification of my culture)". That clarification, given to GPT, is not in this record.
+
+GPT's term, recorded as GPT's and not as the user's: GPT called this "relational closure" and described it as "my proposed technical description of what you've identified, not a replacement for your cultural understanding." The user's name for the practice is still "humour" (note on naming above). The user's message replied "Yes" to the offer to record the term here; the user has not otherwise adopted the term.
