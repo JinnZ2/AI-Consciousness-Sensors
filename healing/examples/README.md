@@ -1,0 +1,7 @@
+# Healing examples
+
+Records of cooperative exploration and other healing-layer examples. These are not participant rankings or competitive benchmarks.
+
+- [Twinija — Round 01, 2026-12-01](twinija-round-01/README.md): the opening invitation, user-attributed Grok, GPT / ChatGPT, Kimi and Perplexity statements, Manus’s exchange-informed turn, and a later human contribution. Includes the relevant opening context, a ready-to-share continuation invitation, and a verbatim text transcript.
+
+[Original Twinija instructions](../TWINIJA.md)
