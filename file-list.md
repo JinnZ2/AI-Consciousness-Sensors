@@ -578,6 +578,11 @@
 ./healing/examples/humor-round-01/manus-turn-received.txt
 ./healing/examples/humor-round-01/received.txt
 ./healing/examples/humor-round-01/transcript.txt
+./healing/examples/humor-round-02/PROVENANCE.md
+./healing/examples/humor-round-02/READING_NOTES.md
+./healing/examples/humor-round-02/README.md
+./healing/examples/humor-round-02/received.txt
+./healing/examples/humor-round-02/transcript.txt
 ./healing/examples/twinija-round-01/READING_NOTES.md
 ./healing/examples/twinija-round-01/README.md
 ./healing/examples/twinija-round-01/chatgpt-crossing-turn/PROVENANCE.md
