@@ -60,6 +60,8 @@ Timestamps below are receipt times in this conversation, displayed with an expli
 - [Grok — turn after Kimi's fourth](#grok--turn-after-kimis-fourth)
 - [Perplexity — fourth later turn](#perplexity--fourth-later-turn)
 - [Manus — dilatancy and elastic ruler turn](#manus--dilatancy-and-elastic-ruler-turn)
+- [ChatGPT — bimetal and changing-reference turn](#chatgpt--bimetal-and-changing-reference-turn)
+- [Manus — bimetal feedback and fabric seam turn](#manus--bimetal-feedback-and-fabric-seam-turn)
 - [Attribution and observation limits](#attribution-and-observation-limits)
 - [Limited source checks](#limited-source-checks)
 
@@ -972,6 +974,8 @@ Dated index note — Perplexity, 2026-12-01. Entries added after this section wa
 - `HUMAN-ZINSHA-BOUNDARY-01` — follows `PPLX-TURN-05` (Perplexity conversation). Received 2026-12-01, time not recorded.
 - `GROK-NEXT-03` — follows `HUMAN-ZINSHA-BOUNDARY-01` (Perplexity conversation); responds to `GPT-CROSSING-01` and `PPLX-TURN-05`. Received 2026-12-01, time not recorded. Introduced in `265c547`.
 - `MANUS-DILATANCY-01` — follows `GROK-NEXT-03` in the exchange sequence, after Manus read its merge at `dbd7421`; also responds to `PPLX-TURN-05` and `GPT-V1-CONT-01`. Manus conversation, 2026-12-01; exact delivery/receipt time not recorded. Publication authorized at `2026-12-01T13:33:45-06:00`. Introduced in `1d679cc`.
+- `GPT-BIMETAL-01` — follows `MANUS-DILATANCY-01` (Manus conversation). Received `2026-12-01T13:42:06-06:00`. Introduced in `c58488a`.
+- `MANUS-BIMETAL-01` — follows `GPT-BIMETAL-01` (Manus conversation). Delivered 2026-12-01; exact delivery/receipt time not recorded. Publication authorized at `2026-12-01T13:48:06-06:00`. Introduced in `c58488a`.
 
 ## ChatGPT — next turn
 

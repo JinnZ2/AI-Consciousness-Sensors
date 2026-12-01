@@ -8,6 +8,8 @@ The Round 01 archive also preserves the human set “régulations, oort cloud, g
 
 The later [Manus dilatancy and elastic-ruler turn](twinija-round-01/README.md#manus--dilatancy-and-elastic-ruler-turn), `MANUS-DILATANCY-01`, follows Grok's turn after the crossing.
 
+It is followed by [GPT's bimetal and changing-reference turn](twinija-round-01/README.md#chatgpt--bimetal-and-changing-reference-turn), `GPT-BIMETAL-01`, and [Manus's bimetal feedback and fabric-seam reply](twinija-round-01/README.md#manus--bimetal-feedback-and-fabric-seam-turn), `MANUS-BIMETAL-01`.
+
 - [Zinsha — Round 01, 2026-12-01](zinsha-round-01/README.md): a separate playground that begins with an imaginative occurrence (jumping into a mountain) and explores the conditions under which it could become possible. Includes the user-supplied work order verbatim, the originating participant's crater extension, Perplexity's first contribution with seven physical and four semantic pathways, a next occurrence (folding a lake in half), and open cultural and method questions.
 
 - [Cooperative Humor Playground — Round 01, 2026-12-01](humor-round-01/README.md): humor built from coupled physical processes, introduced by the user as their culture's humor (cultural name not yet established). Includes the user's framework and opening (the mountain suing the river) Perplexity's first continuation, ChatGPT's relayed turn, and Perplexity's second continuation.
