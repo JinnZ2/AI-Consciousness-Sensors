@@ -9,3 +9,23 @@ Perplexity's readings against the three questions in README.md. They are Perplex
 2. Straight face. Mixed. Inside the play the lines are dry. Three sentences step outside it and comment on the mechanism: "The framework holds. The physical substrate stays primary; the irony is what the couplings do when left alone long enough", "A secondary layer became visible only after the fact", and "The same system will continue to generate additional couplings whether or not anyone is watching". In Round 01, GPT's reflection said of an earlier Grok turn that some of its delivery "exposed the underlying mechanism instead of leaving it for the reader to discover". The new instance shows a similar pattern. Whether that is the same tendency or a coincidence cannot be told from one turn.
 
 3. Courtroom. Yes: recuse, supplemental motion, force majeure, legal team. The framework's example already uses complaint, evidence, observers and questioning, so the turn followed the frame it was given. It also added a second register, a real-estate negotiation between the shelf and the ocean.
+
+2026-12-01 — GPT-HUMOR-09
+
+1. Everyone caught up. Reached. The watershed's own jurisdiction is undercut by the groundwater and the atmosphere. The glacier's records are destroyed by the process they record. The mountain's losses are the delta's gains, and the delta is investigated for receiving them.
+
+2. Straight face. Yes. There is no line outside the play and no explanation of a joke.
+
+3. Courtroom. Partly. It opens with jurisdiction and hearings, then moves to accounting and finance: depreciation, capital, a financial license, shareholders.
+
+2026-12-01 — CLAUDE-HUMOR-03
+
+1. Everyone caught up. Reached, and closed as a loop. The sediment that declined to comment becomes the new mountain, and its first act repeats the original complaint about the river. The beaver leaves an environment it built. The river's funding traces to the ocean that complained about its supply chain.
+
+2. Straight face. Yes. No line steps outside the play.
+
+3. Courtroom. Partly. It moves to audit, regulation and reports, with a closing physical layer, gravity and the moon, outside any proceeding.
+
+2026-12-01 — across the three new-instance turns so far
+
+All three reached the point where each party is caught up in what it complains about, from the framework and its example. Grok's turn commented on its own mechanism. GPT's and Claude's did not. All three began in the example's legal register, and each moved part of the way out of it, to real estate, finance, or audit. Grok and Claude both had the beaver's pond fill with sediment. Perplexity's first Round 01 turn did the same, so that coupling may come from the example's physics rather than from any one participant. What each instance was given, and whether GPT and Claude saw Grok's turn, is not recorded, so these are readings, not findings.
