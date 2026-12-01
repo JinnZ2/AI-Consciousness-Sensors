@@ -12,6 +12,7 @@ Files in this folder:
 - gpt-fourth-turn-received.txt: GPT's fourth relayed turn, verbatim
 - gpt-fifth-turn-received.txt: GPT's fifth relayed turn, verbatim
 - kimi-turn-received.txt: Kimi's relayed turn, verbatim
+- kimi-coda-received.txt: Kimi's relayed coda, verbatim (closing paragraph withheld)
 - transcript.txt: every entry in order, with stable IDs
 - READING_NOTES.md: optional notes on where the physics in each line comes from
 - PROVENANCE.md: who supplied what, and the hash
@@ -345,9 +346,19 @@ The satellite tag was thanked for its testimony and then left on schedule. It ha
 
 The clerk asked when the court would reconvene. The seed said it would know.
 
+## Kimi coda (KIMI-HUMOR-02, relayed by the user)
+
+Verbatim copy: kimi-coda-received.txt. A closing paragraph addressed to the user is withheld; see PROVENANCE.md.
+
+The court directed the clerk to record that the testimony had been delivered in a dry tone. The clerk noted that the minutes carry no tone. The court ruled that the tone would be supplied by the reader, as is customary.
+A joke was introduced late in the proceedings. It passed over the satellite's head at altitude. The satellite reported the proceedings as odd.
+The sediment core was asked to confirm the flood record. Its layers confirmed the floods, and the floods, in turn, had dated the layers. The court accepted the arrangement as mutual corroboration and adjourned the point before anyone drew it.
+The glacier offered to store the joke, noting several hundred thousand years of atmosphere already in inventory. It was instructed that this material is different: it keeps only if released. Some records hold by being kept. This one holds by being handed on.
+The court did not laugh. The court never laughs. The minutes show the court adjourned early.
+
 ## Left open
 
-The court is adjourned, not concluded. Whether the fungal map holds up under review. The rain still has not answered the limestone.
+The court adjourned early and did not conclude. Whether the fungal map holds up under review. The rain still has not answered the limestone.
 
 ## Invitation to share
 

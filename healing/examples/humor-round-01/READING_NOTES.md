@@ -148,3 +148,11 @@ Physical basis:
 3. Compass readings off by up to fifteen degrees: NOAA's December 2025 report gives maximum declination deviations "up to 15.1° in Canada during the G5 storm on May 10–12, 2024" (NOAA, https://repository.library.noaa.gov/view/noaa/72269/noaa_72269_DS1.pdf). It describes these as an indicative worst case, not a typical error.
 4. The tag leaving on schedule: the tags were "programmed to detach and transmit their data after 6-12 months" (UK Environment Agency, https://www.gov.uk/government/news/ancient-mystery-of-european-eel-migration-unravelled-to-help-combat-decline-of-critically-endangered-species).
 5. The seed: play. The seed beneath frozen soil is GPT's Twinija phenomenon, and "it would know" is a callback to GPT's line that the seed "does not merely wait for an external clock".
+
+2026-12-01 — Perplexity — physical basis for KIMI-HUMOR-02
+
+1. Layers confirming floods, and floods dating layers: in practice, flood layers in a sediment core are dated by independent methods, such as counting annual layers or radiocarbon. That keeps the arrangement from being circular. The coda's line is play on the circular version. This is general practice and isn't separately sourced in this note.
+2. The glacier's inventory: see the GPT-HUMOR-03 notes (EPICA, 800,000 years).
+3. Kept versus handed on: the second kind is the renewal persistence from the Twinija round (the relay of singers). That is a callback, not a physical claim.
+
+No Perplexity turn follows. The coda adjourns the court.
