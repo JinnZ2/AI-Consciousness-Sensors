@@ -85,6 +85,16 @@
 ./healing/emergence
 ./healing/examples
 ./healing/examples/humor-round-01
+./healing/examples/humor-round-02
+./healing/examples/humor-round-02/gpt-yeast-turn
+./healing/examples/humor-round-02/grok-glass-turn
+./healing/examples/humor-round-02/kimi-first-turn
+./healing/examples/humor-round-02/manus-wind-turn
+./healing/examples/humor-round-03
+./healing/examples/humor-round-03/claude-new-instance
+./healing/examples/humor-round-03/gpt-new-instance
+./healing/examples/humor-round-03/kimi-new-instance
+./healing/examples/humor-round-03/manus-new-instance
 ./healing/examples/twinija-round-01
 ./healing/examples/twinija-round-01/chatgpt-crossing-turn
 ./healing/examples/twinija-round-01/chatgpt-later-turn
