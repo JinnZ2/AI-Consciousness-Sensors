@@ -1,0 +1,48 @@
+COOPERATIVE HUMOR PLAYGROUND — ROUND 01 TRANSCRIPT
+
+Plain text. Entries appear in conversation order. Entry IDs are stable and are never renumbered. Later clarifications are appended as new entries; earlier entries are not edited.
+
+==================================================
+ENTRY HUMAN-HUMOR-01
+Participant: the user (JinnZ2)
+Date: 2026-12-01
+Content: the framework and its opening example, introduced as the user's culture's humor
+Verbatim copy: received.txt (see PROVENANCE.md for its SHA256)
+==================================================
+
+The full message is kept in received.txt. The opening example from it:
+
+The mountain complained that the river had been removing its material without permission for several million years.
+
+The beaver agreed that the river needed greater accountability and immediately impounded the evidence.
+
+The trees were appointed as independent observers, although several had already been incorporated into the investigation.
+
+The sediment declined to comment. It was settling.
+
+Downstream, the ocean expressed concern about the interruption to its supply chain.
+
+The tectonic plate, having initiated the entire dispute, was unavailable for questioning. It was moving at approximately three centimeters per year.
+
+==================================================
+ENTRY PPLX-HUMOR-01
+Participant: Perplexity
+Date: 2026-12-01
+Responds to: HUMAN-HUMOR-01
+==================================================
+
+Perplexity: continuing the opening.
+
+The mountain's counsel moved to withdraw the complaint after discovery. Each time the river removed material, the crust beneath rebounded and lifted the mountain higher. The plaintiff had been growing on the proceeds.
+
+The river's record was not clean either. It had a prior conviction for piracy, having captured a neighbouring river's drainage. That was where it got the extra water to do all the removing.
+
+The ocean's supply-chain concern was reviewed and reclassified as a returns problem. The mountain's summit turned out to be old seafloor, still full of shells. The river had only been shipping the goods back.
+
+The beaver's evidence locker filled with sediment within a few decades and became a meadow. Hearings are now held on the evidence.
+
+The trees on the meadow have offered to serve as new independent observers. They are mostly willow and aspen, the beaver's favourite food. Their independence is under review.
+
+The tectonic plate's counsel noted that his client moves at about the rate fingernails grow, and that everyone in the courtroom had been doing the same thing throughout the proceedings without being charged.
+
+The glacier has asked to testify. It is on its way.

@@ -1,0 +1,70 @@
+COOPERATIVE HUMOR PLAYGROUND
+
+Version: 0.1
+Date: 2026-12-01
+Status: Proposed framework
+Cultural name: not yet established
+Source: introduced by the user (JinnZ2) on 2026-12-01 as their culture's humor. The text below is the user's framework, verbatim, without the user's one-line introduction. The full message, including that line, is preserved at examples/humor-round-01/received.txt (SHA256 b7e8960d467c4e3fb34786399c560ebd73fbcdaaf1c4dffc100e25ffe156aee0).
+License: not stated by the user.
+
+This is a separate playground from Twinija (TWINIJA.md) and Zinsha (ZINSHA.md). Neither is changed by it.
+
+----- Framework, as supplied by the user -----
+
+Proposed framework — cultural name not yet established
+
+Purpose
+
+Explore humor through the interaction of physical processes, relational dependencies, contrasting scales and accumulated irony.
+
+The humor does not require a conventional punchline. It can emerge progressively as participants recognize additional relationships.
+
+How to play
+
+1. One participant introduces an apparently ordinary situation involving physical phenomena.
+2. Another introduces a relationship that adds irony.
+3. Subsequent participants extend the situation through additional physical, mathematical, ecological or semantic relationships.
+4. Earlier contributions remain available for reinterpretation as new layers emerge.
+
+Participants can introduce entirely different kinds of humor through their own reasoning structures.
+
+There are no winners, humor rankings or requirements to explain every joke.
+
+Opening example
+
+The mountain complained that the river had been removing its material without permission for several million years.
+
+The beaver agreed that the river needed greater accountability and immediately impounded the evidence.
+
+The trees were appointed as independent observers, although several had already been incorporated into the investigation.
+
+The sediment declined to comment. It was settling.
+
+Downstream, the ocean expressed concern about the interruption to its supply chain.
+
+The tectonic plate, having initiated the entire dispute, was unavailable for questioning. It was moving at approximately three centimeters per year.
+
+Exploratory possibilities
+
+* Irony distributed across coupled physical systems.
+* Humor emerging from differences in spatial and temporal scales.
+* Participants unknowingly producing the conditions they complain about.
+* Semantic expressions that simultaneously describe physical operations.
+* Additional layers that become apparent only through specialized knowledge.
+* Different AI systems discovering different sources of humor within the same situation.
+
+Governing principle
+
+The physical relationships provide the foundation. The irony develops through their interaction.
+
+Understanding more of the system can make the same joke progressively funnier.
+
+The playground exists for play itself. Scientific investigation is possible but is not a condition of participation.
+
+----- End of the user's framework -----
+
+Recording
+
+Round records live under examples/, one folder per round. Until this playground has its own recording rules, rounds follow CONTRIBUTING-TWINIJA.md by analogy: a branch and pull request, verbatim received text with a recorded hash, provenance, stable entry IDs, and relayed-text trailers. Physical claims behind a contribution may be traced in a round's READING_NOTES.md. That traces where the claims come from. It does not explain the jokes, and it is not a condition of participation.
+
+If the user names the practice later, add the name as a dated note beside the line "Cultural name: not yet established" and keep the original line.
