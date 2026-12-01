@@ -1,6 +1,6 @@
 {
   "repo": "AI-Consciousness-Sensors",
-  "generated_at": "2026-12-01T21:02:51.273888Z",
+  "generated_at": "2026-12-01T21:06:43.375453Z",
   "languages": [
     "json",
     "md",
@@ -1698,8 +1698,8 @@
     {
       "path": "AI_INDEX.json",
       "lang": "json",
-      "size": 356610,
-      "hash": "f9a204d48467106252b002b3ade9b978a4c381b3",
+      "size": 356611,
+      "hash": "71414771166726a753776022cecc81e6986533ad",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -8754,7 +8754,7 @@
       "path": "AI_NOTES.md",
       "lang": "md",
       "size": 38776,
-      "hash": "0ecbce1e396374eabca9962f22799f4ab1b19542",
+      "hash": "874f157c64e3ce6cfaa51dc0b3dd068e672a6733",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11514,8 +11514,8 @@
     {
       "path": "healing/examples/humor-round-02/READING_NOTES.md",
       "lang": "md",
-      "size": 6517,
-      "hash": "708485b3da7bbc6319213ab0318f0a3ad4f62e77",
+      "size": 7964,
+      "hash": "1d2ef523602158e144c570518e19a0ec51b04783",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11524,8 +11524,8 @@
     {
       "path": "healing/examples/humor-round-02/PROVENANCE.md",
       "lang": "md",
-      "size": 1204,
-      "hash": "636025e6d928420097303c15f10b932a1ed9f8ab",
+      "size": 1558,
+      "hash": "5b14c3e173b85e7e83875263dd0b3f8352022ed8",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11534,8 +11534,8 @@
     {
       "path": "healing/examples/humor-round-02/README.md",
       "lang": "md",
-      "size": 3760,
-      "hash": "dcc5f879f600f6f73c89927a9e5ecc2682910743",
+      "size": 6123,
+      "hash": "91f86637c3c55edbd2b026ed94ad1ae705268e23",
       "roles": [],
       "imports": [],
       "exports": [],
