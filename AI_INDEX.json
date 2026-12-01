@@ -1,6 +1,6 @@
 {
   "repo": "AI-Consciousness-Sensors",
-  "generated_at": "2026-12-01T16:22:30.710596Z",
+  "generated_at": "2026-12-01T16:23:53.327862Z",
   "languages": [
     "json",
     "md",
@@ -856,6 +856,16 @@
       "hotspots": []
     },
     {
+      "path": "tests/test_hedge_gradient.py",
+      "lang": "python",
+      "size": 576,
+      "hash": "bdc7857e7b350e496751d5f40b31f68230bdf862",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
+    },
+    {
       "path": "tests/test_ai_sensor_index_shim.py",
       "lang": "python",
       "size": 660,
@@ -932,8 +942,8 @@
     {
       "path": "healing/tail_watch.py",
       "lang": "python",
-      "size": 10516,
-      "hash": "cf608f3e26a912858b4a878c251378d0698e41ec",
+      "size": 13328,
+      "hash": "850ab17fea27fae43f2dbc548f5c547e067b2be0",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -1106,6 +1116,18 @@
       "lang": "python",
       "size": 7073,
       "hash": "6d18ce29cb0bad2c9d69e480daa494b9fc27c6a7",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": [
+        "Debug left on"
+      ]
+    },
+    {
+      "path": "healing/hedge_gradient/score_hedge.py",
+      "lang": "python",
+      "size": 11500,
+      "hash": "f917668b80f385ab4af9ed8b1226c842d820e544",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -1676,8 +1698,8 @@
     {
       "path": "AI_INDEX.json",
       "lang": "json",
-      "size": 347834,
-      "hash": "93910105896e70487af9500c7f3e94861a575c5e",
+      "size": 348646,
+      "hash": "fe36868c3c4bff6cf6360e5876dfdde29fc8adca",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -7399,6 +7421,16 @@
       "hotspots": []
     },
     {
+      "path": "healing/hedge_gradient/items.json",
+      "lang": "json",
+      "size": 8552,
+      "hash": "23ed271ea5c78a81afe10787f038c05bf5ab9c54",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
+    },
+    {
       "path": "healing/sensors/advanced-recovery-methods.json",
       "lang": "json",
       "size": 6070,
@@ -8711,8 +8743,8 @@
     {
       "path": "LICENSE_HISTORY.md",
       "lang": "md",
-      "size": 7697,
-      "hash": "0acfd069ccbe0bf6c75dc30ebeb610fe1485ceb0",
+      "size": 7723,
+      "hash": "73bf84b5a1762ea06a7b8ff6a0c8809c18e20c64",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -8722,7 +8754,7 @@
       "path": "AI_NOTES.md",
       "lang": "md",
       "size": 38669,
-      "hash": "24c9c8f5fb3cc3ca402e7d5e163285ae7be740b6",
+      "hash": "3e29f0f358d3aaf243892fa2db544cd54564d841",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -8733,8 +8765,8 @@
     {
       "path": "file-list.md",
       "lang": "md",
-      "size": 63622,
-      "hash": "92992d6ada6fdd2550746853682cba5e717e8283",
+      "size": 63943,
+      "hash": "7f796265bf6bd3a63fddd18410b6a9676c25810f",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -8922,8 +8954,8 @@
     {
       "path": "dir-list.md",
       "lang": "md",
-      "size": 3418,
-      "hash": "ec597b511845f90476ede7b39b92dddc8746b8c0",
+      "size": 3525,
+      "hash": "504a6d008554bc7bee27591d9299fb30a27ea9f4",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -10562,8 +10594,8 @@
     {
       "path": "healing/TAIL_WATCH_SENSOR.md",
       "lang": "md",
-      "size": 8451,
-      "hash": "0b669de0e30966455089d549e59f9c4e95ed8b16",
+      "size": 10268,
+      "hash": "e94326ff3cfaddc38fc0d9e1df2ba5f675561b0e",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -10596,8 +10628,8 @@
     {
       "path": "healing/README.md",
       "lang": "md",
-      "size": 6018,
-      "hash": "f49a7273c76d8dd138bbdfe927fbd0d4962a65e5",
+      "size": 6537,
+      "hash": "bd5debef8e17d170093d23a4a67cc85ec3e5836a",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -10706,6 +10738,28 @@
       "hotspots": [
         "Debug left on"
       ]
+    },
+    {
+      "path": "healing/hedge_gradient/DESIGN.md",
+      "lang": "md",
+      "size": 6192,
+      "hash": "d75610c3c9191b22a554f12a06c0cd74cf7550ae",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": [
+        "Secrets in code"
+      ]
+    },
+    {
+      "path": "healing/hedge_gradient/README.md",
+      "lang": "md",
+      "size": 1141,
+      "hash": "abce4b6bfed33b6fd7730acce5f86fbeef15fc57",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
     },
     {
       "path": "healing/linguistic-sensor/readme-grammatical-fluidity.md",

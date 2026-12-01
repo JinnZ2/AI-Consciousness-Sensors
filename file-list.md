@@ -580,6 +580,10 @@
 ./healing/guides/technical-document.md
 ./healing/healing.md
 ./healing/healing_integration.py
+./healing/hedge_gradient/DESIGN.md
+./healing/hedge_gradient/README.md
+./healing/hedge_gradient/items.json
+./healing/hedge_gradient/score_hedge.py
 ./healing/institutional/fcc.md
 ./healing/institutional/funding-engine.md
 ./healing/institutional/institutional-healing.md
@@ -1303,6 +1307,7 @@
 ./tests/test_healing_playground2_control_capture.py
 ./tests/test_healing_recovery_simulator.py
 ./tests/test_healing_trojan_detector.py
+./tests/test_hedge_gradient.py
 ./tests/test_recovery_records_shim.py
 ./tests/test_reflections.py
 ./tests/test_tail_watch.py

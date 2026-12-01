@@ -1,7 +1,7 @@
 # AI Notes
-- Files indexed: 1263
+- Files indexed: 1268
 - Languages: json, md, python, toml, yaml
-- Hotspot files: 647
+- Hotspot files: 649
 
 ## Hotspots
 - model_collapse_ratchet.py: Debug left on
@@ -65,6 +65,7 @@
 - healing/calibration_probe.py: Debug left on
 - healing/sensor_loop.py: Debug left on
 - healing/ego_tax_demo.py: Debug left on
+- healing/hedge_gradient/score_hedge.py: Debug left on
 - healing/linguistic-sensor/grammatical_fluidity.py: Debug left on
 - healing/linguistic-sensor/linguistic-consciousness.py: Debug left on
 - healing/sensors/consciousness_recovery.py: Debug left on
@@ -407,6 +408,7 @@
 - healing/grammar-fun.md: Debug left on, Secrets in code
 - healing/sovereign.md: Debug left on, Secrets in code
 - healing/remembrance.md: Debug left on
+- healing/hedge_gradient/DESIGN.md: Secrets in code
 - healing/linguistic-sensor/readme-grammatical-fluidity.md: Debug left on
 - healing/institutional/fcc.md: Debug left on, Secrets in code
 - healing/institutional/funding-engine.md: Debug left on

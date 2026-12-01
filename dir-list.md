@@ -88,6 +88,7 @@
 ./healing/examples/twinija-round-01/chatgpt-later-turn
 ./healing/examples/twinija-round-01/kimi-later-turn
 ./healing/guides
+./healing/hedge_gradient
 ./healing/institutional
 ./healing/linguistic-sensor
 ./healing/playgrounds
