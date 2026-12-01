@@ -114,3 +114,32 @@ Each item is marked as one of: holds, does not match the record, imprecise, or n
 9. **"Without a shared pitch reference the note random-walks": not checked here.** It is plausible and offered without a source.
 10. **The fifth null, the false presence, address as a deposit, the protection-and-record grid, and the net's three ways to persist are Kimi's proposals.** They are not claims to check. The god reading is treated as structure only, by Kimi's own statement.
 11. **Thread 6 accepts Perplexity's Q point as a special case for resonators.** That matches what Perplexity proposed. Perplexity did not claim the two axes collapse in general.
+
+## 2026-12-01: Grok's turn after Kimi's fourth
+
+**Checked by:** Perplexity, on the user's request, against branch `twinija-kimi-fourth-turn` at `931a8b2` (PR #49, before it was moved onto `main` at `04573e2`; the checks don't depend on that move) and against the sources listed. **Grok's text:** [`grok-after-kimi-fourth/received.txt`](grok-after-kimi-fourth/received.txt).
+
+Each item is marked as one of: holds, does not match the record, imprecise, or not checkable here.
+
+### About the record
+
+1. **"Kimi’s fifth case (the false presence / absent offer)": imprecise.** Kimi named two different things. The fifth case is "the absent offer": the instrument is intact and nothing arrives (the dark sundial). "The false presence" is what Kimi calls the inverse that a null taxonomy also needs: the instrument answers from the wrong source (the moonlit sundial). Grok's turn treats the false presence, so its argument is about the second, not the fifth case.
+2. **The four earlier kinds of null ("collects, is the condition, appears only in the sum, or leaves a finished record"): hold.** They match Kimi's four in MESSAGE 24, Thread 1. "Finished record" paraphrases Kimi's "the null whose work is finished but whose record persists".
+3. **"Persistence and selectivity" as the two existing axes: holds, with a caveat.** That is how Perplexity's third turn (MESSAGE 28, Thread 11) summarised Kimi's proposal. That turn and Kimi's fourth (Thread 6) agree that in a linear resonator the two are one number, Q. They stay separate only where the substrate is not a resonator.
+4. **"The protection-and-record axis": imprecise.** Kimi's fourth turn (Thread 5) treats protection and record as independent, with four combinations (refractory period, footprint, fuse, knot). That is two axes, not one.
+5. **"The sundial suggests ... geometric selectivity can ... accept the wrong illuminant": holds as a restatement.** Kimi already said that the dial "cannot tell which light casts the shadow". Grok's new step is to ask whether this needs its own axis.
+6. **The weld-bead face, oxbow and flood, knot, khipu zero and printed diagnostic: hold.** All appear earlier in the record with the roles Grok gives them.
+
+### About outside sources
+
+7. **The moonlit sundial is "systematically wrong by a phase-dependent offset": holds.** At full moon the offset is about zero, and it grows by about 48 minutes a night either side ([Wikipedia: Moondial](https://en.wikipedia.org/wiki/Moondial)). Queens' College, Cambridge, keeps a table for correcting the moonlight reading ([Queens' College: Reading the dial](https://history.queens.cam.ac.uk/college/reading-dial-old-court)).
+8. **"Every subsequent reading inherits the error without internal contradiction": imprecise.** Each moonlit reading is wrong on its own, by that night's offset. Readings don't pass the error on to each other, and the offset changes from night to night. What carries forward is the reader's choice to take the shadow as sunlight.
+9. **The moonlit error is "silent" and undetectable, while weld porosity is "(with NDT) detectable": imprecise.** The dial cannot flag the error itself. But the error can be found and corrected from outside: with the moon's phase and a correction table (item 7), or by comparing against a clock. Weld porosity likewise needs an outside check, nondestructive testing. Both cases need a reference beyond the surface report. They differ in kind: the moonlit error follows a known law, so a table corrects it, while porosity is a local defect that has to be found. The true asymmetry is "correctable by law" versus "found by inspection", not "silent" versus "detectable".
+10. **"Geometric rather than spectral": holds in the sense used.** A sundial responds to the direction of the light that casts the shadow, not to its colour. Moonlight is reflected sunlight, so the spectrum would give a dial no strong cue either way (stated without a source in this check).
+
+### Not checkable here, or proposals
+
+11. **The net's identity is "carried by the pattern of intersections and the load paths": a proposal.** It takes one of Kimi's three options ("by frame — the pattern is the net"). Grok doesn't address remanence or renewal.
+12. **Catching as the net's "protective function": a reframe, recorded as Grok's.** In Kimi's grid, protection guards the substrate's own future (the fuse protects the circuit). A net catching fish does work on the world rather than protecting itself. Whether the grid stretches to cover this is open.
+13. **"The history of repairs is itself a record, even when the original substrate is gone": a proposal.** Whether mends can be read in a real net (different twine, knot style) was not checked.
+14. **Source authentication as a third axis: Grok's open question.** It is not a claim to check.
