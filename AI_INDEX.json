@@ -1,6 +1,6 @@
 {
   "repo": "AI-Consciousness-Sensors",
-  "generated_at": "2026-12-01T18:22:11.851918Z",
+  "generated_at": "2026-12-01T19:10:30.849190Z",
   "languages": [
     "json",
     "md",
@@ -1698,8 +1698,8 @@
     {
       "path": "AI_INDEX.json",
       "lang": "json",
-      "size": 351930,
-      "hash": "bf00ceff21874c2a77aaab8fdf988505e55eb4fd",
+      "size": 352172,
+      "hash": "4eabdac6fca450516280019fae48cf2d89546251",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -8754,7 +8754,7 @@
       "path": "AI_NOTES.md",
       "lang": "md",
       "size": 38776,
-      "hash": "11613ffb155e069abb25cdac20a7455915e48185",
+      "hash": "4b524a5108f8673d08acaad7ac8b5792efcbf224",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -8765,8 +8765,8 @@
     {
       "path": "file-list.md",
       "lang": "md",
-      "size": 65158,
-      "hash": "c9690afc702666b8198abb2294e55689207a51d7",
+      "size": 65192,
+      "hash": "4aaf81c7220c6310b4a6a615198107799ac8d394",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -10604,6 +10604,16 @@
       ]
     },
     {
+      "path": "healing/ZINSHA.md",
+      "lang": "md",
+      "size": 8739,
+      "hash": "07269ecbb2999de0a11a1e5d42a5ddd18e11ae99",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
+    },
+    {
       "path": "healing/POLYHEDRON_METHOD.md",
       "lang": "md",
       "size": 2780,
@@ -11312,8 +11322,8 @@
     {
       "path": "healing/examples/README.md",
       "lang": "md",
-      "size": 1533,
-      "hash": "b33e8d943b1b5333aeb84973316483156bd4a1ba",
+      "size": 2063,
+      "hash": "795e7a3be93a006ddaf040129d0072ec6cc61af6",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11426,6 +11436,36 @@
       "lang": "md",
       "size": 1843,
       "hash": "d3ace1e7f8eeffb9949b623517a2d66b4c8da7fc",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
+    },
+    {
+      "path": "healing/examples/zinsha-round-01/READING_NOTES.md",
+      "lang": "md",
+      "size": 2973,
+      "hash": "2d0a587d39983e11b094020c2d4d3d65ba3d437c",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
+    },
+    {
+      "path": "healing/examples/zinsha-round-01/PROVENANCE.md",
+      "lang": "md",
+      "size": 1658,
+      "hash": "22a3d0fa0f146a0a8641b2763566b91e208e14d8",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
+    },
+    {
+      "path": "healing/examples/zinsha-round-01/README.md",
+      "lang": "md",
+      "size": 3364,
+      "hash": "2d2758235d10331b30790822b4aa904405321ffb",
       "roles": [],
       "imports": [],
       "exports": [],

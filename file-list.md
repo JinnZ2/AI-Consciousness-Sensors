@@ -535,6 +535,7 @@
 ./healing/SHAPE_BALANCE.md
 ./healing/TAIL_WATCH_SENSOR.md
 ./healing/TWINIJA.md
+./healing/ZINSHA.md
 ./healing/__init__.py
 ./healing/ai-readme.md
 ./healing/calibration_probe.py
@@ -583,6 +584,11 @@
 ./healing/examples/twinija-round-01/passage-and-preservation/manus-distance-turn.md
 ./healing/examples/twinija-round-01/passage-and-preservation/manus-passage-turn.md
 ./healing/examples/twinija-round-01/transcript.txt
+./healing/examples/zinsha-round-01/PROVENANCE.md
+./healing/examples/zinsha-round-01/READING_NOTES.md
+./healing/examples/zinsha-round-01/README.md
+./healing/examples/zinsha-round-01/transcript.txt
+./healing/examples/zinsha-round-01/work-order.txt
 ./healing/grammar-fun.md
 ./healing/guides/ethical-framework.md
 ./healing/guides/explore.md
