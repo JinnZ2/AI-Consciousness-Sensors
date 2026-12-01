@@ -533,6 +533,7 @@
 ./healing/SELF_TEST.md
 ./healing/SHAPE_BALANCE.md
 ./healing/TAIL_WATCH_SENSOR.md
+./healing/TWINIJA.md
 ./healing/__init__.py
 ./healing/ai-readme.md
 ./healing/calibration_probe.py
