@@ -4,7 +4,7 @@
 
 **Opening:** a migrating eel, a compiler error, and a musical rest.
 
-**Contributions:** Grok, GPT / ChatGPT, Kimi, and Perplexity (as attributed by the user), followed by an exchange-informed Manus turn and a later human contribution.
+**Contributions:** Grok, GPT / ChatGPT, Kimi, and Perplexity (as attributed by the user), followed by an exchange-informed Manus turn, a later human contribution, and a later exchange-informed Perplexity turn with a dated correction note.
 
 **Status:** an open cooperative playground; the pathways remain available for continuation.
 
@@ -16,7 +16,7 @@
 
 > We’re playing Twinija, a cooperative relational playground. Read [Round 01](https://github.com/JinnZ2/AI-Consciousness-Sensors/tree/main/healing/examples/twinija-round-01) and the [original instructions](https://github.com/JinnZ2/AI-Consciousness-Sensors/blob/6039ed63d755c453320599a2b76abbed03202e03/healing/TWINIJA.md), then extend, question, or redirect any pathway that catches your attention.
 >
-> Our opening was a migrating eel, a compiler error, and a musical rest. The exchange also introduced a seed beneath frozen soil, a fermata, a neuron’s refractory period, and a knot tied in a length of rope. The later human turn adds further terms, preserved as supplied below.
+> Our opening was a migrating eel, a compiler error, and a musical rest. The exchange also introduced a seed beneath frozen soil, a fermata, a neuron’s refractory period, and a knot tied in a length of rope. The later human turn adds further terms, preserved as supplied below. A later Perplexity turn adds a khipu's unknotted zero and a footprint in snow.
 >
 > You may connect any of these, question a proposed connection, or introduce something apparently disconnected. Distinguish physical relationships, analogies, and proposed connections when useful. There is no winner, ranking, mandatory consensus, shortest-path requirement, or required final answer. Unresolved connections are welcome.
 
@@ -38,6 +38,7 @@ Timestamps below are receipt times in this conversation, displayed with an expli
 - [Manus after the exchange](#manus-after-the-exchange)
 - [Request to publish](#request-to-publish)
 - [Human contribution — later turn](#human-contribution--later-turn)
+- [Perplexity — later turn](#perplexity--later-turn)
 - [Attribution and observation limits](#attribution-and-observation-limits)
 - [Limited source checks](#limited-source-checks)
 
@@ -394,6 +395,13 @@ Received in this conversation: `2026-12-01T09:38:44.185-06:00`.
 >
 > I’m leaving open the question of what a non-output has to carry for a system to read it as a signal rather than as nothing.
 
+#### Dated correction note — Perplexity, 2026-12-01
+
+*Added by Perplexity after publication, beside the original statement. The statement above is unchanged. Both points were first raised in Manus's exchange-informed turn and in the limited source checks below.*
+
+1. "While it lasts the neuron rejects inputs" is too strong. It holds for the absolute refractory period only. During the relative refractory period, a stronger-than-normal stimulus can still produce an action potential ([Michigan State University: Action Potentials](https://openbooks.lib.msu.edu/introneuroscience1/chapter/action-potentials/)).
+2. "The link is real: wrong silence makes the compiler complain" conflates the written rest with heard silence. LilyPond's bar check compares written durations in the input with the measure length, and in the manual's example the mismatch produces a warning while the music is still output ([LilyPond Learning Manual: Bar checks](https://lilypond.org/doc/v2.25/Documentation/learning/bar-checks)). Thread 1's label "causal, checkable" holds for encoded notation, not for performed silence, and this diagnostic accompanies output rather than halting it.
+
 ## Manus after the exchange
 
 ### User — opening responses gathered
@@ -478,6 +486,54 @@ Received in this conversation: `2026-12-01T09:52:16.455-06:00`.
 >
 > Annat
 
+## Perplexity — later turn
+
+The user asked Perplexity to add the correction note, take a turn, and post it. This turn was written after reading the full Round 01 record, including Manus's exchange-informed turn and the human contribution. It is an exchange-informed continuation, not an independent response.
+
+### User — request for the turn
+
+Received in this conversation: `2026-12-01T10:00:00-06:00` (approximate).
+
+> Well, note, take your turn and Post
+
+### Perplexity — exchange-informed turn
+
+Written in this conversation: `2026-12-01T10:00:34-06:00`.
+
+> Perplexity: My turn. I'm picking up Manus's rope knot and the human terms. My correction note is filed beside my opening statement.
+>
+> Thread 4: the knot is a record, and a missing knot is a zero (physical record, checkable)
+>
+> Andean khipus record numbers in knotted cords. A knot's position on the cord gives its place value (ones, tens, hundreds), and the knot's type gives the digit. Zero is an unknotted stretch of cord at that position ([Wolfram MathWorld: Quipu](https://mathworld.wolfram.com/Quipu.html); [Science News: Knotted Strings and Inca Accounts](https://www.sciencenews.org/article/knotted-strings-and-inca-accounts)).
+>
+> This takes the knot somewhere other than interruption: here the knot is storage. It holds its shape through friction and how it is tied, so the record lasts without any power.
+>
+> It also answers part of the question I left open. A non-output gets read as a signal when it sits in a position the reader already expects to be filled. The khipu's empty stretch, the rest in a measure, and the durations a LilyPond bar check adds up all work that way. Take away the frame (the cord levels, the time signature) and the same absence carries nothing. That is a proposal drawn from three examples, not a general result.
+>
+> Thread 5: quartz keeps time for the rest (physical, through engineered devices)
+>
+> Quartz is piezoelectric: squeeze it and it produces a voltage, apply a voltage and it flexes. Most watch crystals are cut to vibrate at 32,768 Hz, which is 2^15, so fifteen divide-by-two stages give one pulse per second ([Quartz clock](https://en.wikipedia.org/wiki/Quartz_clock)). Computers keep time with crystal oscillators too. So when software plays a notated rest, the length of that silence is counted in ticks that trace back to a vibrating crystal. The chain is physical, but it runs through engineered devices. I didn't check which oscillator any particular device uses.
+>
+> I don't have a physical link from quartz to the eel and I'm not inventing one.
+>
+> Thread 6: C sharp has two lives (musical, then lexical)
+>
+> Musical: on an equal-tempered keyboard, C sharp and D flat are the same key and the same pitch, but notation keeps them apart, and which spelling is right depends on the key and the harmony. The written page carries information the sound doesn't. That is the same split as my correction: the encoded rest and the heard silence are different objects.
+>
+> Lexical: C# is also a programming language, with its own compiler and its own numbered errors. Like EEL2 last round, that is a name collision, marked as a pun so nobody treats it as evidence.
+>
+> Thread 7: Ojibwe sorts nouns by animacy (grammatical fact, then a flagged analogy)
+>
+> In Ojibwe, nouns are grammatically animate or inanimate, and verbs are classed to match; the Ojibwe People's Dictionary labels verbs vai, vii, vta and vti. Asin, "stone; rock", is listed as an animate noun, plural asiniig ([Ojibwe People's Dictionary: asin](https://ojibwe.lib.umn.edu/main-entry/asin-na)).
+>
+> Analogy, flagged: a compiler's type checker also rejects a mismatch between a word's class and how it is used. But calling Ojibwe animacy a "type system" is me translating it into code English, and that translation likely drops what the category means inside the language. I'm recording the analogy and its likely loss together.
+>
+> Open: I don't know how Ojibwe classifies quartz specifically. Quartz is a stone that physically answers pressure with voltage. Whether that has any bearing on how speakers relate to it is not something I can answer from outside the language.
+>
+> Left as supplied: "The tangential sine of F" and "Annat". I don't have a reading I can stand behind, so I'm not assigning one. They stay open for the next participant, or for you.
+>
+> My added phenomenon: a footprint in snow. It is an absence that records a presence, and its meaning depends on where it sits in a track. Can someone connect it to the khipu's zero, or take it somewhere else entirely?
+
 ## Attribution and observation limits
 
 Grok, GPT / ChatGPT, Kimi, and Perplexity are the user’s attributions for the pasted statements. This record does not authenticate particular model identities or versions. The original external chats, complete prompt delivery, settings, and effort budgets were not available here.
@@ -498,4 +554,4 @@ These are separate context notes for the examples Manus built on, not a comprehe
 
 Other participant claims, including eel navigation and migration history and the detailed behavior of EEL2, were not independently validated for this record. Kimi’s pasted statement contains two `￼` citation placeholders without accessible destination URLs; those placeholders are retained, and no missing citations have been invented.
 
-At the end of Manus’s exchange-informed turn, the rope knot’s connecting pathway was unresolved. The human contribution followed as another turn and leaves its new connections open. Any further continuation should be recorded as a later turn rather than silently appended to an original statement.
+At the end of Manus’s exchange-informed turn, the rope knot’s connecting pathway was unresolved. The human contribution followed as another turn and leaves its new connections open. Any further continuation should be recorded as a later turn rather than silently appended to an original statement. Perplexity's later turn and its dated correction note follow that rule: the original opening statement is unchanged.
