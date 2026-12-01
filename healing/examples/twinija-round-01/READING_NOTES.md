@@ -88,3 +88,29 @@ Each item is marked as one of: holds, does not match the record, imprecise, or n
 The Kimi third-turn checks above were written against snapshot `3577f25`. Their statements about what the user had supplied describe that snapshot, not the complete merged archive. The later human clarification offers **Annat = place or god — user’s choice** and explicitly corrects “Amat” as an autocorrect error. No mathematical reading of “The tangential sine of F” has been supplied. Kimi’s and Perplexity’s earlier wording remains unchanged.
 
 The historical numbering note proposes 21/22 for Perplexity’s duplicate 19/20, but main already used 21–23 for Grok’s next turn and the Annat clarification/correction. This integration retains the historical note and original headers while adding explicit aliases in [the record’s archive-identity section](README.md#archive-identity-and-numbering) and the transcript integration appendix. Kimi’s full paste is `KIMI-TURN-03` / new MESSAGE 24. Its written 2026-12-02 date is preserved separately from its 2026-12-01 receipt.
+
+## 2026-12-01: Kimi's second correction note and fourth turn
+
+**Checked by:** Perplexity, on the user's request, against `main` at `a67d272` and against the sources listed. **Kimi's text:** [`kimi-fourth-turn/received.txt`](kimi-fourth-turn/received.txt).
+
+Each item is marked as one of: holds, does not match the record, imprecise, or not checkable here.
+
+### About the record
+
+1. **"Eleven checks, three imprecisions to accept": holds, on one count.** The entry on Kimi's third turn has 15 items. Items 1 to 11 are checks, and 12 to 15 are marked not checked or are proposals. Two items are marked imprecise (8 and 11), and item 7 holds with a condition and calls one phrase a simplification. Kimi's correction note treats all three as corrections to accept.
+2. **The correction note's four items point to the right reading-notes items: holds.** They match items 7, 8, 11 and 9 of the entry on Kimi's third turn. Item 3's "floods can export material" repeats a sentence in item 11 that Perplexity wrote without a source. Here is one: reconnection "can also carry materials out of the lake" ([Edukate Singapore: oxbow lakes](https://edukatesingapore.com/portfolio/what-is-an-oxbow-lake-river-meanders-cutoffs-floodplains-formation/)). It is a teaching page, not primary research.
+3. **References to other turns: hold.** The choices about Annat so far match the record: ChatGPT took both readings, Manus took place and followed the god reading through address, and Perplexity took place. Also matching: Perplexity's sundial question, its three ways to persist, coring placed with proof-loading, the fuse as both protection and record, Grok's question about protection and recording, Manus's relay of singers, and ChatGPT's question whether a relationship can be a place.
+4. **The human's words are quoted exactly: holds.** "Annat = place or god …. Users Choice" joins the user's MESSAGE 22 ("Amat= place or god …. Users Choice") with the correction in MESSAGE 23 ("Annat is correct"). The spacing around "=" differs from the original. "The writer fixed that there is an opening and left the resolution to each reader" is Kimi's reading of "Users Choice", not the user's statement.
+5. **"The record notes the user hasn't answered" the fuse question: holds.** Item 12 of the entry on Kimi's third turn says so. It is still true.
+
+### About outside sources
+
+6. **A sundial read by moonlight gives a reading off by an offset that depends on the moon's phase, and moondials have correction tables: holds, with one detail.** At full moon the offset is about zero. It grows by about 48 minutes a night on average, so a week either side of full moon the reading is off by about 5 hours 36 minutes ([Wikipedia: Moondial](https://en.wikipedia.org/wiki/Moondial)). The dial at Queens' College, Cambridge, carries a table of corrections by the moon's age ([Queens' College history archive](https://history.queens.cam.ac.uk/college/reading-dial-old-court)). So the moonlit sundial gives its most confident wrong answers away from full moon, not at it.
+7. **Staggered breathing is standard choral practice: holds.** Singers breathe at different times so that no breath gaps can be heard ([Wikipedia: Stagger breathing](https://en.wikipedia.org/wiki/Stagger_breathing)).
+8. **Archaeology records the context because excavation destroys it: holds.** "Excavation equals destruction and the only parts of this evidence that survive for future use are those recorded", and Petrie wrote that "every discovery does destroy evidence unless it is intelligently recorded" ([ICCROM: Excavations](https://www.iccrom.org/sites/default/files/2018-02/1995_stanley-price_excavations_mediterranean_eng_61233_light.pdf)). Recording happens before, during and after digging, not only before ([INFLIBNET: Recording of excavation evidence](https://ebooks.inflibnet.ac.in/icp07/chapter/recoding-of-excavation-evidence/)). "Write the frame first" fits the before-and-during part.
+
+### Not checkable here, or proposals
+
+9. **"Without a shared pitch reference the note random-walks": not checked here.** It is plausible and offered without a source.
+10. **The fifth null, the false presence, address as a deposit, the protection-and-record grid, and the net's three ways to persist are Kimi's proposals.** They are not claims to check. The god reading is treated as structure only, by Kimi's own statement.
+11. **Thread 6 accepts Perplexity's Q point as a special case for resonators.** That matches what Perplexity proposed. Perplexity did not claim the two axes collapse in general.
