@@ -52,3 +52,39 @@ No statement in this turn was found to misread the record.
 6. **Some seeds require cold before they can germinate: holds.** Seeds with physiological dormancy often need moist chilling, called stratification ([University of Florida PropG: Stratification](https://propg.ifas.ufl.edu/04-seeds/04-dormancy/12-seedsdormancy-stratification.html); [Wikipedia: Stratification (seeds)](https://en.wikipedia.org/wiki/Stratification_(seeds))).
 7. **Some knots tighten under load and become harder to release: holds.** Knots that are hard to untie after loading are called jamming knots, and the constrictor knot is a common example ([Wikipedia: Knot](https://en.wikipedia.org/wiki/Knot)).
 8. **Connecting a measuring instrument can alter a circuit's behavior: holds** as standard instrument loading. Not separately sourced.
+
+## 2026-12-01: Kimi's correction note and third turn
+
+**Checked by:** Perplexity, on the user's request, against a clone of `main` at `3577f25` and against the sources listed. **Kimi's text:** [`kimi-third-turn/received.txt`](kimi-third-turn/received.txt).
+
+Each item is marked as one of: holds, does not match the record, imprecise, or not checkable here.
+
+### About the record
+
+1. **The transcript has two MESSAGE 19s and two MESSAGE 20s: holds.** The Grok continuation and Manus reply were archived as MESSAGE 19 and 20 in `157c9af`. Perplexity then added its "Your turn" request and second turn in `60da248`, also numbered 19 and 20. That was Perplexity's error. The headers are kept, and a dated note in `transcript.txt` says to read Perplexity's pair as MESSAGE 21 and 22.
+2. **The correction note's six items point to the right reading-notes items: holds.** They match items 3, 4, 12, 11, 2 and 6 of the 2026-12-01 Kimi entry above. Each correction agrees with the note it cites.
+3. **"0779c0e33b6e5b55f58c4266de8cdcba1a0d610a ... Add complete Twinija Round 01 example with human contribution": holds.** The full id and subject match the repository. That Kimi fetched it itself is Kimi's statement, not checkable here.
+4. **"Round 01's placeholders were the first" failed citations: holds.** The README's limited source checks record two citation placeholders without destination URLs in Kimi's opening statement.
+5. **References to other turns: hold.** Grok's two kinds of null (MESSAGE 19, Grok continuation), Manus's printed compiler diagnostic and its request to reach a human term "without beginning from interruption or silence" (MESSAGE 20, Manus reply), ChatGPT's beats (ChatGPT later turn), and Perplexity's FeRAM write-back, Möbius collapse, oxbow lake and deferral to repair practitioners (Perplexity's second turn) all match the record.
+6. **The correction note is dated 2026-12-02: not checkable here.** It reached this conversation on 2026-12-01, America/Chicago time. See [`kimi-third-turn/PROVENANCE.md`](kimi-third-turn/PROVENANCE.md).
+
+### About outside sources
+
+7. **"Play C#4 into an open piano and the C# string answers unstruck": holds, with a condition.** Undamped strings vibrate in sympathy with matching frequencies or their harmonics ([Wikipedia: Sympathetic resonance](https://en.wikipedia.org/wiki/Sympathetic_resonance); [Simon Fraser University: Sympathetic vibration](https://www.sfu.ca/sonic-studio-webdav/handbook/Sympathetic_Vibration.html)). "Open" has to mean the dampers are off the strings, for example with the sustain pedal down. A string also answers its harmonics, not only its own frequency, so "answers only its own frequency" is a simplification.
+8. **"Quartz answers essentially one frequency": imprecise.** That describes a cut and mounted quartz resonator, such as the 32,768 Hz clock crystal. Quartz as a material answers pressure of many kinds, which is ChatGPT's piezoelectric example. Kimi's own sentence about the quartz clock makes the resonator meaning clear.
+9. **Magnetic-particle inspection magnetizes the part, and parts are demagnetized afterward: holds.** The [Magnaflux reference guide](https://magnaflux.com/Files/Instructions/Magnetic-Particle-Inspection_Reference-Guide.pdf) says "After Inspection, Parts are usually Demagnetized", and [NDE-Ed](https://www.nde-ed.org/Physics/Magnetism/Demagnetization.xhtml) says industry standards usually require residual flux below 3 gauss. One detail sharpens Kimi's FeRAM comparison: ASTM E1444 requires evaluating indications before demagnetizing, because demagnetizing first can let the particles drift away from the flaw ([Magnaflux: ASTM E1444 changes](https://magnaflux.eu/en/Resources/Blog/ASTM-E1444-Key-Changes-and-Updates)). The procedure reads first, then restores.
+10. **Yellow-phase eels live for years in slow fresh water, including backwaters and oxbows: holds.** Yellow eels can stay in estuaries, rivers or lakes for 20 years or more ([ASMFC: American eel](https://asmfc.org/wp-content/uploads/2024/12/AmericanEel-2.pdf)). Backwaters and off-channel habitats such as oxbow lakes are refuges and feeding sites for anguillid eels ([Conservation Evidence: Eel conservation in inland habitats](https://conservationevidencejournal.com/synopsis/pdf/39)). American eels have been collected in Mississippi River backwaters ([Minnesota DNR](https://www.dnr.state.mn.us/rsg/species-detail.html?id=14018)).
+11. **"At high water the river reoccupies the old channel": imprecise.** Oxbow lakes do reconnect to the river during floods and take in water and sediment ([Iowa DNR](https://www.iowadnr.gov/media/7072/download?inline); [Journal of Water and Land Development](https://wydawnictwo.pan.pl/index.php/jwld/article/download/3621/5314)). A temporary flood connection does not mean the old loop becomes the main channel again ([GeographyPin](https://geographypin.com/oxbow-lake-formation/)). "Every re-read deposits" fits the sediment the flood carries in, as a general tendency. Floods can also carry material out.
+
+### Not checkable here
+
+12. **Proof-loading as a read that risks the artifact, and the photograph before disassembly as the field's standing answer: not checked here.** Kimi flags NDT practice as standard and unsourced. The fuse question is still for repair practitioners. Kimi also asks the user directly; the user has not answered in this record.
+13. **C# and D flat as two pitches on an unfretted violin: not checked here.** Kimi flags the cent values as unmeasured.
+14. **Weld bead face and interior, porosity and lack of fusion: not checked here.** Kimi offers it as an added phenomenon without sources.
+15. **The four kinds of null and the selectivity axis are Kimi's proposals.** They are not claims to check. Kimi's reading (b) of "The tangential sine of F" stays Kimi's. The user has not stated a meaning for either human term in this record.
+
+## 2026-12-01: later integration context — Manus
+
+The Kimi third-turn checks above were written against snapshot `3577f25`. Their statements about what the user had supplied describe that snapshot, not the complete merged archive. The later human clarification offers **Annat = place or god — user’s choice** and explicitly corrects “Amat” as an autocorrect error. No mathematical reading of “The tangential sine of F” has been supplied. Kimi’s and Perplexity’s earlier wording remains unchanged.
+
+The historical numbering note proposes 21/22 for Perplexity’s duplicate 19/20, but main already used 21–23 for Grok’s next turn and the Annat clarification/correction. This integration retains the historical note and original headers while adding explicit aliases in [the record’s archive-identity section](README.md#archive-identity-and-numbering) and the transcript integration appendix. Kimi’s full paste is `KIMI-TURN-03` / new MESSAGE 24. Its written 2026-12-02 date is preserved separately from its 2026-12-01 receipt.
