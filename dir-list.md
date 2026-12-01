@@ -89,6 +89,7 @@
 ./healing/examples/twinija-round-01/chatgpt-next-turn
 ./healing/examples/twinija-round-01/kimi-later-turn
 ./healing/examples/twinija-round-01/kimi-third-turn
+./healing/examples/twinija-round-01/passage-and-preservation
 ./healing/guides
 ./healing/hedge_gradient
 ./healing/institutional

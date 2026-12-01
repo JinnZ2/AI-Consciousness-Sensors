@@ -570,6 +570,13 @@
 ./healing/examples/twinija-round-01/kimi-later-turn/received.txt
 ./healing/examples/twinija-round-01/kimi-third-turn/PROVENANCE.md
 ./healing/examples/twinija-round-01/kimi-third-turn/received.txt
+./healing/examples/twinija-round-01/passage-and-preservation/PROVENANCE.md
+./healing/examples/twinija-round-01/passage-and-preservation/gpt-context.txt
+./healing/examples/twinija-round-01/passage-and-preservation/gpt-received.txt
+./healing/examples/twinija-round-01/passage-and-preservation/human-received.txt
+./healing/examples/twinija-round-01/passage-and-preservation/manus-context-bridge.md
+./healing/examples/twinija-round-01/passage-and-preservation/manus-distance-turn.md
+./healing/examples/twinija-round-01/passage-and-preservation/manus-passage-turn.md
 ./healing/examples/twinija-round-01/transcript.txt
 ./healing/grammar-fun.md
 ./healing/guides/ethical-framework.md
