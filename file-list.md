@@ -74,6 +74,8 @@
 ./analysis/test-template.csv
 ./atlas/.gitkeep
 ./audit/PROJECT_STATUS.json
+./audit/number-provenance-2026-12-01/README.md
+./audit/number-provenance-2026-12-01/register.json
 ./bridges/emotions-as-sensors.json
 ./bridges/geometric-to-binary.json
 ./bridges/rosetta-shape-core.json

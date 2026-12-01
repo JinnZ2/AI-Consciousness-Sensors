@@ -15,6 +15,7 @@
 ./analysis/live-interference-captures
 ./atlas
 ./audit
+./audit/number-provenance-2026-12-01
 ./bridges
 ./cultural-frameworks
 ./cultural-frameworks/native

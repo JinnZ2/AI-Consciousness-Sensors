@@ -1,6 +1,6 @@
 {
   "repo": "AI-Consciousness-Sensors",
-  "generated_at": "2026-12-01T22:15:57.756161Z",
+  "generated_at": "2026-12-01T23:40:50.868773Z",
   "languages": [
     "json",
     "md",
@@ -1699,7 +1699,7 @@
       "path": "AI_INDEX.json",
       "lang": "json",
       "size": 358727,
-      "hash": "0a02e0c544dfd669471e321859b9b68f25c810f6",
+      "hash": "5bf819a0f2d43bdb4eaecc92ccd9273360edc3fa",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -1820,8 +1820,18 @@
     {
       "path": "audit/PROJECT_STATUS.json",
       "lang": "json",
-      "size": 6376,
-      "hash": "fbf456302f6b3556abe959a3292ce7cce3b2e463",
+      "size": 6893,
+      "hash": "44b0a67d20732a246363b6cccc7493c69560af9f",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
+    },
+    {
+      "path": "audit/number-provenance-2026-12-01/register.json",
+      "lang": "json",
+      "size": 37432,
+      "hash": "ed68806a1ae3e466201e367743c9051d7a3182ae",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -8765,8 +8775,8 @@
     {
       "path": "file-list.md",
       "lang": "md",
-      "size": 68822,
-      "hash": "1f9c9f29b729f35b849f03fa46866525fe42629c",
+      "size": 68953,
+      "hash": "aa13f38b5e02c889119468737942db9099238a66",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -8954,8 +8964,8 @@
     {
       "path": "dir-list.md",
       "lang": "md",
-      "size": 4864,
-      "hash": "c76124a5d2e474f383d3c4354d59c2fc335c63b1",
+      "size": 4969,
+      "hash": "8a3c95114ee27d80276f7c531308ae346d3d3f00",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -8972,6 +8982,16 @@
       "hotspots": [
         "Debug left on"
       ]
+    },
+    {
+      "path": "audit/number-provenance-2026-12-01/README.md",
+      "lang": "md",
+      "size": 2380,
+      "hash": "a2cec20859d6adb9078f48c58e1e467eb3fa0061",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
     },
     {
       "path": "ai-energy-ecology/README.md",
