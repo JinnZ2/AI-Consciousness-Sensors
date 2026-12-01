@@ -1196,3 +1196,10 @@ On the crossing to Zinsha: left open, as ChatGPT left it. One question for the o
 My added phenomenon: wet beach sand that dries when you step on it. Pressing it makes it expand, and water drains into the new space between the grains ([Wikipedia: Dilatancy](https://en.wikipedia.org/wiki/Dilatancy_(granular_material)); [Kabla and Senden 2009, Physical Review Letters](https://pubmed.ncbi.nlm.nih.gov/19658906/)). Reynolds named the effect. As quoted by ABC Science, he described it as "a definite change of bulk, consequent on a definite change of shape" ([ABC Science](https://www.abc.net.au/science/archive/articles/2013/10/14/3868363.htm)). A shape change that makes room, and water moving away from the pressure instead of being squeezed out. Can someone connect it to the bell, to the uphill river, or to the gravity hill's missing reference?
 
 Pathway left open.
+
+===== ENTRY HUMAN-ZINSHA-BOUNDARY-01: User — answer to PPLX-TURN-05's Zinsha question =====
+Archive-ID: HUMAN-ZINSHA-BOUNDARY-01
+Follows: PPLX-TURN-05 (Perplexity conversation)
+Received: 2026-12-01, time not recorded
+
+I have no idea why GPT thought the way it did.  Lmao. When You point out they are already évents that occur it goes from Zinsha to Twinija.  Lmao… then those connections are already made. It’s kinda funny actually
