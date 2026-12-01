@@ -522,6 +522,7 @@
 ./glyphs/rupture-and-repair-glyphs.json
 ./glyphs/seed-glyphs.json
 ./glyphs/seed-glyphs2.json
+./healing/CONTRIBUTING-TWINIJA.md
 ./healing/EMOTION_SENSOR_LOOP.md
 ./healing/MODEL_CALIBRATION_PROBE.md
 ./healing/NARRATIVE_CHECK.md
