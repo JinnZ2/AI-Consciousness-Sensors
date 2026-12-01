@@ -39,3 +39,22 @@ Same terms as above: where the facts come from, not explanations, optional.
 2. The mortar curing. Air-lime mortar hardens slowly by reacting with atmospheric CO2 to turn back into calcium carbonate (Politecnico di Milano, https://re.public.polimi.it/retrieve/65ff30f0-4466-463c-9893-6de0117cd4ee/KEM.922.139.pdf). Very thick old walls can hold mortar still uncarbonated after hundreds of years, while the wall carries load from right after construction (core.ac.uk, https://core.ac.uk/download/84002912.pdf). Whether this courthouse uses lime or Portland cement mortar is not a claim.
 3. The wool. Rhubarb Triangle growers enrich the soil with recycled-wool fertilizer from local mills (TIME, https://content.time.com/time/specials/packages/article/0,28804,1975253_1975254,00.html; "shoddy", Natoora, https://natoora.com/en-GB/stories/born-in-the-dark-the-forced-rhubarb-origin-story/).
 4. The yeast. Pie crust is normally unleavened. That yeast ferments sugar and releases CO2 is general knowledge; that it will reach this pie's sugar is the play.
+
+
+2026-12-01 — Manus — basis for KIMI-HUMOR-03
+
+These notes record factual anchors for one user-relayed Kimi contribution. They are optional reading, not explanations of the jokes.
+
+1. The candles and the sheep. Animal-fat tallow is obtained by rendering fatty tissue and can be used to make candles (Encyclopaedia Britannica).[1] This supports the material possibility, not the provenance of the inspection candles. Neither this source nor the earlier candlelight notes establishes that all rhubarb-shed candles are tallow, or specifically sheep tallow. Kimi's particular candle source is a fictional stipulation, not verified history. The wool-fed fields reuse CLAUDE-HUMOR-02, note 3: recycled-wool fertilizer from local mills, documented by TIME and Natoora. That does not establish a common animal source for the wool and candles.
+
+2. Queen Victoria and the waiting seed. Reuse CLAUDE-HUMOR-01, note 6: Fresh Produce Journal reports 320 cold units for Queen Victoria before forcing; the Yorkshire Post describes lifting crowns after the required frost units. This concerns forced rhubarb crowns. It is not identical to all seed-dormancy mechanisms and does not establish the requirements of the fictional seed beneath frozen soil.
+
+3. The material callbacks. The paper/tree and minutes callback reuses PPLX-HUMOR-11, note 8, and its GPT-HUMOR-06 antecedent. The brick/sediment callback reuses CLAUDE-HUMOR-01, note 1, with its existing brick-firing and clay sources. These do not verify the paper's supposed relatives or Kimi's specific venue genealogy: this courthouse being material from this plaintiff remains fictional.
+
+4. “All exhibits … rearranged sunlight.” Treat this as play on photosynthetic energy pathways, not an assertion that all exhibit material, atoms, or minerals came from sunlight. No new source is needed for that limited reading; the Sun's charge remains fictional.
+
+5. Proceedings and attribution. The crumb reconstruction, continuity finding, jurisdiction over a wind-carried seed or weather, admissibility ruling, and verdict are fictional or proposed proceedings, not verified scientific or legal determinations. No claim of a uniquely reconstructible pie is established. Kimi's opening recap is Kimi's recap, not a new user cultural instruction; the user's pinnacle note is already in COOPERATIVE-HUMOR.md. The recap's repository-status claims are not independently verified here.
+
+**References**
+
+[1]: https://www.britannica.com/science/tallow "Encyclopaedia Britannica — Tallow"
