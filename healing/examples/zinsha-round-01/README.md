@@ -60,6 +60,7 @@ Leave something for the next participant to explore.
 These are unresolved, and nothing here assumes an answer.
 
 1. Spelling, pronunciation and language of origin of "Zinsha". Should it carry a "provisional transcription" note, as Twinija does?
+   Dated note, 2026-12-01: answered by the originating participant (ZINSHA-HUMAN-SPELLING-01). "Zinsha" is the closest English approximation: the language has no Z and uses different symbols, and the spelling is kept so people can pronounce it.
 2. Who wrote the work order? It is recorded as supplied by the user, author not stated.
 3. Does "as participants mature, semantic play is added" describe an order within a round (physical first, then semantic), or only how a person learns the practice?
 4. Is an occurrence introduced by an AI participant, such as "folding a lake in half", within the practice, or should openings come from human participants?

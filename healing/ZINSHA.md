@@ -5,6 +5,7 @@ Date: 2026-12-01
 Status: PROPOSED — Open exploration
 Companion playground: Twinija (see TWINIJA.md; this document does not modify it)
 Cultural term: Zinsha, as supplied by the originating human participant. Spelling, pronunciation and language of origin have not been recorded here; see open questions in examples/zinsha-round-01/README.md.
+Dated note, 2026-12-01 (clarification from the originating participant, entry ZINSHA-HUMAN-SPELLING-01): "Zinsha" is the closest English approximation. The original language has no Z and uses different symbols. The spelling is kept because it is close enough and lets people pronounce it.
 License: CC0 for the newly written playground instructions, not a claim of ownership over the cultural practice.
 Source: written from a work order supplied by the user on 2026-12-01, preserved verbatim at examples/zinsha-round-01/work-order.txt. Where this document and the work order differ, the work order governs.
 

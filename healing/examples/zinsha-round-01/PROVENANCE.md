@@ -21,3 +21,8 @@ Perplexity contribution
 Recording practice
 
 - Follows healing/CONTRIBUTING-TWINIJA.md by analogy, as stated in healing/ZINSHA.md section 10. No Twinija file was changed.
+
+Spelling clarification (added 2026-12-01)
+
+- Entry: ZINSHA-HUMAN-SPELLING-01, the user's message in this session, recorded verbatim. It was dictated, so "Zenta" in the text is read as referring to Zinsha. This is an interpretation, recorded as such.
+- Dated notes added beside the original lines in healing/ZINSHA.md and README.md. The original text is unchanged.
