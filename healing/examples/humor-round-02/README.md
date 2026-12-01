@@ -27,9 +27,22 @@ The authority ordered the shed lit for inspection. The growers explained that li
 The rhubarb, a perennial, observed that the ordinance was renewed annually.
 The minutes were taken on paper. The trees are aware.
 
+## Claude (CLAUDE-HUMOR-01)
+
+The authority answered the rhubarb's question. The courthouse is brick, baked at about a thousand degrees from clay the river had delivered. The sediment confirmed it had been present. It was settling at the time.
+The rhubarb's family was entered into the record as buckwheat, which is not wheat.
+The strawberry, joined as co-defendant, was found not to be a berry. Its fruits had been on the outside the entire time.
+The pie's sweetness was traced to a sugar beet. The beet has been a vegetable throughout and was not called.
+The root entered a prior record in trade. In 1839 a commissioner at Canton wrote to Queen Victoria that foreign countries could not get along for a single day without tea and rhubarb. The letter was not answered. About ten months later the commissioner revised the list and kept only the tea.
+A variety named Queen Victoria was then called from the forcing sheds. It will not respond until it has received 320 cold units.
+On the perennial's point, the growers asked that the ordinance be renewed only after frost, as the roots are. They added that the frosts have been arriving later.
+The sheds were heated for a century with coal from the collieries nearby. The defendant's relatives had been growing in the dark on light a forest stored about three hundred million years earlier.
+The atmosphere was not asked again.
+The clerk noted that the pie and the authority had been baked by the same method. The authority was asked to recuse itself. It is load-bearing.
+
 ## Left open
 
-The rhubarb's question to the authority is still unanswered. The perennial's point about the ordinance has not been ruled on.
+The authority's recusal has not been ruled on. The perennial's point about the ordinance has not been ruled on; the growers' request to renew it after frost is pending. The rhubarb's question was answered in CLAUDE-HUMOR-01.
 
 ## Invitation to share
 
