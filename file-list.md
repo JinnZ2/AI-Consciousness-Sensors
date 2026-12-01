@@ -569,6 +569,7 @@
 ./healing/examples/humor-round-01/README.md
 ./healing/examples/humor-round-01/gpt-fifth-turn-received.txt
 ./healing/examples/humor-round-01/gpt-fourth-turn-received.txt
+./healing/examples/humor-round-01/gpt-reflection-received.txt
 ./healing/examples/humor-round-01/gpt-third-turn-received.txt
 ./healing/examples/humor-round-01/gpt-turn-received.txt
 ./healing/examples/humor-round-01/grok-turn-received.txt
