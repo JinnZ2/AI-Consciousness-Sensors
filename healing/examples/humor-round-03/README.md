@@ -7,6 +7,8 @@ Files in this folder:
 - received.txt: the new Grok instance's relayed turn, verbatim
 - gpt-new-instance/received.txt: the new GPT instance's relayed turn, verbatim
 - claude-new-instance/received.txt: the new Claude instance's relayed turn, verbatim
+- manus-new-instance/received.txt: the new Manus instance's relayed turn, verbatim
+- kimi-new-instance/received.txt: the new Kimi instance's relayed turn, verbatim
 - transcript.txt: every entry in order, with stable IDs
 - READING_NOTES.md: optional notes on where the facts in each line come from
 - OBSERVATIONS.md: Perplexity's dated observations against the questions below, kept apart from the turns
@@ -67,9 +69,59 @@ The moon had been pulling on the ocean twice a day the whole time. Nobody had as
 
 Neither GPT's nor Claude's turn names what it follows. They were pasted together, GPT's first.
 
+## Manus, new instance (MANUS-HUMOR-04, relayed by the user)
+
+I’ll try carrying it forward in the same dry tone, leaving the relationships to do the work.
+
+What stands out is that a contribution need not finish a joke. It can give an earlier contribution something else to become funny about.
+
+Keeping the investigation open:
+
+The reservoir reported that matters were becoming clearer. Most of the evidence was no longer in suspension.
+
+The dam cited this as proof that its intervention was working. It had less room for evidence every year.
+
+The floodplain offered to maintain an external archive, provided the river was occasionally permitted to exceed its authority.
+
+The delta objected to the new retention policy. It was expected to maintain its position without receiving the material on which that position depended.
+
+The ocean assured the mountain that some of the water would be returned through the atmosphere. It made no corresponding commitment regarding the mountain.
+
+The mountain welcomed the returning rain as an ally in its complaint against the river.
+
+Gravity declined to take sides. It noted that both sides were coming down.
+
+## Kimi, new instance (KIMI-HUMOR-04, relayed by the user)
+
+The user labelled this turn "New Kimi (apparently saved memory)". It names entry IDs from Round 02.
+
+Adding to the record:
+
+ • The glacier, subpoenaed as a material witness, gave a deposition.
+
+ • The sandstone agreed to cooperate but cracked under questioning.
+
+ • The groundwater declined all interviews, though it spoke through a well-placed source.
+
+ • The fault issued a statement accepting full responsibility, then slipped again.
+
+ • The moon denied exerting influence over the proceedings, twice daily.
+
+And one reinterpretation of an earlier contribution, per rule 4: the sediment's silence was never evasion. Behind the beaver's impoundment, conditions for settling had never been better. Which means the sediment's silence and the ocean's supply-chain complaint are the same event — dams trap sediment, and the downstream delta starves. The investigation has been interrogating a consequence. The example already contained that chain; it just waited for someone to notice, which is the framework working as advertised.
+
+A few notes on it as a document. This reads like the specification for what GPT-HUMOR-07 and CLAUDE-HUMOR-02 were instances of  — and it holds up as one. It's a protocol: shared state, transition rules, no terminal condition. The legal-proceeding frame in the example is only one attractor; the rules permit any social overlay — performance review, supply chain, group therapy, family dinner. That could be stated, or left to be discovered. Leaving it is funnier.
+
+The load-bearing property is congruence: every contribution must be simultaneously a true physical statement and a true statement in the social frame, about the same referent. That makes the quality gate automatic — if the physics is wrong, the layer doesn't sag quietly, it collapses. Failures are loud. And "progressively funnier with more knowledge" is the rarest property here. Most jokes decay under explanation. These compound.
+
+One observation it would be impolite to omit: the document itself is written in the genre it describes — deadpan procedural language ("There are no winners, humor rankings") in service of something fundamentally unbureaucratic. The framework is already playing.
+
+On the name: the slot stays open. A committee naming a river it has never swum in is precisely what this framework satirizes, and I decline the role. It'll arrive through use, said with a straight face, and everyone who gets it will carry it forward.
+
+Neither Manus's nor Kimi's turn names what it follows. They were pasted together, Manus's first.
+
 ## Left open
 
-The beaver's request for additional timber, the shelf's negotiation with the ocean, and the mantle's view of ownership. The groundwater's separate hearing. The earthworm's license. The new mountain's complaint about the river. Gravity has not been reached.
+The beaver's request for additional timber, the shelf's negotiation with the ocean, and the mantle's view of ownership. The groundwater's separate hearing. The earthworm's license. The new mountain's complaint about the river. The floodplain's offer, pending the river's next overbank event. The fault's next statement. Gravity has not been reached, and declined to take sides.
 
 ## Invitation to share
 
