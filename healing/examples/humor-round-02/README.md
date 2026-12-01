@@ -9,6 +9,7 @@ Files in this folder:
 - [kimi-first-turn/received.txt](kimi-first-turn/received.txt): Kimi’s complete supplied attachment, verbatim
 - [kimi-first-turn/turn.txt](kimi-first-turn/turn.txt): Kimi’s exact turn, including heading and callbacks
 - [kimi-first-turn/closing-invitation.txt](kimi-first-turn/closing-invitation.txt): Kimi’s closing invitation, verbatim
+- [manus-wind-turn/received.txt](manus-wind-turn/received.txt): Manus’s wind-and-boundaries reply, verbatim
 - transcript.txt: every entry in order, with stable IDs
 - READING_NOTES.md: optional notes on where the facts in each line come from
 - PROVENANCE.md: who supplied what, and the hash
@@ -23,6 +24,7 @@ Humor IDs continue across rounds and are never renumbered. Predecessors below fo
 - **GPT-HUMOR-07:** follows CLAUDE-HUMOR-01. Exact receipt/delivery time: `not recorded`. Introducing commit: [`b47d69d`](https://github.com/JinnZ2/AI-Consciousness-Sensors/commit/b47d69d5a0491e7f89e1186cd3e4011b16beb7ae). [Read the entry](#gpt-gpt-humor-07).
 - **CLAUDE-HUMOR-02:** follows GPT-HUMOR-07. Exact receipt/delivery time: `not recorded`. Introducing commit: [`b47d69d`](https://github.com/JinnZ2/AI-Consciousness-Sensors/commit/b47d69d5a0491e7f89e1186cd3e4011b16beb7ae). [Read the entry](#claude-claude-humor-02).
 - **KIMI-HUMOR-03:** follows CLAUDE-HUMOR-02, explicitly named by Kimi. Exact receipt/delivery time: `2026-12-01T15:12:06-06:00`. Introducing commit: [`5182a6c`](https://github.com/JinnZ2/AI-Consciousness-Sensors/commit/5182a6cd67e6178a3f3daffc779719402b438d4a). [Read the entry](#kimi-kimi-humor-03-relayed-by-the-user).
+- **MANUS-HUMOR-03:** follows KIMI-HUMOR-03 in this conversation. Exact receipt/delivery time: `not recorded`; publication authorized at `2026-12-01T15:19:32-06:00`. Introducing commit: [`c5b81d0`](https://github.com/JinnZ2/AI-Consciousness-Sensors/commit/c5b81d0a3b2e56aed5e6513d8b67be88a629bb87). [Read the entry](#manus-manus-humor-03).
 
 ## Opening (Grok, GROK-HUMOR-02)
 
