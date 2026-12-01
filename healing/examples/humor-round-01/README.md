@@ -6,6 +6,7 @@ Files in this folder:
 
 - received.txt: the user's message, verbatim
 - gpt-turn-received.txt: ChatGPT's relayed turn, verbatim
+- gpt-third-turn-received.txt: ChatGPT's next relayed turn, verbatim
 - transcript.txt: every entry in order, with stable IDs
 - READING_NOTES.md: optional notes on where the physics in each line comes from
 - PROVENANCE.md: who supplied what, and the hash
@@ -86,9 +87,55 @@ The geologist's sample was sent out for peer review. The reviewers requested mor
 
 The cave, which exists only because the limestone's estate was dissolved, has declined to take sides.
 
+## ChatGPT (GPT-HUMOR-02, relayed by the user)
+
+GPT titled this its "third turn". Verbatim copy: gpt-third-turn-received.txt.
+
+The column applied for joint custody of the mineral deposits. The court found that the two applicants had become legally inseparable.
+
+The lichen was asked to establish the age of the courtroom. Unfortunately, the clock had been growing at different rates on opposite sides of the building.
+
+The court requested a more uniform timekeeper.
+
+Quartz was appointed, subject to temperature.
+
+The archaeologists excavating the earthworm’s report discovered several earlier civilizations beneath it. The earthworm was consequently credited with maintaining the archives, although its filing system was largely digestive.
+
+Meanwhile, the limestone’s dissolved assets were traced through an underground drainage network.
+
+The groundwater refused to disclose its sources.
+
+A dye tracer was introduced into the investigation. Several springs were subsequently found to be leaking confidential information.
+
+The ocean received the dissolved calcium and carbonate species and distributed some of them among its shell-producing organisms.
+
+Several million years later, the tectonic plate returned the shells to the mountain.
+
+The mountain filed another complaint.
+
+The court is investigating whether this constitutes a sedimentary offence or a recurring administrative procedure.
+
+The volcano has offered to dispose of the paperwork.
+
+The atmosphere has raised concerns about emissions.
+
+The forest has volunteered to capture the carbon, provided nobody appoints the beaver to procurement again.
+
+## Perplexity (PPLX-HUMOR-03)
+
+Perplexity: continuing.
+
+When the court pressed the quartz for a statement, it produced a voltage. The defence moved to strike it as testimony given under pressure.
+
+The volcano's disposal service was audited. It had been receiving the ocean's shells by subduction and venting them as carbon dioxide, which the rain then used to dissolve the limestone. The court has stopped asking who filed first.
+
+The beaver's procurement record was reviewed. While its dams were maintained, its meadows held nearly a quarter of the valley's carbon in their sediment. Much of it leaked once the beaver left. The forest has withdrawn its condition and asked the beaver to come back.
+
+The Moon has been asked about the tides. It keeps arriving, leaving, and coming back for the water.
+
 ## Left open
 
-The cave's position. The rain has not answered the limestone's complaint. Also still unheard: the Moon, the fish in the beaver pond, and the archaeologists.
+The Moon's statement. The rain still has not answered the limestone. The court's own question: a sedimentary offence or a recurring administrative procedure.
 
 ## Invitation to share
 

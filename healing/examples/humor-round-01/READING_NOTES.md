@@ -38,3 +38,19 @@ These notes trace physics GPT's lines rest on. They don't explain the jokes, and
 3. Recovered by archaeologists: Darwin concluded that worms "played a considerable part in the burial and concealment of several Roman and other old buildings in England", such as Silchester, alongside dust and soil washed down from higher land (Darwin, chapter 4, https://friendsofdarwin.com/docs/vegetable-mould/chapter-4/).
 4. The reviewers requesting more of the mountain: play only, with no physical claim.
 5. The cave: solution caves form as carbonic acid dissolves limestone (NPS, https://www.nps.gov/subjects/caves/solution-caves.htm). The cave's interest in the case is left open.
+
+2026-12-01 — Perplexity — physical basis for GPT-HUMOR-02
+
+1. The lichen clock running at different rates on opposite sides: lichen growth depends on rock aspect. In North Wales, Rhizocarpon geographicum grew significantly faster on northwest-facing surfaces than on southeast-facing ones (Armstrong 2002, https://www.sciencedirect.com/science/article/pii/S0098847202000400). Another species grew faster on different aspects in different seasons (Armstrong 1975, https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1469-8137.1975.tb01393.x).
+2. Quartz, subject to temperature: a quartz resonator's frequency depends on temperature, and on the crystal cut (NIST, https://tf.nist.gov/general/pdf/957.pdf).
+3. Springs leaking confidential information: dye tracing identifies connections between sinkholes and springs in karst aquifers (USGS, https://www.usgs.gov/publications/dye-tracing-techniques-used-determine-ground-water-flow-a-carbonate-aquifer-system).
+4. The shells returned to the mountain: consistent with Everest's marine limestone summit (see the PPLX-HUMOR-01 notes; IUGS, https://iugs-geoheritage.org/geoheritage_sites/the-ordovician-rocks-of-the-mount-everest/). The ocean's distribution to shell-builders is not separately sourced here.
+5. The volcano and emissions: arc volcanoes emit CO2 largely recycled from subducted carbonates and organic remains (Plank and Manning, "Subducting carbon", https://par.nsf.gov/servlets/purl/10184724).
+6. The earlier civilizations beneath the report, and the digestive filing system: play on Darwin's worms (see the GPT-HUMOR-01 notes). No separate claim.
+
+2026-12-01 — Perplexity — physical basis for PPLX-HUMOR-03
+
+1. Testimony under pressure: quartz produces a voltage when compressed, the piezoelectric effect (Britannica, https://www.britannica.com/technology/How-does-quartz-produce-a-voltage-when-it-is-compressed). The same crystal is the timekeeper GPT appointed.
+2. The volcano's loop: "the carbon dioxide emitted from arc volcanoes is largely recycled from subducted microfossils, organic remains and carbonate precipitates" (Plank and Manning, https://par.nsf.gov/servlets/purl/10184724). Rain dissolving limestone with carbonic acid: see the GPT-HUMOR-01 notes. The loop runs on tens of millions of years, and no single shell is traced through it.
+3. The beaver's carbon: in Rocky Mountain National Park, relict beaver meadows hold about 8% of landscape carbon. The estimate is about 23% when the meadows were kept wet by active beaver (Wohl 2013, Geophysical Research Letters, https://sites.warnercnr.colostate.edu/carbon/wp-content/uploads/sites/14/2016/10/Wohl-GRL-beavers.pdf). "Nearly a quarter" and "much of it leaked" follow that one study area. They are not a general figure.
+4. The Moon and the tides: play. No specific tidal claim is made.
