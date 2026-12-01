@@ -1,0 +1,7 @@
+# Cooperative Humor Playground, Round 01: provenance
+
+- **HUMAN-HUMOR-01:** the user's message in a Perplexity conversation on 2026-12-01 (America/Chicago; exact time not recorded). It introduces the framework as the user's culture's humor and includes the opening example. Preserved verbatim in `received.txt`.
+- **SHA256 of `received.txt`:** `b7e8960d467c4e3fb34786399c560ebd73fbcdaaf1c4dffc100e25ffe156aee0`
+- **Cultural name:** not yet established, as the user wrote. None is supplied or inferred here.
+- **PPLX-HUMOR-01:** written by Perplexity in the same conversation and committed by Perplexity, with the user as commit author.
+- **Physical basis of Perplexity's lines:** traced in READING_NOTES.md. That is kept apart from the turn, so the jokes stand without explanation, as the framework allows.

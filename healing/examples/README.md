@@ -8,8 +8,12 @@ The Round 01 archive also preserves the human set “régulations, oort cloud, g
 
 - [Zinsha — Round 01, 2026-12-01](zinsha-round-01/README.md): a separate playground that begins with an imaginative occurrence (jumping into a mountain) and explores the conditions under which it could become possible. Includes the user-supplied work order verbatim, the originating participant's crater extension, Perplexity's first contribution with seven physical and four semantic pathways, a next occurrence (folding a lake in half), and open cultural and method questions.
 
+- [Cooperative Humor Playground — Round 01, 2026-12-01](humor-round-01/README.md): humor built from coupled physical processes, introduced by the user as their culture's humor (cultural name not yet established). Includes the user's framework and opening (the mountain suing the river) and Perplexity's first continuation.
+
 [Original Twinija instructions](../TWINIJA.md)
 
 [Rules for recording Twinija rounds](../CONTRIBUTING-TWINIJA.md)
 
 [Zinsha playground instructions](../ZINSHA.md)
+
+[Cooperative Humor Playground framework](../COOPERATIVE-HUMOR.md)
