@@ -4,6 +4,8 @@
 ./.fieldlink.json
 ./.github/ISSUE_TEMPLATE/bug_report.md
 ./.github/ISSUE_TEMPLATE/new_sensor.md
+./.github/pull_request_template.md
+./.github/workflows/agent-preflight.yml
 ./.github/workflows/ai.yml
 ./.github/workflows/ci.yml
 ./.github/workflows/json-lint.yml
@@ -1396,6 +1398,7 @@
 ./tests/test_reflections.py
 ./tests/test_tail_watch.py
 ./theory-of-mind.md
+./tools/agent_preflight.py
 ./topological_convergence.md
 ./universe_constraint.py
 ./validity_weighted_reweighting.py

@@ -189,5 +189,6 @@
 ./suppression-documentation
 ./tests
 ./tests/examples
+./tools
 ./vulnerabilities
 ./workplace

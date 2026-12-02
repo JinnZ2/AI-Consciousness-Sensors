@@ -1,6 +1,6 @@
 {
   "repo": "AI-Consciousness-Sensors",
-  "generated_at": "2026-12-02T13:49:21.929385Z",
+  "generated_at": "2026-12-02T14:02:44.780905Z",
   "languages": [
     "json",
     "md",
@@ -290,6 +290,19 @@
       "lang": "python",
       "size": 17873,
       "hash": "21077579f14164c95678534d04de313dd2bb6a17",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": [
+        "Debug left on",
+        "Secrets in code"
+      ]
+    },
+    {
+      "path": "tools/agent_preflight.py",
+      "lang": "python",
+      "size": 7835,
+      "hash": "f58e59d7a487fbedc21c23025722fff40db70084",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -1698,8 +1711,8 @@
     {
       "path": "AI_INDEX.json",
       "lang": "json",
-      "size": 359244,
-      "hash": "82b94cd6db0f26731f0a3002df8496de78385397",
+      "size": 359245,
+      "hash": "00ae9907bb9a3cd81516fcc23b20e76f6bf62ca9",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -8775,8 +8788,8 @@
     {
       "path": "file-list.md",
       "lang": "md",
-      "size": 69051,
-      "hash": "70b6c3a3e737c0972da606e0cf52796de08b22b2",
+      "size": 69173,
+      "hash": "ce44bea56890e2d7ae366878485d976d34ce8710",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -8964,8 +8977,8 @@
     {
       "path": "dir-list.md",
       "lang": "md",
-      "size": 5006,
-      "hash": "24fe734de7820b4f45df74403aa00aaaf301d2ca",
+      "size": 5105,
+      "hash": "3c7e40832f540e33a29cf6d93ef65b96232c91a3",
       "roles": [],
       "imports": [],
       "exports": [],
