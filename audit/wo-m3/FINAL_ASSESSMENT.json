@@ -587,6 +587,19 @@
     "G9_owner_approval": "PENDING",
     "GPT_blind_review": "NOT_PERFORMED",
     "real_section_15_policies": "VOID",
-    "merge": "NOT_AUTHORIZED_DRAFT_ONLY"
+    "merge": "HOLD_DRAFT_ONLY",
+    "duplicate_implementation_reconciliation": "OPEN_OWNER_DECISION"
+  },
+  "validated_source_commit": "fcb44c322d824dce53ca80d33ecd725df8b4bf4f",
+  "tested_navigation_head": "28a725d9c2cda5eb9937d8ddbfb9736ed67806e7",
+  "concurrent_claim": {
+    "repository": "JinnZ2/AI-Consciousness-Sensors",
+    "url": "https://github.com/JinnZ2/AI-Consciousness-Sensors/pull/97",
+    "head": "e5e91e9e9592bada10de9002e10644dc7b654821",
+    "branch": "manus/preflight/wo-m3-dxx8td3s",
+    "tool_sha256": "adc10d1c8d5ac30fd4b05963bb114f6f63e8e3bd49ef126ab0c81db85c88b74e",
+    "disposition": "UNRECONCILED_DUPLICATE_CLAIM_OWNER_DECISION",
+    "correctness_review": "NOT_PERFORMED",
+    "other_branch_modified": false
   }
 }

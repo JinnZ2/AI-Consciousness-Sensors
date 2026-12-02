@@ -1,0 +1,61 @@
+{
+  "baseRefOid": "fe658d1e39350155ac35590a9e6184fbd298aa95",
+  "headRefOid": "28a725d9c2cda5eb9937d8ddbfb9736ed67806e7",
+  "isDraft": true,
+  "mergeStateStatus": "CLEAN",
+  "state": "OPEN",
+  "statusCheckRollup": [
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-02T20:58:55Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/JinnZ2/AI-Consciousness-Sensors/actions/runs/46969268839/job/143778992854",
+      "name": "validate",
+      "startedAt": "2026-12-02T20:58:43Z",
+      "status": "COMPLETED",
+      "workflowName": "JSON validate"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-02T20:58:53Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/JinnZ2/AI-Consciousness-Sensors/actions/runs/46969257624/job/143778950761",
+      "name": "validate",
+      "startedAt": "2026-12-02T20:58:39Z",
+      "status": "COMPLETED",
+      "workflowName": "JSON validate"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-02T20:59:00Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/JinnZ2/AI-Consciousness-Sensors/actions/runs/46969268905/job/143778992231",
+      "name": "preflight",
+      "startedAt": "2026-12-02T20:58:44Z",
+      "status": "COMPLETED",
+      "workflowName": "agent-preflight"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-02T20:59:20Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/JinnZ2/AI-Consciousness-Sensors/actions/runs/46969268707/job/143778992165",
+      "name": "test",
+      "startedAt": "2026-12-02T20:58:44Z",
+      "status": "COMPLETED",
+      "workflowName": "ci"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-02T20:59:08Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/JinnZ2/AI-Consciousness-Sensors/actions/runs/46969257194/job/143778950399",
+      "name": "test",
+      "startedAt": "2026-12-02T20:58:39Z",
+      "status": "COMPLETED",
+      "workflowName": "ci"
+    }
+  ],
+  "url": "https://github.com/JinnZ2/AI-Consciousness-Sensors/pull/96",
+  "watch_exit_code": 0
+}
