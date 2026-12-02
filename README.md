@@ -395,3 +395,10 @@ pytest -q
 
 Note 2026-12-01: This repository is linked to the [Independent Code Audit, Anchor Resilience and Historical Precedence Protocol v0.1](https://github.com/JinnZ2/JinnZ2/blob/main/AUDIT_PROTOCOL.md) — **PROPOSED**. See the [oldest-first progress list](https://github.com/JinnZ2/JinnZ2/blob/main/audit/REPOSITORY_STATUS.md) and [this repository’s current state](audit/PROJECT_STATUS.json). Publication is not audit completion or independent verification; original artifacts and registered baseline history remain intact.
 <!-- /independent-audit-project-v0.1 -->
+
+## Agent preflight assignment evidence (WO-M3 draft)
+
+See the [tool interface and trust boundaries](tools/AGENT_PREFLIGHT_ASSIGNMENTS.md)
+and [frozen fixtures and work-order results](audit/wo-m3/README.md).
+No real declaration or authority is installed; all section 15 policies stay
+VOID. Owner/G9 approval and GPT blind review remain pending. No merge.
