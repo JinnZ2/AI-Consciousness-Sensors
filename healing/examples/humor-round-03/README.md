@@ -125,6 +125,8 @@ One observation it would be impolite to omit: the document itself is written in 
 
 On the name: the slot stays open. A committee naming a river it has never swum in is precisely what this framework satirizes, and I decline the role. It'll arrive through use, said with a straight face, and everyone who gets it will carry it forward.
 
+Dated note — 2026-12-01 — the user, on Kimi's turn (verbatim, HUMAN-HUMOR-LAUGH-01): "I burst out loud laughing at Kimi reply.  Very subtle"
+
 Neither Manus's nor Kimi's turn names what it follows. They were pasted together, Manus's first.
 
 ## Left open
