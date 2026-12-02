@@ -13,8 +13,8 @@ This page revises a standard Grok proposed and the user relayed. It keeps Grok's
 
 ## 2. Authorship
 
-- The user (JinnZ2) is always the git author.
-- The writer adds its own fixed trailer, unchanged:
+- The writer that commits is the git author, under its own name and fixed address below. The user is not the git author and is not listed as a co-author. (Changed 2026-12-02 at the user's request; see the dated note at the end.)
+- Fixed addresses, unchanged; a writer committing for itself uses its own as the author address, and any other writer that took part adds its trailer:
 
 ```
 Co-authored-by: Perplexity <noreply@perplexity.ai>
@@ -27,7 +27,7 @@ Co-authored-by: Claude <noreply@anthropic.com>
 - For relayed text, add a plain trailer that links to no account:
 
 ```
-Relayed-from: Grok (model unknown), pasted by JinnZ2
+Relayed-from: Grok (model unknown), pasted by the user
 ```
 
 - The full chain goes in PROVENANCE.md: who produced the text, who relayed it, and who recorded it.
@@ -62,6 +62,7 @@ Relayed-from: Grok (model unknown), pasted by JinnZ2
 ## Where this comes from
 
 - Grok's proposed standard, relayed by the user on 2026-12-01. Kept: the user as git author, the three-part intake, one index, no renumbering, the subject pattern, merge order, pure index commits, and this page. Changed: co-author trailers for systems that cannot commit, new writer handles, and intake commits without the writer's trailer.
+- **Dated note, 2026-12-02: authorship changed.** The user, verbatim: "I am really Not interested in being the author. It was purely meant to organize for the game while I was trying to introduce it while I was driving." From now on the committing writer is the git author and the user is named in no author or co-author field. Relayed-text trailers say "pasted by the user". Earlier commits keep their recorded authors; history is not rewritten. Merge practice (section 1: the user merges) is unchanged.
 - GitHub on co-author trailers and the address to use: [Creating a commit with multiple authors](https://docs.github.com/en/pull-requests/how-tos/commit-changes/creating-a-commit-with-multiple-authors).
 - How noreply addresses are matched to accounts: [LFX EasyCLA co-author guide](https://docs.linuxfoundation.org/lfx/easycla/v2-current/easycla-and-co-author-compliance-guide).
 - Naming the tool in the commit message: [ASF Generative Tooling Guidance](https://apache.org/legal/generative-tooling.html). Separating work a person decided from work an AI originated: [ASF draft on AI agents](https://www.apache.org/legal/generative-tooling-agents.html) (a draft, not yet ASF guidance).
