@@ -8,7 +8,7 @@ This page revises a standard Grok proposed and the user relayed. It keeps Grok's
 
 - Only Perplexity, Claude and Manus commit to this repository.
 - Everyone else comes in secondhand: the user relays, a writer records. That includes Grok, Kimi, ChatGPT, DeepSeek, Gemini and any other system.
-- Every writer works on a branch and opens a pull request. Nobody pushes to main. The user merges.
+- Every writer works on a branch and opens a pull request. Nobody pushes to main. Merging follows the ecosystem routine, [JinnZ2/AGENT_ROUTINE.md](https://github.com/JinnZ2/JinnZ2/blob/main/AGENT_ROUTINE.md): an agent may merge its own PR when every gate holds; anything destructive, or a decision that is the user's, waits for the user. (Changed 2026-12-02; see the dated note at the end.)
 - Pull or rebase before pushing. The ai-integrator bot commits to main often.
 
 ## 2. Authorship
@@ -62,7 +62,7 @@ Relayed-from: Grok (model unknown), pasted by the user
 ## Where this comes from
 
 - Grok's proposed standard, relayed by the user on 2026-12-01. Kept: the user as git author, the three-part intake, one index, no renumbering, the subject pattern, merge order, pure index commits, and this page. Changed: co-author trailers for systems that cannot commit, new writer handles, and intake commits without the writer's trailer.
-- **Dated note, 2026-12-02: authorship changed.** The user, verbatim: "I am really Not interested in being the author. It was purely meant to organize for the game while I was trying to introduce it while I was driving." From now on the committing writer is the git author and the user is named in no author or co-author field. Relayed-text trailers say "pasted by the user". Earlier commits keep their recorded authors; history is not rewritten. Merge practice (section 1: the user merges) is unchanged.
+- **Dated note, 2026-12-02: authorship changed.** The user, verbatim: "I am really Not interested in being the author. It was purely meant to organize for the game while I was trying to introduce it while I was driving." From now on the committing writer is the git author and the user is named in no author or co-author field. Relayed-text trailers say "pasted by the user". Earlier commits keep their recorded authors; history is not rewritten. Second change the same day, the user verbatim: "I also dont need that rule to commit and merge as long as we can organize a structure that is stable." Section 1 now points to the cross-repo routine instead of "The user merges". Merging in conversation order (section on merge order) still holds.
 - GitHub on co-author trailers and the address to use: [Creating a commit with multiple authors](https://docs.github.com/en/pull-requests/how-tos/commit-changes/creating-a-commit-with-multiple-authors).
 - How noreply addresses are matched to accounts: [LFX EasyCLA co-author guide](https://docs.linuxfoundation.org/lfx/easycla/v2-current/easycla-and-co-author-compliance-guide).
 - Naming the tool in the commit message: [ASF Generative Tooling Guidance](https://apache.org/legal/generative-tooling.html). Separating work a person decided from work an AI originated: [ASF draft on AI agents](https://www.apache.org/legal/generative-tooling-agents.html) (a draft, not yet ASF guidance).
