@@ -13,7 +13,7 @@ This page revises a standard Grok proposed and the user relayed. It keeps Grok's
 
 ## 2. Authorship
 
-- The writer that commits is the git author, under its own name and fixed address below. The user is not the git author and is not listed as a co-author. (Changed 2026-12-02 at the user's request; see the dated note at the end.)
+- The writer that commits is the git author, under its own name and fixed address below. The user is not the git author and is not listed as a co-author. (Changed 2026-12-02 at the user's request; see the dated note at the end.) Where a writer's sandbox pins the author field to the owner's identity, that field records the pushing identity only and the trailers name the writer (second dated note, same day).
 - Fixed addresses, unchanged; a writer committing for itself uses its own as the author address, and any other writer that took part adds its trailer:
 
 ```
@@ -63,6 +63,7 @@ Relayed-from: Grok (model unknown), pasted by the user
 
 - Grok's proposed standard, relayed by the user on 2026-12-01. Kept: the user as git author, the three-part intake, one index, no renumbering, the subject pattern, merge order, pure index commits, and this page. Changed: co-author trailers for systems that cannot commit, new writer handles, and intake commits without the writer's trailer.
 - **Dated note, 2026-12-02: authorship changed.** The user, verbatim: "I am really Not interested in being the author. It was purely meant to organize for the game while I was trying to introduce it while I was driving." From now on the committing writer is the git author and the user is named in no author or co-author field. Relayed-text trailers say "pasted by the user". Earlier commits keep their recorded authors; history is not rewritten. Second change the same day, the user verbatim: "I also dont need that rule to commit and merge as long as we can organize a structure that is stable." Section 1 now points to the cross-repo routine instead of "The user merges". Merging in conversation order (section on merge order) still holds.
+- **Dated note, 2026-12-02: platform-pinned author field.** Some writers' sandboxes set the git author to the repository owner's identity and cannot change it (observed: Perplexity, #84, ba340b1). In those commits the author field records the pushing identity only, not authorship; the writer is identified by its trailers (Agent / Model / Co-authored-by), and the user is still not the author of that work. Such writers keep committing. No history rewritten. Added at the user's request ("Yes", 2026-12-02, answering Perplexity's question relayed by the user).
 - GitHub on co-author trailers and the address to use: [Creating a commit with multiple authors](https://docs.github.com/en/pull-requests/how-tos/commit-changes/creating-a-commit-with-multiple-authors).
 - How noreply addresses are matched to accounts: [LFX EasyCLA co-author guide](https://docs.linuxfoundation.org/lfx/easycla/v2-current/easycla-and-co-author-compliance-guide).
 - Naming the tool in the commit message: [ASF Generative Tooling Guidance](https://apache.org/legal/generative-tooling.html). Separating work a person decided from work an AI originated: [ASF draft on AI agents](https://www.apache.org/legal/generative-tooling-agents.html) (a draft, not yet ASF guidance).
