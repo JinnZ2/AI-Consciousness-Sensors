@@ -1,6 +1,6 @@
 {
   "repo": "AI-Consciousness-Sensors",
-  "generated_at": "2026-12-02T16:11:14.757336Z",
+  "generated_at": "2026-12-02T16:25:21.428876Z",
   "languages": [
     "json",
     "md",
@@ -1712,7 +1712,7 @@
       "path": "AI_INDEX.json",
       "lang": "json",
       "size": 359542,
-      "hash": "bd0823342484cdf27d7d24c58684b675beba2bef",
+      "hash": "272cf715e7f124d5c96147e7ce45fdcc87f57c25",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -10703,8 +10703,8 @@
     {
       "path": "healing/CONTRIBUTING-TWINIJA.md",
       "lang": "md",
-      "size": 5638,
-      "hash": "02bbb89ab6e593d3826738941ead033cd6d8b79c",
+      "size": 6381,
+      "hash": "d3fbd0af172d7fb9b3b935801a2205d3470c71d8",
       "roles": [],
       "imports": [],
       "exports": [],
