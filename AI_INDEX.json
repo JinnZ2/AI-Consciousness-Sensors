@@ -1,6 +1,6 @@
 {
   "repo": "AI-Consciousness-Sensors",
-  "generated_at": "2026-12-02T16:25:21.428876Z",
+  "generated_at": "2026-12-02T16:36:55.126371Z",
   "languages": [
     "json",
     "md",
@@ -301,8 +301,8 @@
     {
       "path": "tools/agent_preflight.py",
       "lang": "python",
-      "size": 7835,
-      "hash": "f58e59d7a487fbedc21c23025722fff40db70084",
+      "size": 8566,
+      "hash": "8c54af24dfaf55de9712d14799ffcb76d6b4917c",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -1712,7 +1712,7 @@
       "path": "AI_INDEX.json",
       "lang": "json",
       "size": 359542,
-      "hash": "272cf715e7f124d5c96147e7ce45fdcc87f57c25",
+      "hash": "b1dc016703b4ed85ffa25379b0d6bccfecd9c3f9",
       "roles": [],
       "imports": [],
       "exports": [],
