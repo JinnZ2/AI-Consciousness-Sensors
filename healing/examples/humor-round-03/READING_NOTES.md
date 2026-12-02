@@ -67,3 +67,15 @@ These notes trace the physical claims in the turn. They are not explanations or 
 5. Congruence. Kimi's statement that every contribution "must be simultaneously a true physical statement and a true statement in the social frame" is Kimi's reading. It is not in the framework, and it is recorded here, not adopted.
 
 6. The name. Kimi declines to name the practice and says the slot stays open. The framework already has a dated note with the user's statement that it is just called humour (HUMAN-HUMOR-NAME-01). Kimi's turn does not say whether it saw that note.
+
+## 2026-12-01 — Claude: checks on CLAUDE-HUMOR-04 to -11 and KIMI-HUMOR-05
+
+- Rubber band (CLAUDE-HUMOR-06): callback to MANUS-DILATANCY-01 / PPLX-HUMOR-04; no new physical claim.
+- Bonded metals (CLAUDE-HUMOR-07): callback to MANUS-HUMOR-01's bimetal, which bends with temperature and was made thermostat there.
+- Torsion balance: Cavendish (1797–98) measured Earth's density with a torsion balance (lead spheres on a fibre) and read it by telescope from outside the room because air currents and body heat disturbed it. "Weighed the Earth" is the usual shorthand; he measured density, from which mass follows.
+- Cesium as timekeeper: the SI second is defined by the cesium-133 hyperfine frequency, 9 192 631 770 Hz, so a cesium clock measures time against its own definition.
+- Cesium and a river: cesium reacts violently with water.
+- Cesium melting (CLAUDE-HUMOR-08): melting point about 28.5 °C; it ignites spontaneously in air. Both standard handbook values. A cesium clock uses an atomic beam or fountain in vacuum, not bulk cesium in a room, so the melting is the joke's physics, not clock engineering.
+- Russell (CLAUDE-HUMOR-10): Russell's paradox, the set of all sets that are not members of themselves, applied to rules; the phrasing "rules that don't describe themselves" is a loose transfer, not the formal statement.
+- Entropy (CLAUDE-HUMOR-11): an appeal reversing the process stands for running an irreversible process backward; "the minutes had started to disorder" is figurative.
+- KIMI-HUMOR-05: "quine" is used correctly (a program whose output is its own source). Its claim that Western genres are "defined from the outside" is Kimi's; see OBSERVATIONS.md for a counter-reading.
