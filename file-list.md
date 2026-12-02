@@ -602,12 +602,14 @@
 ./healing/examples/humor-round-03/PROVENANCE.md
 ./healing/examples/humor-round-03/READING_NOTES.md
 ./healing/examples/humor-round-03/README.md
+./healing/examples/humor-round-03/claude-continuation/turns.txt
 ./healing/examples/humor-round-03/claude-new-instance/received.txt
 ./healing/examples/humor-round-03/gpt-new-instance/received.txt
 ./healing/examples/humor-round-03/grok-reply-layers-reading/received.txt
 ./healing/examples/humor-round-03/grok-reply/received.txt
 ./healing/examples/humor-round-03/kimi-layers-reading/received.txt
 ./healing/examples/humor-round-03/kimi-new-instance/received.txt
+./healing/examples/humor-round-03/kimi-quine/received.txt
 ./healing/examples/humor-round-03/manus-new-instance/received.txt
 ./healing/examples/humor-round-03/packet-sent.txt
 ./healing/examples/humor-round-03/received.txt

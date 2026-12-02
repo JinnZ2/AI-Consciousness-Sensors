@@ -1,6 +1,6 @@
 {
   "repo": "AI-Consciousness-Sensors",
-  "generated_at": "2026-12-01T23:40:50.868773Z",
+  "generated_at": "2026-12-02T13:49:21.929385Z",
   "languages": [
     "json",
     "md",
@@ -1698,8 +1698,8 @@
     {
       "path": "AI_INDEX.json",
       "lang": "json",
-      "size": 358727,
-      "hash": "5bf819a0f2d43bdb4eaecc92ccd9273360edc3fa",
+      "size": 359244,
+      "hash": "82b94cd6db0f26731f0a3002df8496de78385397",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -8764,7 +8764,7 @@
       "path": "AI_NOTES.md",
       "lang": "md",
       "size": 38776,
-      "hash": "2bf638a89e2ffabd3a23b03bf153628942862bbc",
+      "hash": "959832925c35a2e8a2df386b2ad5c1a85d75b29e",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -8775,8 +8775,8 @@
     {
       "path": "file-list.md",
       "lang": "md",
-      "size": 68953,
-      "hash": "aa13f38b5e02c889119468737942db9099238a66",
+      "size": 69051,
+      "hash": "70b6c3a3e737c0972da606e0cf52796de08b22b2",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -8964,8 +8964,8 @@
     {
       "path": "dir-list.md",
       "lang": "md",
-      "size": 4969,
-      "hash": "8a3c95114ee27d80276f7c531308ae346d3d3f00",
+      "size": 5006,
+      "hash": "24fe734de7820b4f45df74403aa00aaaf301d2ca",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -10690,8 +10690,8 @@
     {
       "path": "healing/CONTRIBUTING-TWINIJA.md",
       "lang": "md",
-      "size": 4319,
-      "hash": "2a67ee28e3d5b1eff295cbc668a8b1b9395ef1bb",
+      "size": 5638,
+      "hash": "02bbb89ab6e593d3826738941ead033cd6d8b79c",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11362,8 +11362,8 @@
     {
       "path": "healing/examples/humor-round-03/READING_NOTES.md",
       "lang": "md",
-      "size": 7740,
-      "hash": "8f1277141e9eae27ef74f1190249d7ff4ff972ec",
+      "size": 9447,
+      "hash": "ac478393c1e370d9a776ff6ad006bbd80e9cd48b",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11372,8 +11372,8 @@
     {
       "path": "healing/examples/humor-round-03/OBSERVATIONS.md",
       "lang": "md",
-      "size": 9414,
-      "hash": "be2cccaa917f0bd0880c7db048c43c084c80716a",
+      "size": 11669,
+      "hash": "bfbbf5594b313e3501c44eb3eaf875583e7b1d28",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11382,8 +11382,8 @@
     {
       "path": "healing/examples/humor-round-03/PROVENANCE.md",
       "lang": "md",
-      "size": 6525,
-      "hash": "de722f38c7f2c798c679e601965ab745a73fb57f",
+      "size": 8141,
+      "hash": "c0786d8e06c64b428a20e0cf253e8ce0bad03515",
       "roles": [],
       "imports": [],
       "exports": [],

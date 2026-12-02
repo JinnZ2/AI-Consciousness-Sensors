@@ -94,12 +94,14 @@
 ./healing/examples/humor-round-02/kimi-first-turn
 ./healing/examples/humor-round-02/manus-wind-turn
 ./healing/examples/humor-round-03
+./healing/examples/humor-round-03/claude-continuation
 ./healing/examples/humor-round-03/claude-new-instance
 ./healing/examples/humor-round-03/gpt-new-instance
 ./healing/examples/humor-round-03/grok-reply
 ./healing/examples/humor-round-03/grok-reply-layers-reading
 ./healing/examples/humor-round-03/kimi-layers-reading
 ./healing/examples/humor-round-03/kimi-new-instance
+./healing/examples/humor-round-03/kimi-quine
 ./healing/examples/humor-round-03/manus-new-instance
 ./healing/examples/twinija-round-01
 ./healing/examples/twinija-round-01/chatgpt-crossing-turn
