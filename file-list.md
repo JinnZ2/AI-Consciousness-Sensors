@@ -31,6 +31,7 @@
 ./READ_ME_THIS_WAY.md
 ./REVIEW.md
 ./ROADMAP.md
+./SECURITY.md
 ./ai-energy-ecology/README.md
 ./ai-energy-ecology/docs/LICENSE.md
 ./ai-energy-ecology/docs/framework.md
