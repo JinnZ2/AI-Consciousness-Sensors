@@ -1401,6 +1401,14 @@
 ./tests/test_tail_watch.py
 ./theory-of-mind.md
 ./tools/agent_preflight.py
+./tools/agent_preflight_g1_fixtures.py
+./tools/agent_preflight_g1_policy_regressions.py
+./tools/assignment-contract.md
+./tools/fixtures/WO_M3_RESULTS.md
+./tools/fixtures/wo_g1_expectations.json
+./tools/fixtures/wo_g1_first_observation.json
+./tools/fixtures/wo_g1_postimplementation_regressions.json
+./tools/fixtures/wo_g1_results.json
 ./topological_convergence.md
 ./universe_constraint.py
 ./validity_weighted_reweighting.py

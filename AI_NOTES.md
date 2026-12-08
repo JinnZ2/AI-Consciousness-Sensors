@@ -1,7 +1,7 @@
 # AI Notes
-- Files indexed: 1306
+- Files indexed: 1314
 - Languages: json, md, python, toml, yaml
-- Hotspot files: 651
+- Hotspot files: 653
 
 ## Hotspots
 - model_collapse_ratchet.py: Debug left on
@@ -25,6 +25,8 @@
 - sims/playground_extensions.py: Debug left on, Secrets in code
 - sims/physics_based_deception_audit.py: Debug left on, Secrets in code
 - sims/playground_v5.py: Debug left on, Secrets in code
+- tools/agent_preflight_g1_fixtures.py: Debug left on
+- tools/agent_preflight_g1_policy_regressions.py: Debug left on
 - tools/agent_preflight.py: Debug left on, Secrets in code
 - sensors/suppression-detector.py: Debug left on
 - sensors/adapters/AI_geometric_sensor.py: Debug left on

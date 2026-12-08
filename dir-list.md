@@ -190,5 +190,6 @@
 ./tests
 ./tests/examples
 ./tools
+./tools/fixtures
 ./vulnerabilities
 ./workplace

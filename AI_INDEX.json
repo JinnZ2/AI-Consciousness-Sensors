@@ -1,6 +1,6 @@
 {
   "repo": "AI-Consciousness-Sensors",
-  "generated_at": "2026-12-08T22:53:02.872028Z",
+  "generated_at": "2026-12-08T23:30:11.081130Z",
   "languages": [
     "json",
     "md",
@@ -299,10 +299,34 @@
       ]
     },
     {
+      "path": "tools/agent_preflight_g1_fixtures.py",
+      "lang": "python",
+      "size": 99913,
+      "hash": "387fcb59e2ba456544a726ee069e3a416fc07688",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": [
+        "Debug left on"
+      ]
+    },
+    {
+      "path": "tools/agent_preflight_g1_policy_regressions.py",
+      "lang": "python",
+      "size": 4218,
+      "hash": "2a238a4385fc60423ce763bd8a6168aab43c5ee9",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": [
+        "Debug left on"
+      ]
+    },
+    {
       "path": "tools/agent_preflight.py",
       "lang": "python",
-      "size": 24256,
-      "hash": "cf2215d38ddc5cadfc35ea274f38c43e98862127",
+      "size": 94244,
+      "hash": "8f78101a1c13cde854435b35ea21332b8c91b8e5",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -1712,7 +1736,7 @@
       "path": "AI_INDEX.json",
       "lang": "json",
       "size": 360023,
-      "hash": "0bb0a7174a26a97f4a710e073afde3b616a76bf6",
+      "hash": "7ecabe3a7a218d6b00732862ca507367671b2492",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -1845,6 +1869,46 @@
       "lang": "json",
       "size": 37432,
       "hash": "ed68806a1ae3e466201e367743c9051d7a3182ae",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
+    },
+    {
+      "path": "tools/fixtures/wo_g1_first_observation.json",
+      "lang": "json",
+      "size": 5664,
+      "hash": "f998a9c561b7c496c582f0439d6eb1deb5f1eefd",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
+    },
+    {
+      "path": "tools/fixtures/wo_g1_postimplementation_regressions.json",
+      "lang": "json",
+      "size": 1275,
+      "hash": "a0e9cb3c7967d40e675ca22ee348e7359a27066d",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
+    },
+    {
+      "path": "tools/fixtures/wo_g1_expectations.json",
+      "lang": "json",
+      "size": 71663,
+      "hash": "a02d97b30f33dc8ff0778290429560edd2479d3f",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
+    },
+    {
+      "path": "tools/fixtures/wo_g1_results.json",
+      "lang": "json",
+      "size": 1338734,
+      "hash": "32bae96192397f1b91d48015e4e642f4d8b1772e",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -9205,6 +9269,26 @@
       "hotspots": [
         "Debug left on"
       ]
+    },
+    {
+      "path": "tools/assignment-contract.md",
+      "lang": "md",
+      "size": 19811,
+      "hash": "115fe29f6e0975273e6ec10264ffc242a5edc76f",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
+    },
+    {
+      "path": "tools/fixtures/WO_M3_RESULTS.md",
+      "lang": "md",
+      "size": 6164,
+      "hash": "d1d6397677c2563b37f7a62b64347ca5eb93524e",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
     },
     {
       "path": "logs/glyph-logs.md",
