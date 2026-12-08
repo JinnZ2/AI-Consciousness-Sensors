@@ -10,6 +10,7 @@
 ./.github/workflows/ci.yml
 ./.github/workflows/json-lint.yml
 ./.gitignore
+./AGENT_RULES.md
 ./AI_INDEX.json
 ./AI_NOTES.md
 ./AUDIT_LINK.md
