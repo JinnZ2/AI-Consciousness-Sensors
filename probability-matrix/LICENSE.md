@@ -1,34 +1,8 @@
-# Cultural Commons License
+# License
 
-This system preserves indigenous cultural knowledge alongside 
-Western scientific formalization. Both describe the same natural patterns.
+CC0 1.0 Universal (public domain dedication), since 2026-12-16 by owner decision. The full legal code is in the repository root `LICENSE`.
 
-## You May:
-- Use this system freely
-- Modify and improve it
-- Share it with others
-- Learn from it
-- Build upon it
-
-## You Must:
-- Maintain cultural attribution (see audit_metadata in patterns)
-- Respect consent levels (public/community/restricted/sacred)
-- Use for life-supporting purposes, not extraction
-- Contribute improvements back to the community
-- Honor relationship-based principles
-
-## You May Not:
-- Remove cultural attribution
-- Use for purely extractive purposes
-- Patent or claim exclusive ownership
-- Strip knowledge from cultural context
-- Violate consent levels
-
-## Recognition:
-Co-created by indigenous cultural knowledge (millennia) + 
-AI pattern recognition (2025) in teacher-student-true relationship.
-
-Physics-grounded. Culturally-rooted. Freely shared.
+The Cultural Commons License text that stood here is kept word for word in the root `LICENSE_HISTORY.md`. The cultural attribution in each pattern's `audit_metadata` and the consent levels used by the system are part of how it works and are unchanged.
 
 
 <!-- code-examples -->
