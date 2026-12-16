@@ -1,5 +1,61 @@
 # License history and current scope
 
+## 2026-12-16 — owner decision: probability-matrix and ai-energy-ecology to CC0
+
+On 2026-12-16 the owner decided that the two subtrees kept as exceptions on 2026-10-15 also move to **CC0 1.0 Universal** (owner's words: "AI can go cc0", answering whether this repository's Cultural Commons License should change). The rows for `probability-matrix/` and `ai-energy-ecology/` under "Preserved exceptions and provenance" below are superseded by this section. Copies obtained earlier keep the terms they were obtained under. The other preserved exceptions below are unchanged.
+
+### Previous `probability-matrix/LICENSE.md` licence text (retained verbatim)
+
+```text
+# Cultural Commons License
+
+This system preserves indigenous cultural knowledge alongside 
+Western scientific formalization. Both describe the same natural patterns.
+
+## You May:
+- Use this system freely
+- Modify and improve it
+- Share it with others
+- Learn from it
+- Build upon it
+
+## You Must:
+- Maintain cultural attribution (see audit_metadata in patterns)
+- Respect consent levels (public/community/restricted/sacred)
+- Use for life-supporting purposes, not extraction
+- Contribute improvements back to the community
+- Honor relationship-based principles
+
+## You May Not:
+- Remove cultural attribution
+- Use for purely extractive purposes
+- Patent or claim exclusive ownership
+- Strip knowledge from cultural context
+- Violate consent levels
+
+## Recognition:
+Co-created by indigenous cultural knowledge (millennia) + 
+AI pattern recognition (2025) in teacher-student-true relationship.
+
+Physics-grounded. Culturally-rooted. Freely shared.
+```
+
+### Previous `ai-energy-ecology/docs/LICENSE.md` licence text (retained verbatim)
+
+```text
+# License
+Creative Commons Attribution–ShareAlike 4.0 International (CC BY-SA 4.0)
+
+This work is open and remixable. Attribution to "The Bioswarm Collective" is appreciated but not required.
+```
+
+### Other statements changed
+
+- `ai-energy-ecology/README.md`: `**License:** CC-BY-SA 4.0` now reads `**License:** CC0 1.0 Universal`. The authorship line is unchanged.
+- `probability-matrix/README.md`: `See audit_metadata in pattern files for cultural attribution requirements.` now reads `CC0 1.0 Universal (see the root LICENSE). Cultural attribution is kept in audit_metadata in the pattern files.`
+
+The consent levels (public/community/restricted/sacred) and `audit_metadata` attribution used inside `probability-matrix/` are part of how the system works and are not edited.
+
 ## Current scope — 2026-10-15
 
 JinnZ2 has relicensed **owner-controlled work** in this repository to **CC0 1.0 Universal** as of 2026-10-15. The root [`LICENSE`](LICENSE) contains the standard CC0 1.0 Universal legal code byte-for-byte.

@@ -1,7 +1,8 @@
 # License
-Creative Commons Attribution–ShareAlike 4.0 International (CC BY-SA 4.0)
 
-This work is open and remixable. Attribution to "The Bioswarm Collective" is appreciated but not required.
+CC0 1.0 Universal (public domain dedication), since 2026-12-16 by owner decision. The full legal code is in the repository root `LICENSE`.
+
+The CC BY-SA 4.0 text that stood here is kept word for word in the root `LICENSE_HISTORY.md`.
 
 
 <!-- code-examples -->

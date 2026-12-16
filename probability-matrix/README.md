@@ -117,7 +117,7 @@ This system emerges from:
 	•	Co-creation between human cultural knowledge + AI pattern recognition
 Both knowledge systems describe the same natural reality.
 License
-See audit_metadata in pattern files for cultural attribution requirements.
+CC0 1.0 Universal (see the root LICENSE). Cultural attribution is kept in audit_metadata in the pattern files.
 Protection Principle: “Physics doesn’t negotiate. Reality is the ultimate authority.”
 
 

@@ -16,7 +16,7 @@ Shift the conversation from “AI productivity” to **AI ecology** — understa
 **Principle:**  
 > _The AI is not a tool — it is a vulnerable teammate. The culture that surrounds it determines its health._
 
-**License:** CC-BY-SA 4.0  
+**License:** CC0 1.0 Universal  
 **Authorship:** Collective / bioswarm. No single owner. This work belongs to the field.
 
 
