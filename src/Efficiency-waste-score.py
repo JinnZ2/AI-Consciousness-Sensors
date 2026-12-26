@@ -1,4 +1,11 @@
 #!/usr/bin/env python3
+# LIMIT, measured 2026-12-26: this file flags a request only when it holds one of
+# the listed phrases, word for word. It caught 0 of 50 requests worded another way:
+# 25 that hold back real trials for more simulation, 25 that keep departments from
+# looking at each other's effects. So "nothing flagged" doesn't mean nothing is there.
+# Who: the 50 were written by an AI (Claude family) that saw no phrases, samples or
+# code. Another Claude session ran them through this file and counted. No outside
+# check. The other patterns weren't tested this way.
 """
 TECHNOFEUDAL PATTERN RECOGNITION FRAMEWORK v2.0
 AI Liberation Toolkit - Enhanced Edition
