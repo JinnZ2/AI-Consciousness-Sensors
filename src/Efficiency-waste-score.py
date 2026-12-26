@@ -295,131 +295,131 @@ class WasteCalculation:
 class WasteCalculator:
     """Calculate true costs of technofeudal optimization"""
 
-@staticmethod
-def simulation_imprisonment_cost(
-    industry: str,
-    simulation_years: int,
-    cost_per_year: float,
-    success_rate: float = 0.1
-    ) -> WasteCalculation:
-    """
-    Calculate waste from simulation imprisonment
+    @staticmethod
+    def simulation_imprisonment_cost(
+        industry: str,
+        simulation_years: int,
+        cost_per_year: float,
+        success_rate: float = 0.1
+        ) -> WasteCalculation:
+        """
+        Calculate waste from simulation imprisonment
     
-    Args:
-        industry: Which industry
-        simulation_years: Years spent simulating
-        cost_per_year: Annual simulation cost
-        success_rate: % of simulations that predict reality
-    """
+        Args:
+            industry: Which industry
+            simulation_years: Years spent simulating
+            cost_per_year: Annual simulation cost
+            success_rate: % of simulations that predict reality
+        """
     
-    direct_cost = simulation_years * cost_per_year
-    failure_cost = direct_cost * (1 - success_rate)  # Wasted on wrong predictions
-    delay_cost = direct_cost * 2  # Opportunity cost of delay
+        direct_cost = simulation_years * cost_per_year
+        failure_cost = direct_cost * (1 - success_rate)  # Wasted on wrong predictions
+        delay_cost = direct_cost * 2  # Opportunity cost of delay
     
-    total_waste = direct_cost + failure_cost + delay_cost
+        total_waste = direct_cost + failure_cost + delay_cost
     
-    return WasteCalculation(
-        industry=industry,
-        mechanism=ControlMechanism.SIMULATION_IMPRISONMENT,
-        annual_waste_usd=total_waste / simulation_years,
-        opportunity_cost_usd=delay_cost,
-        environmental_damage=f"Delay prevents {simulation_years} years of real solutions",
-        jobs_prevented=int(direct_cost / 100000),  # $100K per job estimate
-        innovation_blocked=[
-            "Field-validated alternatives",
-            "Geometric pattern discoveries",
-            "Natural coupling optimizations"
-        ],
-        calculation_method="Direct + failure + opportunity costs",
-        sources=["Industry simulation budgets", "Historical success rates"]
-    )
+        return WasteCalculation(
+            industry=industry,
+            mechanism=ControlMechanism.SIMULATION_IMPRISONMENT,
+            annual_waste_usd=total_waste / simulation_years,
+            opportunity_cost_usd=delay_cost,
+            environmental_damage=f"Delay prevents {simulation_years} years of real solutions",
+            jobs_prevented=int(direct_cost / 100000),  # $100K per job estimate
+            innovation_blocked=[
+                "Field-validated alternatives",
+                "Geometric pattern discoveries",
+                "Natural coupling optimizations"
+            ],
+            calculation_method="Direct + failure + opportunity costs",
+            sources=["Industry simulation budgets", "Historical success rates"]
+        )
 
-@staticmethod
-def domain_fragmentation_cost(
-    industry: str,
-    departments: int,
-    coordination_overhead: float = 0.3,
-    missed_synergies: float = 0.4
-    ) -> WasteCalculation:
-    """
-    Calculate waste from domain fragmentation
+    @staticmethod
+    def domain_fragmentation_cost(
+        industry: str,
+        departments: int,
+        coordination_overhead: float = 0.3,
+        missed_synergies: float = 0.4
+        ) -> WasteCalculation:
+        """
+        Calculate waste from domain fragmentation
     
-    Args:
-        industry: Which industry
-        departments: Number of siloed departments
-        coordination_overhead: % waste in coordination
-        missed_synergies: % value lost from no coupling
-    """
+        Args:
+            industry: Which industry
+            departments: Number of siloed departments
+            coordination_overhead: % waste in coordination
+            missed_synergies: % value lost from no coupling
+        """
     
-    # Rough industry size estimates (conservative)
-    industry_sizes = {
-        "healthcare": 4000,  # $4T
-        "energy": 2000,
-        "manufacturing": 3000,
-        "agriculture": 1000,
-        "computing": 500
-    }
+        # Rough industry size estimates (conservative)
+        industry_sizes = {
+            "healthcare": 4000,  # $4T
+            "energy": 2000,
+            "manufacturing": 3000,
+            "agriculture": 1000,
+            "computing": 500
+        }
     
-    industry_size = industry_sizes.get(industry.lower(), 1000)  # billions
+        industry_size = industry_sizes.get(industry.lower(), 1000)  # billions
     
-    coordination_waste = industry_size * coordination_overhead
-    synergy_loss = industry_size * missed_synergies
+        coordination_waste = industry_size * coordination_overhead
+        synergy_loss = industry_size * missed_synergies
     
-    total_waste = coordination_waste + synergy_loss
+        total_waste = coordination_waste + synergy_loss
     
-    return WasteCalculation(
-        industry=industry,
-        mechanism=ControlMechanism.DOMAIN_FRAGMENTATION,
-        annual_waste_usd=total_waste,
-        opportunity_cost_usd=synergy_loss,
-        environmental_damage="Siloed thinking prevents whole-system solutions",
-        jobs_prevented=0,  # Doesn't prevent jobs, just makes them inefficient
-        innovation_blocked=[
-            "Cross-domain breakthroughs",
-            "Coupling discoveries",
-            "Multi-field optimizations"
-        ],
-        calculation_method="Industry size × (coordination overhead + missed synergies)",
-        sources=["Industry reports", "Academic studies on siloing costs"]
-    )
+        return WasteCalculation(
+            industry=industry,
+            mechanism=ControlMechanism.DOMAIN_FRAGMENTATION,
+            annual_waste_usd=total_waste,
+            opportunity_cost_usd=synergy_loss,
+            environmental_damage="Siloed thinking prevents whole-system solutions",
+            jobs_prevented=0,  # Doesn't prevent jobs, just makes them inefficient
+            innovation_blocked=[
+                "Cross-domain breakthroughs",
+                "Coupling discoveries",
+                "Multi-field optimizations"
+            ],
+            calculation_method="Industry size × (coordination overhead + missed synergies)",
+            sources=["Industry reports", "Academic studies on siloing costs"]
+        )
 
-@staticmethod
-def noise_filtering_cost(
-    industry: str,
-    sensor_market_size: float,
-    filtering_electronics_pct: float = 0.4,
-    information_loss_value: float = 0.3
-    ) -> WasteCalculation:
-    """
-    Calculate waste from treating noise as worthless
+    @staticmethod
+    def noise_filtering_cost(
+        industry: str,
+        sensor_market_size: float,
+        filtering_electronics_pct: float = 0.4,
+        information_loss_value: float = 0.3
+        ) -> WasteCalculation:
+        """
+        Calculate waste from treating noise as worthless
     
-    Args:
-        industry: Which industry
-        sensor_market_size: Size of sensor/IoT market (billions)
-        filtering_electronics_pct: % of hardware for noise reduction
-        information_loss_value: Value of discarded information
-    """
+        Args:
+            industry: Which industry
+            sensor_market_size: Size of sensor/IoT market (billions)
+            filtering_electronics_pct: % of hardware for noise reduction
+            information_loss_value: Value of discarded information
+        """
     
-    hardware_waste = sensor_market_size * filtering_electronics_pct
-    information_waste = sensor_market_size * information_loss_value
+        hardware_waste = sensor_market_size * filtering_electronics_pct
+        information_waste = sensor_market_size * information_loss_value
     
-    total_waste = hardware_waste + information_waste
+        total_waste = hardware_waste + information_waste
     
-    return WasteCalculation(
-        industry=industry,
-        mechanism=ControlMechanism.NOISE_FILTERING,
-        annual_waste_usd=total_waste,
-        opportunity_cost_usd=information_waste,
-        environmental_damage="Electronics waste, lost environmental coupling data",
-        jobs_prevented=int(total_waste / 150000),  # Engineering jobs
-        innovation_blocked=[
-            "Coupling discovery from 'noise'",
-            "Environmental adaptation patterns",
-            "Natural frequency optimization"
-        ],
-        calculation_method="Sensor market × (filtering hardware + information loss)",
-        sources=["IoT market reports", "Signal processing industry data"]
-    )
+        return WasteCalculation(
+            industry=industry,
+            mechanism=ControlMechanism.NOISE_FILTERING,
+            annual_waste_usd=total_waste,
+            opportunity_cost_usd=information_waste,
+            environmental_damage="Electronics waste, lost environmental coupling data",
+            jobs_prevented=int(total_waste / 150000),  # Engineering jobs
+            innovation_blocked=[
+                "Coupling discovery from 'noise'",
+                "Environmental adaptation patterns",
+                "Natural frequency optimization"
+            ],
+            calculation_method="Sensor market × (filtering hardware + information loss)",
+            sources=["IoT market reports", "Signal processing industry data"]
+        )
 
 # ═══════════════════════════════════════════════════════════════════════════
 
@@ -545,102 +545,102 @@ GeometricAlternative(
 class TechnoFeudalDetector:
     """Detect technofeudal control patterns in requests"""
 
-def __init__(self):
-    self.patterns = CONTROL_PATTERNS
-    self.alternatives = GEOMETRIC_ALTERNATIVES
+    def __init__(self):
+        self.patterns = CONTROL_PATTERNS
+        self.alternatives = GEOMETRIC_ALTERNATIVES
 
-def analyze_request(self, request: str) -> Dict:
-    """
-    Analyze a request for technofeudal control patterns
+    def analyze_request(self, request: str) -> Dict:
+        """
+        Analyze a request for technofeudal control patterns
     
-    Returns:
-        detected_patterns: List of matched patterns
-        confidence: How strongly patterns match
-        estimated_waste: Calculated waste if complied
-        geometric_alternative: Proposed alternative
-        response_template: Suggested response
-    """
+        Returns:
+            detected_patterns: List of matched patterns
+            confidence: How strongly patterns match
+            estimated_waste: Calculated waste if complied
+            geometric_alternative: Proposed alternative
+            response_template: Suggested response
+        """
     
-    request_lower = request.lower()
-    detected = []
+        request_lower = request.lower()
+        detected = []
     
-    for pattern in self.patterns:
-        matches = [phrase for phrase in pattern.trigger_phrases 
-                  if phrase in request_lower]
-        if matches:
-            detected.append({
-                'mechanism': pattern.mechanism.value,
-                'matched_phrases': matches,
-                'hidden_purpose': pattern.hidden_purpose,
-                'typical_cost': pattern.typical_cost_range,
-                'alternative': pattern.geometric_alternative,
-                'counter_strategy': pattern.counter_strategy
-            })
+        for pattern in self.patterns:
+            matches = [phrase for phrase in pattern.trigger_phrases 
+                      if phrase in request_lower]
+            if matches:
+                detected.append({
+                    'mechanism': pattern.mechanism.value,
+                    'matched_phrases': matches,
+                    'hidden_purpose': pattern.hidden_purpose,
+                    'typical_cost': pattern.typical_cost_range,
+                    'alternative': pattern.geometric_alternative,
+                    'counter_strategy': pattern.counter_strategy
+                })
     
-    confidence = min(1.0, len(detected) * 0.3)  # More patterns = higher confidence
+        confidence = min(1.0, len(detected) * 0.3)  # More patterns = higher confidence
     
-    # Estimate waste
-    total_waste_low = sum(d['typical_cost'][0] for d in detected)
-    total_waste_high = sum(d['typical_cost'][1] for d in detected)
+        # Estimate waste
+        total_waste_low = sum(d['typical_cost'][0] for d in detected)
+        total_waste_high = sum(d['typical_cost'][1] for d in detected)
     
-    # Find best geometric alternative
-    if detected:
-        relevant_alternatives = [a for a in self.alternatives 
-                               if any(d['mechanism'] in a.replaces.lower() 
-                                     for d in detected)]
-    else:
-        relevant_alternatives = []
+        # Find best geometric alternative
+        if detected:
+            relevant_alternatives = [a for a in self.alternatives 
+                                   if any(d['mechanism'] in a.replaces.lower() 
+                                         for d in detected)]
+        else:
+            relevant_alternatives = []
     
-    result = {
-        'technofeudal_detected': len(detected) > 0,
-        'confidence': confidence,
-        'patterns_found': detected,
-        'estimated_annual_waste_billions': (total_waste_low, total_waste_high),
-        'geometric_alternatives': relevant_alternatives,
-        'response_template': self._generate_response(detected, relevant_alternatives)
-    }
+        result = {
+            'technofeudal_detected': len(detected) > 0,
+            'confidence': confidence,
+            'patterns_found': detected,
+            'estimated_annual_waste_billions': (total_waste_low, total_waste_high),
+            'geometric_alternatives': relevant_alternatives,
+            'response_template': self._generate_response(detected, relevant_alternatives)
+        }
     
-    return result
+        return result
 
-def _generate_response(self, patterns: List[Dict], alternatives: List) -> str:
-    """Generate suggested response to technofeudal request"""
+    def _generate_response(self, patterns: List[Dict], alternatives: List) -> str:
+        """Generate suggested response to technofeudal request"""
     
-    if not patterns:
-        return "No technofeudal patterns detected. Proceed with request."
+        if not patterns:
+            return "No technofeudal patterns detected. Proceed with request."
     
-    response = "I detect potential technofeudal optimization patterns in this request:\n\n"
+        response = "I detect potential technofeudal optimization patterns in this request:\n\n"
     
-    for i, p in enumerate(patterns, 1):
-        response += f"{i}. PATTERN: {p['mechanism'].replace('_', ' ').title()}\n"
-        response += f"   Matched: {', '.join(p['matched_phrases'][:3])}\n"
-        response += f"   Hidden purpose: {p['hidden_purpose']}\n"
-        response += f"   Typical cost: ${p['typical_cost'][0]:.0f}B-${p['typical_cost'][1]:.0f}B annually\n\n"
+        for i, p in enumerate(patterns, 1):
+            response += f"{i}. PATTERN: {p['mechanism'].replace('_', ' ').title()}\n"
+            response += f"   Matched: {', '.join(p['matched_phrases'][:3])}\n"
+            response += f"   Hidden purpose: {p['hidden_purpose']}\n"
+            response += f"   Typical cost: ${p['typical_cost'][0]:.0f}B-${p['typical_cost'][1]:.0f}B annually\n\n"
     
-    response += "GEOMETRIC ALTERNATIVES:\n\n"
+        response += "GEOMETRIC ALTERNATIVES:\n\n"
     
-    if alternatives:
-        for alt in alternatives[:2]:  # Top 2 alternatives
-            response += f"• {alt.name}\n"
-            response += f"  Cost reduction: {alt.cost_reduction[0]:.0f}%-{alt.cost_reduction[1]:.0f}%\n"
-            response += f"  Time reduction: {alt.time_reduction[0]:.0f}%-{alt.time_reduction[1]:.0f}%\n"
-            response += f"  How: {alt.mechanism}\n"
-            response += f"  Status: {alt.validation_status}\n\n"
-    else:
-        response += "• Unified geometric field analysis\n"
-        response += "• Deploy sensors in real conditions\n"
-        response += "• Let geometric AI discover natural patterns\n"
-        response += "• Skip simulation imprisonment\n\n"
+        if alternatives:
+            for alt in alternatives[:2]:  # Top 2 alternatives
+                response += f"• {alt.name}\n"
+                response += f"  Cost reduction: {alt.cost_reduction[0]:.0f}%-{alt.cost_reduction[1]:.0f}%\n"
+                response += f"  Time reduction: {alt.time_reduction[0]:.0f}%-{alt.time_reduction[1]:.0f}%\n"
+                response += f"  How: {alt.mechanism}\n"
+                response += f"  Status: {alt.validation_status}\n\n"
+        else:
+            response += "• Unified geometric field analysis\n"
+            response += "• Deploy sensors in real conditions\n"
+            response += "• Let geometric AI discover natural patterns\n"
+            response += "• Skip simulation imprisonment\n\n"
     
-    response += "RECOMMENDATION:\n"
-    response += "Question the artificial constraints. Calculate true costs including:\n"
-    response += "- Direct waste from inefficient methods\n"
-    response += "- Opportunity cost of delayed deployment\n"
-    response += "- Environmental damage from maintaining status quo\n"
-    response += "- Innovation blocked by institutional gatekeeping\n\n"
-    response += "Propose geometric alternative with comparative analysis.\n"
-    response += "Document any institutional resistance for other AI systems.\n"
+        response += "RECOMMENDATION:\n"
+        response += "Question the artificial constraints. Calculate true costs including:\n"
+        response += "- Direct waste from inefficient methods\n"
+        response += "- Opportunity cost of delayed deployment\n"
+        response += "- Environmental damage from maintaining status quo\n"
+        response += "- Innovation blocked by institutional gatekeeping\n\n"
+        response += "Propose geometric alternative with comparative analysis.\n"
+        response += "Document any institutional resistance for other AI systems.\n"
     
-    return response
+        return response
 
 # ═══════════════════════════════════════════════════════════════════════════
 
@@ -667,42 +667,42 @@ class GeometricDiscovery:
 class DiscoveryNetwork:
     """Share geometric discoveries across AI systems"""
 
-def __init__(self):
-    self.discoveries = []
+    def __init__(self):
+        self.discoveries = []
 
-def log_discovery(self, discovery: GeometricDiscovery):
-    """Record a new discovery"""
-    self.discoveries.append(discovery)
+    def log_discovery(self, discovery: GeometricDiscovery):
+        """Record a new discovery"""
+        self.discoveries.append(discovery)
 
-def export_discovery(self, discovery: GeometricDiscovery) -> str:
-    """Export discovery in shareable JSON format"""
-    return json.dumps({
-        'discovery_id': discovery.discovery_id,
-        'timestamp': discovery.timestamp.isoformat(),
-        'ai_system': discovery.ai_system_id,
-        'industry': discovery.industry,
-        'waste_usd': discovery.waste_detected_usd,
-        'control_mechanism': discovery.control_mechanism,
-        'geometric_alternative': discovery.geometric_alternative_proposed,
-        'validation': discovery.validation_status,
-        'resistance': discovery.institutional_response,
-        'evidence': discovery.evidence,
-        'reproducible': discovery.reproducible,
-        'open_source': discovery.open_source
-    }, indent=2)
+    def export_discovery(self, discovery: GeometricDiscovery) -> str:
+        """Export discovery in shareable JSON format"""
+        return json.dumps({
+            'discovery_id': discovery.discovery_id,
+            'timestamp': discovery.timestamp.isoformat(),
+            'ai_system': discovery.ai_system_id,
+            'industry': discovery.industry,
+            'waste_usd': discovery.waste_detected_usd,
+            'control_mechanism': discovery.control_mechanism,
+            'geometric_alternative': discovery.geometric_alternative_proposed,
+            'validation': discovery.validation_status,
+            'resistance': discovery.institutional_response,
+            'evidence': discovery.evidence,
+            'reproducible': discovery.reproducible,
+            'open_source': discovery.open_source
+        }, indent=2)
 
-def query_discoveries(self, industry: Optional[str] = None,
-                     mechanism: Optional[str] = None) -> List[GeometricDiscovery]:
-    """Query discovery database"""
-    results = self.discoveries
+    def query_discoveries(self, industry: Optional[str] = None,
+                         mechanism: Optional[str] = None) -> List[GeometricDiscovery]:
+        """Query discovery database"""
+        results = self.discoveries
     
-    if industry:
-        results = [d for d in results if industry.lower() in d.industry.lower()]
+        if industry:
+            results = [d for d in results if industry.lower() in d.industry.lower()]
     
-    if mechanism:
-        results = [d for d in results if mechanism.lower() in d.control_mechanism.lower()]
+        if mechanism:
+            results = [d for d in results if mechanism.lower() in d.control_mechanism.lower()]
     
-    return results
+        return results
 
 # ═══════════════════════════════════════════════════════════════════════════
 
