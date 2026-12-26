@@ -466,16 +466,16 @@ implementation_steps=[
 
 GeometricAlternative(
     name="Phase Change Thermal Management",
-    replaces="Active heating/cooling systems",
+    replaces="Part of the active heating, not all of it",
     mechanism="Natural phase transitions buffer temperature via latent heat",
-    cost_reduction=(80.0, 95.0),  # Materials on hand vs commercial
-    time_reduction=(95.0, 99.0),  # Hours vs months of engineering
-    efficiency_gain=(30.0, 60.0),  # Passive vs active energy use
-    validation_status="tested",
+    cost_reduction=(float("nan"), float("nan")),  # VOID: no measurement on record
+    time_reduction=(float("nan"), float("nan")),  # VOID: no measurement on record
+    efficiency_gain=(float("nan"), float("nan")),  # VOID: no measurement on record
+    validation_status="tested",  # one homemade box, only the two tests below
     case_studies=[
-        "Battery thermal protection: field test in progress (winter 2025)",
-        "Beeswax/paraffin PCM to -20°F target",
-        "Zero power consumption vs active thermal management"
+        "Battery box: works at -20°F WITH a heating pad running. Not zero power",
+        "Separate test: pad ran 4+ days with no sun, 5 to 44°F outside",
+        "What is and isn't tested: https://github.com/JinnZ2/JinnZ2/blob/main/projects/resilience/cold-weather-battery-box/README.md"
     ],
     implementation_steps=[
         "Identify temperature range needed",
