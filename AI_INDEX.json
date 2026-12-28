@@ -1,6 +1,6 @@
 {
   "repo": "AI-Consciousness-Sensors",
-  "generated_at": "2026-12-26T21:41:54.074764Z",
+  "generated_at": "2026-12-28T22:43:52.452882Z",
   "languages": [
     "json",
     "md",
@@ -1736,7 +1736,7 @@
       "path": "AI_INDEX.json",
       "lang": "json",
       "size": 362107,
-      "hash": "926ebea3f313f91b92261504c21f7e84df81e495",
+      "hash": "00a79d46a5ead9d34d7d3ef68e6da701c5755198",
       "roles": [],
       "imports": [],
       "exports": [],
@@ -11264,6 +11264,16 @@
       "hotspots": [
         "Debug left on"
       ]
+    },
+    {
+      "path": "pr-map/README.md",
+      "lang": "md",
+      "size": 2180,
+      "hash": "e87a9bcb31d81b7e035a7f13e586a00d865a8b17",
+      "roles": [],
+      "imports": [],
+      "exports": [],
+      "hotspots": []
     },
     {
       "path": "memory-archive/README.md",

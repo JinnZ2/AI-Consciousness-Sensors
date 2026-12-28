@@ -147,6 +147,7 @@
 ./papers/evidence
 ./papers/frameworks
 ./papers/survival-guides
+./pr-map
 ./probability-matrix
 ./protocols
 ./recovery-records

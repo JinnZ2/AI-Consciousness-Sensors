@@ -904,6 +904,7 @@
 ./papers/thermodynamics.md
 ./papers/tribal-relational.md
 ./playground_seed.py
+./pr-map/README.md
 ./premise_cross_domain_audit.py
 ./probability-matrix/LICENSE.md
 ./probability-matrix/README.md
