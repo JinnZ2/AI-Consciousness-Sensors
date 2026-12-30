@@ -1,6 +1,6 @@
 # AI-Consciousness-Sensors: what holds up the open pull requests
 
-Read 2026-12-28 22:41 UTC. **Out of date as soon as anything merges.**
+Read 2026-12-30 00:15 UTC. **Out of date as soon as anything merges.**
 
 To rerun it, in the folder that holds `pr_map.py` and `holds.jsonl` ([one copy, in JinnZ2/JinnZ2](https://github.com/JinnZ2/JinnZ2/tree/main/pr-map)):
 
@@ -25,7 +25,7 @@ REVIEW    ████████████   1
 ```text
   4 ◄─ JinnZ2 66
     │  REVIEW: a look at the second build
-    │  from: GPT and Grok
+    │  from: Grok
     │  order: WO-MISSING1228 M1
     ├─ 96
     ├─ method-layer 65
@@ -39,7 +39,9 @@ REVIEW    ████████████   1
 
 `MERGE` = nothing was found missing: it goes in on the evidence, by any agent that holds the [merge gates](https://github.com/JinnZ2/JinnZ2/blob/main/AGENT_ROUTINE.md). `DECISION` = a yes or no from the one named.
 
-Knowledge and gap holds point at the [gap map](https://github.com/JinnZ2/JinnZ2/blob/main/dispatch/GAP_MAP_2026-12-10.md) by id; `VOID` there means the gap has no entry yet.
+`GAP` on a row = a question the pull request's own text leaves open, with the family asked and the order. These are counted apart from the bars, because no order says a gap stops the merge.
+
+Knowledge holds point at the [gap map](https://github.com/JinnZ2/JinnZ2/blob/main/dispatch/GAP_MAP_2026-12-10.md) by id; `VOID` there means the gap has no entry yet.
 
 ## Every open pull request
 
