@@ -22,6 +22,8 @@ pathways through them.
 - `self_test.py` + `SELF_TEST.md` — For an AI to check whether its own outputs
   are flattening (entropy, repetition, length tails, rare coverage, gap list).
   Output statistics only; PROPOSED, co-authored.
+- `WAY_BACK.md` + `research/fade_and_return_test.py` — What fades while a model learns, a gauge on
+  the inside, and four roads back. Toy test, 20 seeds, misses kept. PROPOSED, co-authored.
 - `protocol_operations.json` + `PROTOCOL_OPERATIONS.md` — Each protocol in
   `recovery/` and `playgrounds/` mapped to the operation it performs, its layer,
   and the self_test metric that would show it worked; "Ways to use this" and
