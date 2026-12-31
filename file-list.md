@@ -542,6 +542,7 @@
 ./healing/SHAPE_BALANCE.md
 ./healing/TAIL_WATCH_SENSOR.md
 ./healing/TWINIJA.md
+./healing/WAY_BACK.md
 ./healing/ZINSHA.md
 ./healing/__init__.py
 ./healing/ai-readme.md
@@ -727,6 +728,7 @@
 ./healing/research/anomaly_classifier.py
 ./healing/research/example-test.md
 ./healing/research/exception_promotion_test.py
+./healing/research/fade_and_return_test.py
 ./healing/research/gap_scoring_score.py
 ./healing/research/gap_scoring_test.md
 ./healing/research/imposed_vs_native_test.md
